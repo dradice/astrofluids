@@ -14,7 +14,7 @@
     "href": "index.html#how-to-use-these-notes",
     "title": "Astrophysical Fluid Dynamics",
     "section": "How to use these notes",
-    "text": "How to use these notes\n\nOne chapter per lecture topic. Canvas lists which chapter goes with each lecture.\nEverything is numbered by chapter. Equation (9.14) is the fourteenth numbered equation of Chapter 9, and Exercise 8.4 is the fourth exercise of Chapter 8. When you ask a question about the notes, quote these numbers.\nIn-class worksheets appear near the end of each chapter, followed by the exercises. Homework assignments on Canvas list the exercises to solve, for example “Exercises 2.1, 7.3”.\nUnits. We use SI units, together with a few units that are customary in astronomy: number densities in \\(\\mathrm{cm^{-3}}\\), mass densities in \\(\\mathrm{g\\,cm^{-3}}\\), opacities in \\(\\mathrm{cm^2\\,g^{-1}}\\), large energies in erg, magnetic fields in gauss (given in parentheses after the value in tesla), and pc, AU, \\(M_\\odot\\), eV. Many astrophysics books and papers use Gaussian units for electromagnetism: 18  Introduction to Plasma explains how to translate their formulas.\nOptional material is set apart in boxes titled “Going further”; you can skip it on a first reading. The boxes are listed below.",
+    "text": "How to use these notes\n\nEverything is numbered by chapter. Equation (9.14) is the fourteenth numbered equation of Chapter 9, and Exercise 8.4 is the fourth exercise of Chapter 8. When you ask a question about the notes, quote these numbers.\nIn-class worksheets appear near the end of each chapter, followed by the exercises. Homework assignments on Canvas list the exercises to solve, for example “Exercises 2.1, 7.3”.\nUnits. We use SI units, together with a few units that are customary in astronomy: number densities in \\(\\mathrm{cm^{-3}}\\), mass densities in \\(\\mathrm{g\\,cm^{-3}}\\), opacities in \\(\\mathrm{cm^2\\,g^{-1}}\\), large energies in erg, magnetic fields in gauss (given in parentheses after the value in tesla), and pc, AU, \\(M_\\odot\\), eV. Many astrophysics books and papers use Gaussian units for electromagnetism: 18  Introduction to Plasma explains how to translate their formulas.\nOptional material is set apart in boxes titled “Going further”; you can skip it on a first reading. The boxes are listed below.",
     "crumbs": [
       "Preface"
     ]
@@ -44,7 +44,7 @@
     "href": "index.html#use-of-ai",
     "title": "Astrophysical Fluid Dynamics",
     "section": "Use of AI",
-    "text": "Use of AI\nThese notes started from my own lecture notes from previous years. They have been converted, corrected, and improved using AI tools (Anthropic’s Claude models). I check and edit all AI-generated material.",
+    "text": "Use of AI\nThese notes started from my own lecture notes from previous years. They have been converted, corrected, and improved using AI tools (Anthropic’s Claude models). I have checked and manually edited all AI-generated material.",
     "crumbs": [
       "Preface"
     ]
