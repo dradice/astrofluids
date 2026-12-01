@@ -22,7 +22,7 @@ The ratio $\lambda / L$ is called the **Knudsen number**. In other words, the fl
 Consider a cloud of atomic hydrogen in the interstellar medium with number density $n \sim 1\,\mathrm{cm^{-3}} = 10^{6}\,\mathrm{m^{-3}}$. The cross section for collisions between hydrogen atoms is $\sigma \sim 10^{-19}\,\mathrm{m^2}$, so the mean free path is $\lambda \sim 10^{13}\,\mathrm{m}$, or about $70\,\mathrm{AU}$. This is much smaller than the typical size of interstellar clouds, $L \sim 1\,\mathrm{pc} \approx 3 \times 10^{16}\,\mathrm{m}$. So $\lambda / L \sim 3 \times 10^{-4}$ and the cloud can be treated as a fluid.
 :::
 
-For plasmas, the mean free path does not tell the whole story. Magnetic fields force charged particles to gyrate around the field lines, so they cannot drift freely across the field lines even in the absence of collisions. For this reason, plasmas can sometimes be treated as fluids even when $\lambda$ is large. We will come back to this point in @sec-plasma.
+When magnetic fields are present, they force particles to gyrate around the field lines, so they cannot drift freely across the field lines even in the absence of collisions. For this reason, plasmas can sometimes be treated as fluids even when $\lambda$ is large. We will come back to this point in @sec-plasma.
 
 We define the **number density** of a fluid element $\mathcal{V}$ to be
 $$
@@ -82,12 +82,12 @@ We now consider a system that can be described as a fluid. We wish to derive equ
 
 ![Fluid element stretching in the $x$-direction.](../figures/fluids-as-continua/stretching-along-x.svg){#fig-continua-stretching-along-x fig-alt="A cube of side dx. A dashed arrow at the left face points to the right and is labelled with the velocity v_x at x equal to minus dx over 2; a longer solid arrow beyond the right face is labelled with v_x at x equal to dx over 2, showing that the element is stretched along x."}
 
-Consider the infinitesimal fluid element $\mathcal{V}$ shown in @fig-continua-stretching-along-x. Let $\dd x$ be the size of the fluid element along the $x$-direction at some time $t$. Let $v_x$ be the $x$-component of the velocity. If we take the origin to be the center of the fluid element, the velocity with which the left face is moving is $v_x \left( - \tfrac{\dd x}{2} \right)$, while the velocity of the right face is $v_x \left( \tfrac{\dd x}{2} \right)$. For the moment, we assume $v_y = v_z = 0$. The initial volume of $\mathcal{V}$ is $V = \dd x \dd y \dd z$. At time $t + \dd t$, $\mathcal{V}$ is deformed and has volume
+Consider the infinitesimal fluid element $\mathcal{V}$ shown in @fig-continua-stretching-along-x. Let $\dd x$ be the size of the fluid element along the $x$-direction at some time $t$. Let $v_x$ be the $x$-component of the velocity. If we take the origin to be the center of the fluid element, the velocity with which the left face is moving is $v_x \left( - \tfrac{\dd x}{2} \right)$, while the velocity of the right face is $v_x \left( \tfrac{\dd x}{2} \right)$. For the moment, we assume $v_y = v_z = 0$. The initial volume of $\mathcal{V}$ is $V = \dd x\ \dd y\ \dd z$. At time $t + \dd t$, $\mathcal{V}$ is deformed and has volume
 $$
 V' = \left( \dd x + \left[ v_x \left( \tfrac{\dd x}{2} \right) - v_x
-\left( - \tfrac{\dd x}{2} \right) \right] \dd t \right) \dd y
-\dd z = \left( \dd x + \frac{\partial v_x}{\partial x} \dd x \dd
-t \right) \dd y \dd z,
+\left( - \tfrac{\dd x}{2} \right) \right] \dd t \right) \dd y\
+\dd z = \left( \dd x + \frac{\partial v_x}{\partial x} \dd x\ \dd
+t \right) \dd y\ \dd z,
 $$ {#eq-continua-10}
 so the relative rate in the change of volume of $\mathcal{V}$ is
 $$
@@ -103,7 +103,7 @@ $$ {#eq-continua-volume}
 We have derived this equation for a cubical fluid element. However, it turns out that this equation holds for infinitesimal fluid elements of any shape. The extension of this result to finite (as opposed to infinitesimal) regions is a special case of the **Reynolds transport theorem**, which states that
 $$
 \frac{\dd V_\Omega}{\dd t} = \oint_{\partial \Omega} \vb{v} \cdot
-\vb{n} \dd A = \int_{\Omega} \nabla \cdot \vb{v} \dd V,
+\vb{n} \dd A = \int_{\Omega} \nabla \cdot \vb{v}\ \dd V,
 $$ {#eq-continua-13}
 where $\Omega$ is some extended region comoving with the flow, $V_\Omega$ is its volume, $\partial \Omega$ is the surface enclosing $\Omega$, $\vb{n}$ is the outwards pointing normal to it, and $\dd A$ and $\dd V$ are the area and volume elements.
 
@@ -171,8 +171,8 @@ That is, as long as all fluid elements with fixed $(R, z)$ rotate with the same 
 
 Flows for which $\nabla \cdot \vb{v}= 0$ everywhere are said to be **incompressible**. An important property of incompressible flows is that the net flux of the velocity field across any closed surface should vanish:
 $$
-\oint_{\partial \Omega} \vb{v} \cdot \vb{n} \dd A =
-\int_{\Omega} \nabla \cdot \vb{v} \dd V = 0.
+\oint_{\partial \Omega} \vb{v} \cdot \vb{n}\ \dd A =
+\int_{\Omega} \nabla \cdot \vb{v}\ \dd V = 0.
 $$ {#eq-continua-20}
 We can interpret this result graphically by introducing the velocity field lines, also called **streamlines**. These are curves $(x (s), y (s), z (s))$ satisfying
 $$
@@ -191,12 +191,12 @@ $$
 $$ {#eq-continua-22}
 These are called **radial flows**. In the previous equation, $v_r$ can depend on $r$ and on the direction $(\theta, \phi)$.
 
-Using the divergence in spherical coordinates (@sec-vec), we find that radial flows are generically compressible:
+Using the divergence in spherical coordinates (@sec-eqs), we find that radial flows are generically compressible:
 $$
 \begin{alignedat}{2}
 \nabla \cdot \vb{v} &{}={} && \frac{1}{r^2}  \frac{\partial}{\partial r}
 (r^2 v_r) + \frac{1}{r \sin \theta}  \frac{\partial}{\partial \theta} (\sin
-\theta v_{\theta}) \\
+\theta\ v_{\theta}) \\
 &&& + \frac{1}{r \sin \theta}  \frac{\partial
 v_{\phi}}{\partial \phi}  \\
 &{}={} && \frac{1}{r^2}  \frac{\partial}{\partial r}  (r^2 v_r) \\
