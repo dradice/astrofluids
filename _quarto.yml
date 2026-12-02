@@ -27,7 +27,7 @@ book:
         - chapters/eulerian-lagrangian.qmd
         - chapters/conservation-laws.qmd
         - chapters/gravitational-potential.qmd
-        - chapters/hydrostatic-equilibrium.qmd
+        - chapters/self-gravity.qmd
     - part: "Waves, Shocks, and Outflows"
       chapters:
         - chapters/sound-waves.qmd

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Figures of Ch. 8 (hydrostatic equilibrium).
 
-Usage: python3 figures-src/hydrostatic-equilibrium/make-figures.py   (from the notes/ directory)
+Usage: python3 figures-src/self-gravity/make-figures.py   (from the notes/ directory)
 """
 import sys
 from pathlib import Path
@@ -9,7 +9,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from svgkit import *  # noqa: E402,F403
 
-OUT = Path(__file__).resolve().parent.parent.parent / "figures" / "hydrostatic-equilibrium"
+OUT = Path(__file__).resolve().parent.parent.parent / "figures" / "self-gravity"
 
 
 def tidal_disruption():

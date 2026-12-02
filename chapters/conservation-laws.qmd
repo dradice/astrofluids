@@ -186,7 +186,7 @@ $$
 \right] = \rho \dot{q} .
 \end{aligned}
 $$ {#eq-conserv-energy-gravity}
-If the gas is self-gravitating, instead, $\Psi$ depends on time through the density, and this simple manipulation does not work. A conservation law still exists, but it requires an energy flux carried by the gravitational field (see [Energy conservation with self-gravity](hydrostatic-equilibrium.qmd#gf-hydro-energy) in @sec-hydro).
+If the gas is self-gravitating, instead, $\Psi$ depends on time through the density, and this simple manipulation does not work. A conservation law still exists, but it requires an energy flux carried by the gravitational field (see [Energy conservation with self-gravity](self-gravity.qmd#gf-hydro-energy) in @sec-hydro).
 
 We can now summarize the equations of hydrodynamics in conservation form (@eq-conserv-ch6-eq-balance). In the absence of heating and cooling, and with a body force $\vb{f}$, we have:
 

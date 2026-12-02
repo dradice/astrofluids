@@ -25,7 +25,7 @@ PARTS = [
         ("eulerian-lagrangian", "lagrange", "Eulerian and Lagrangian Descriptions", "port"),
         ("conservation-laws", "conserv", "Conservation Laws", "port"),
         ("gravitational-potential", "grav", "The Gravitational Potential", "new"),
-        ("hydrostatic-equilibrium", "hydro", "Self-Gravity and the Virial Theorem", "port+"),
+        ("self-gravity", "hydro", "Self-Gravity and the Virial Theorem", "port+"),
     ]),
     ("Waves, Shocks, and Outflows", [
         ("sound-waves", "sound", "Sound Waves and the Doppler Effect", "port+"),
