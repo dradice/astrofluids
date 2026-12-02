@@ -72,9 +72,9 @@ div.csl-indent {
 <script id="quarto-axe-checker-options" type="text/plain">dHJ1ZQ==</script>
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-6fad8067fca3f0d3deaad148c4208e30.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-17c11bfb9c2ce41ce23a8c82cecc4c2f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-6fad8067fca3f0d3deaad148c4208e30.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-09765bc7177842cc228ad62f20052a67.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-c1bcdac81c6bc25be869bc58a487a70b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-09765bc7177842cc228ad62f20052a67.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -641,13 +641,13 @@ v_z v_x &amp; v_z v_y &amp; v_z v_z
 \boxed{\frac{\partial (\rho \mathbf{v})}{\partial t} + \nabla \cdot
 [\rho \mathbf{v} \otimes \mathbf{v}+ p\mathbf{I}] = \rho \mathbf{g}.}
 \tag{6.7}\]</span></span> The meaning of this equation is more clear if we integrate over some fixed region <span class="math inline">\(\Omega\)</span> (not moving with the flow): <span id="eq-conserv-8"><span class="math display">\[
-\frac{\mathrm{d}}{\mathrm{d} t} \int_{\Omega} \rho \mathbf{v} \mathrm{d} V +
-\int_{\Omega} \nabla \cdot [\rho \mathbf{v} \otimes \mathbf{v}+ p\mathbf{I}]
-\mathrm{d} V = \int_{\Omega} \rho \mathbf{g} \mathrm{d} V.
+\frac{\mathrm{d}}{\mathrm{d} t} \int_{\Omega} \rho\, \mathbf{v}\, \mathrm{d} V +
+\int_{\Omega} \nabla \cdot [\rho \mathbf{v} \otimes \mathbf{v}+ p\mathbf{I}]\,
+\mathrm{d} V = \int_{\Omega} \rho\, \mathbf{g}\, \mathrm{d} V.
 \tag{6.8}\]</span></span> Moving the second term to the RHS and using the divergence theorem, we find <span id="eq-conserv-ch6-eq-momentum-integral"><span class="math display">\[
-\frac{\mathrm{d}}{\mathrm{d} t} \int_{\Omega} \rho \mathbf{v} \mathrm{d} V = -
+\frac{\mathrm{d}}{\mathrm{d} t} \int_{\Omega} \rho\, \mathbf{v}\, \mathrm{d} V = -
 \int_{\partial \Omega} [\rho (\mathbf{v} \cdot \mathbf{n}) \mathbf{v}+
-p\mathbf{n}] \mathrm{d} A + \int_{\Omega} \rho \mathbf{g} \mathrm{d} V,
+p\mathbf{n}]\, \mathrm{d} A + \int_{\Omega} \rho\, \mathbf{g}\, \mathrm{d} V,
 \tag{6.9}\]</span></span> where <span class="math inline">\(\partial \Omega\)</span> is the surface bounding <span class="math inline">\(\Omega\)</span> and <span class="math inline">\(\mathbf{n}\)</span> its outward directed normal.</p>
 <div id="fig-conserv-momentum-balance" class="quarto-float quarto-figure quarto-figure-center anchored" alt="A closed region Omega bounded by a surface with outward normal n. Labels inside give the total momentum in the region, the momentum flux through the boundary, minus rho times v dot n times v dA, and the pressure force on the boundary, minus p n dA.">
 <figure class="quarto-float quarto-float-fig figure">
@@ -665,7 +665,7 @@ Figure&nbsp;6.1: Diagram illustrating the balance of momentum in <span class="ma
 v_x\\
 v_y\\
 v_z
-\end{array}\right) \mathrm{d} x \mathrm{d} y \mathrm{d} z \\
+\end{array}\right)\, \mathrm{d} x\, \mathrm{d} y\, \mathrm{d} z \\
 &amp; \quad = \int_{x = 0} \biggl[ \rho v_x
 \left(\begin{array}{c}
 v_x\\
@@ -675,7 +675,7 @@ v_z
 1\\
 0\\
 0
-\end{array}\right) \biggr] \mathrm{d} y \mathrm{d} z.
+\end{array}\right) \biggr]\, \mathrm{d} y\, \mathrm{d} z.
 \end{aligned}
 \tag{6.10}\]</span></span> Note that the pressure across the <span class="math inline">\(x = 0\)</span> surface only influences the <span class="math inline">\(x\)</span>-component of the momentum.</p>
 <p>The last equation also gives an alternative interpretation of pressure. We see that in the RHS the pressure has the same effect as the term <span class="math inline">\(\rho v_x v_x\)</span>. This term describes the flow of momentum through the <span class="math inline">\(y z\)</span>-plane and is also called the <strong>ram pressure</strong>. This suggests that we can think of pressure not only as force per unit area, but also as a flux of momentum per unit area. This is the same interpretation that we found in <a href="thermodynamics.html" class="quarto-xref"><span>Chapter 2</span></a>, when we derived the pressure as the flux of momentum due to the random motion of the particles (<a href="thermodynamics.html#eq-thermo-4" class="quarto-xref">Equation&nbsp;<span>2.4</span></a>).</p>
@@ -694,11 +694,11 @@ v_z
 \tag{6.13}\]</span></span> The form of this equation is similar to that of the Eulerian continuity equation and to the momentum equation above. They are all examples of <strong>balance laws</strong>: equations describing the conservation of some quantity. A balance law reads: <span id="eq-conserv-ch6-eq-balance"><span class="math display">\[
 \frac{\partial U}{\partial t} + \nabla \cdot \mathbf{F}= S,
 \tag{6.14}\]</span></span> where <span class="math inline">\(U\)</span>, <span class="math inline">\(\mathbf{F}\)</span>, and <span class="math inline">\(S\)</span> are called the conserved quantities, the fluxes, and the sources of the balance law, respectively. If <span class="math inline">\(S = 0\)</span>, then <a href="#eq-conserv-ch6-eq-balance" class="quarto-xref">Equation&nbsp;<span>6.14</span></a> is said to be a <strong>conservation law</strong>. The name balance law is more clear if we convert the equation to integral form by integrating it over a fixed volume <span class="math inline">\(\Omega\)</span>: <span id="eq-conserv-15"><span class="math display">\[
-\frac{\mathrm{d}}{\mathrm{d} t} \int_{\Omega} U \mathrm{d} V + \int_{\Omega} \nabla
-\cdot \mathbf{F} \mathrm{d} V = \int_{\Omega} S \mathrm{d} V.
+\frac{\mathrm{d}}{\mathrm{d} t} \int_{\Omega} U\, \mathrm{d} V + \int_{\Omega} \nabla
+\cdot \mathbf{F}\, \mathrm{d} V = \int_{\Omega} S\, \mathrm{d} V.
 \tag{6.15}\]</span></span> Using the divergence theorem, we obtain <span id="eq-conserv-16"><span class="math display">\[
-\frac{\mathrm{d}}{\mathrm{d} t} \int_{\Omega} U \mathrm{d} V = \int_{\Omega} S \mathrm{d} V
-- \int_{\partial \Omega} \mathbf{F} \cdot \mathbf{n} \mathrm{d} A.
+\frac{\mathrm{d}}{\mathrm{d} t} \int_{\Omega} U\, \mathrm{d} V = \int_{\Omega} S\, \mathrm{d} V
+- \int_{\partial \Omega} \mathbf{F} \cdot \mathbf{n}\, \mathrm{d} A.
 \tag{6.16}\]</span></span> This equation signifies that the total amount of a quantity <span class="math inline">\(U\)</span> in the volume <span class="math inline">\(\Omega\)</span> changes by the amount of <span class="math inline">\(U\)</span> that flows in/out through the boundary <span class="math inline">\(\partial \Omega\)</span>, plus the amount of <span class="math inline">\(U\)</span> created/destroyed by the source/sink term <span class="math inline">\(S\)</span> (see <a href="#fig-conserv-balance-law" class="quarto-xref">Figure&nbsp;<span>6.2</span></a>). Equations in the form of <a href="#eq-conserv-ch6-eq-balance" class="quarto-xref">Equation&nbsp;<span>6.14</span></a> are also said to be in <strong>conservation form</strong>.</p>
 <div id="fig-conserv-balance-law" class="quarto-float quarto-figure quarto-figure-center anchored" alt="A closed region Omega with boundary and outward normal n contains the quantity U. Three flux lines F cross the boundary, entering or leaving the region.">
 <figure class="quarto-float quarto-float-fig figure">
@@ -866,7 +866,7 @@ Figure&nbsp;6.3: Flow past a rigid body. The outer outline is the closed surface
 <ol type="1">
 <li><p>Use the momentum equation and the divergence theorem to show that the total force acting on the body is <span id="eq-conserv-momentum"><span class="math display">\[
 \mathbf{F}= - \oint_{\partial \Omega} [\rho (\mathbf{v} \cdot \mathbf{n})
-\mathbf{v}+ p\mathbf{n}] \mathrm{d} A.
+\mathbf{v}+ p\mathbf{n}]\, \mathrm{d} A.
 \tag{6.36}\]</span></span></p></li>
 <li><p>Assume that <span class="math inline">\(p \approx \mathrm{const}\)</span> and that the flow in the wake of the body is slower than on the front. What kind of force does the body experience?</p></li>
 </ol></li>
@@ -891,7 +891,7 @@ z &amp; 0 &amp; - x\\
 \end{array}\right) .
 \tag{6.39}\]</span></span> [Hint. Write out explicitly the expression <span class="math inline">\(\mathbf{r} \times \nabla p\)</span>.]</p></li>
 <li><p>Consider a fluid that is subject to an external force per unit volume <span class="math inline">\(\mathbf{f}\)</span>. How does <span id="eq-conserv-angular-total"><span class="math display">\[
-\mathbf{J}= \int \mathbf{j} \mathrm{d} V
+\mathbf{J}= \int \mathbf{j}\, \mathrm{d} V
 \tag{6.40}\]</span></span> evolve with time?</p></li>
 <li><p>Show that, for an isolated fluid in an axisymmetric potential <span class="math inline">\(\Psi (R, z)\)</span>, the <span class="math inline">\(z\)</span>-component of <span class="math inline">\(\mathbf{J}\)</span> is conserved.</p></li>
 </ol>

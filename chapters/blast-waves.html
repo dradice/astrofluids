@@ -72,9 +72,9 @@ div.csl-indent {
 <script id="quarto-axe-checker-options" type="text/plain">dHJ1ZQ==</script>
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-6fad8067fca3f0d3deaad148c4208e30.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-17c11bfb9c2ce41ce23a8c82cecc4c2f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-6fad8067fca3f0d3deaad148c4208e30.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-09765bc7177842cc228ad62f20052a67.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-c1bcdac81c6bc25be869bc58a487a70b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-09765bc7177842cc228ad62f20052a67.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -786,9 +786,9 @@ p (t, r) = p_2 \left( \frac{r}{r_{\mathrm{sh}}} \right)^2 \hat{p} (\xi),
 &amp; \qquad \qquad + \xi \frac{\mathrm{d}}{\mathrm{d} \xi} \left[ \hat{v} (\Gamma \hat{p} + \hat{\rho} \hat{v}^2) \right] \biggr\} = 0 .
 \end{aligned}
 \tag{12.16}\]</span></span> These are three ordinary differential equations, which can be integrated numerically from the shock, <span class="math inline">\(\xi = \xi_0\)</span>, towards the centre. Note that <span class="math inline">\(\xi_0\)</span> only enters through <span class="math inline">\(\xi / \xi_0 = r / r_{\mathrm{sh}}\)</span>. Its value is set by the requirement of energy conservation: <span id="eq-blast-17"><span class="math display">\[
-4 \pi \int_0^{r_{\mathrm{sh}}} \rho \left( \varepsilon + \frac{1}{2} v^2 \right) r^2 \mathrm{d} r = E .
+4 \pi \int_0^{r_{\mathrm{sh}}} \rho \left( \varepsilon + \frac{1}{2} v^2 \right)\, r^2\, \mathrm{d} r = E .
 \tag{12.17}\]</span></span> Using <a href="#eq-blast-postshock" class="quarto-xref">Equation&nbsp;<span>12.11</span></a> and <a href="#eq-blast-similarity" class="quarto-xref">Equation&nbsp;<span>12.13</span></a>, this requires <span id="eq-blast-xi0"><span class="math display">\[
-\frac{32 \pi}{25 (\Gamma^2 - 1)} \int_0^{\xi_0} \left[ \hat{p} + \hat{\rho} \hat{v}^2 \right] \xi^4 \mathrm{d} \xi = 1 .
+\frac{32 \pi}{25 (\Gamma^2 - 1)} \int_0^{\xi_0} \left[ \hat{p} + \hat{\rho} \hat{v}^2 \right]\, \xi^4\, \mathrm{d} \xi = 1 .
 \tag{12.18}\]</span></span> For <span class="math inline">\(\Gamma = 5 / 3\)</span>, we find <span class="math inline">\(\xi_0 \approx 1.15\)</span>. The solution is shown in <a href="#fig-blast-sedov" class="quarto-xref">Figure&nbsp;<span>12.5</span></a>. Note that most of the mass is in a thin shell behind the shock, while the interior is filled with hot gas at low density and nearly uniform pressure. Since the shock compresses the gas by a factor <span class="math inline">\((\Gamma + 1) / (\Gamma - 1) = 4\)</span>, the swept-up mass would fill a uniform shell of thickness <span class="math inline">\(r_{\mathrm{sh}} / 12\)</span>.</p>
 <div id="fig-blast-sedov" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Profiles of the Sedov solution for Gamma = 5/3 against r/r_sh, from 0 to 1.25. The pressure p/p_2, in black, is about 0.31 at the centre, rises slowly and then steeply to 1 at the shock. The velocity v/v_2, in blue, grows almost linearly from 0 at the centre to 1 at the shock. The density rho/rho_2, in red, is close to zero in most of the interior and rises steeply to 1 just behind the shock; outside the shock it drops to rho_1/rho_2 = 1/4.">
 <figure class="quarto-float quarto-float-fig figure">
@@ -823,7 +823,7 @@ p_{\mathrm{hot}} \propto V_{\mathrm{hot}}^{- \Gamma} \propto r_{\mathrm{sh}}^{- 
 \end{gathered}
 \tag{12.20}\]</span></span> The momentum of the shell changes because of the pressure of the hot gas: <span id="eq-blast-snowplough"><span class="math display">\[
 \begin{gathered}
-\frac{\mathrm{d}}{\mathrm{d} t} \int_{\mathrm{shell}} \rho v_r \mathrm{d} V = \oint_{\mathrm{shell}} p \mathrm{d} A \\
+\frac{\mathrm{d}}{\mathrm{d} t} \int_{\mathrm{shell}} \rho\, v_r\, \mathrm{d} V = \oint_{\mathrm{shell}} p\, \mathrm{d} A \\
 \Longrightarrow \quad \frac{\mathrm{d}}{\mathrm{d} t} (M_{\mathrm{sh}} U_{\mathrm{sh}}) = 4 \pi r_{\mathrm{sh}}^2 p_{\mathrm{hot}},
 \end{gathered}
 \tag{12.21}\]</span></span> where <span class="math inline">\(M_{\mathrm{sh}} = (4 \pi / 3) \rho_1 r_{\mathrm{sh}}^3\)</span> is the swept-up mass. We assume <span class="math inline">\(r_{\mathrm{sh}} \propto t^{\eta}\)</span>. Then <span class="math inline">\(U_{\mathrm{sh}} \propto t^{\eta - 1}\)</span>, <span class="math inline">\(M_{\mathrm{sh}} \propto t^{3 \eta}\)</span>, and <span id="eq-blast-22"><span class="math display">\[

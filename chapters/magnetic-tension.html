@@ -72,9 +72,9 @@ div.csl-indent {
 <script id="quarto-axe-checker-options" type="text/plain">dHJ1ZQ==</script>
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-6fad8067fca3f0d3deaad148c4208e30.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-17c11bfb9c2ce41ce23a8c82cecc4c2f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-6fad8067fca3f0d3deaad148c4208e30.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-09765bc7177842cc228ad62f20052a67.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-c1bcdac81c6bc25be869bc58a487a70b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-09765bc7177842cc228ad62f20052a67.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -696,14 +696,14 @@ Figure&nbsp;21.3: Force diagram for a Solar prominence.
 </div>
 <p>To understand how prominences are supported against gravity, let us consider the balance of forces on the region in the volume <span class="math inline">\(V\)</span> with boundary surface <span class="math inline">\(S\)</span>: <span id="eq-tension-12"><span class="math display">\[
 \begin{aligned}
-0 &amp;= \frac{\mathrm{d}}{\mathrm{d} t} \int_V \rho \mathbf{v} \mathrm{d} V \\
+0 &amp;= \frac{\mathrm{d}}{\mathrm{d} t} \int_V \rho\, \mathbf{v}\, \mathrm{d} V \\
 &amp;= - \int_V \nabla \cdot [\rho \mathbf{v} \otimes
-\mathbf{v}-\mathbf{T}-\mathbf{T}_{\mathrm{EM}}] \mathrm{d} V \\
-&amp; \quad + \int_V \rho \mathbf{g} \mathrm{d} V \\
+\mathbf{v}-\mathbf{T}-\mathbf{T}_{\mathrm{EM}}]\, \mathrm{d} V \\
+&amp; \quad + \int_V \rho\, \mathbf{g}\, \mathrm{d} V \\
 &amp;= - \int_S \rho \mathbf{v}\mathbf{v} \cdot \mathrm{d} \mathbf{S} \\
-&amp; \quad - \int_S \left( p + \frac{B^2}{2 \mu_0} \right) \mathrm{d} \mathbf{S} \\
+&amp; \quad - \int_S \left( p + \frac{B^2}{2 \mu_0} \right)\, \mathrm{d} \mathbf{S} \\
 &amp; \quad + \int_S \frac{\mathbf{B}}{\mu_0} \mathbf{B} \cdot \mathrm{d} \mathbf{S}+ \int_V \rho
-\mathbf{g} \mathrm{d} V.
+\mathbf{g}\, \mathrm{d} V.
 \end{aligned}
 \tag{21.12}\]</span></span> For a prominence at rest, <span class="math inline">\(\mathbf{v} = 0\)</span> and the first term vanishes. Note that the field lines enter <span class="math inline">\(V\)</span> going down on the left and leave it going up on the right. In other words, the prominence sits in a dip of the field lines, like a weight on a hammock. The main force balancing gravity is the magnetic tension, arising from the <span class="math inline">\(\mathbf{B}\mathbf{B} \cdot \mathrm{d} \mathbf{S}\)</span> term. On the left, <span class="math inline">\(\mathbf{B}\)</span> points into <span class="math inline">\(V\)</span>, so <span class="math inline">\(\mathbf{B} \cdot \mathrm{d} \mathbf{S} &lt; 0\)</span> and the force is opposite to <span class="math inline">\(\mathbf{B}\)</span>. Since <span class="math inline">\(\mathbf{B}\)</span> points down, the force points up. On the right, <span class="math inline">\(\mathbf{B}\)</span> points out of <span class="math inline">\(V\)</span>, so <span class="math inline">\(\mathbf{B} \cdot \mathrm{d} \mathbf{S} &gt; 0\)</span> and the force is along <span class="math inline">\(\mathbf{B}\)</span>, which also points up. The horizontal components cancel. The magnetic pressure, arising from the squeezing of the field lines below the prominence, also contributes, but is subdominant. We work out a simple model of this configuration in <a href="#exr-tension-prominence" class="quarto-xref">Exercise&nbsp;<span>21.1</span></a>.</p>
 <p>The attentive reader might have noticed that the term <span class="math inline">\(\mathbf{B}\mathbf{B} \cdot \mathrm{d} \mathbf{S}\)</span> gives a force along <span class="math inline">\(\mathbf{B}\)</span>, with magnitude <span class="math inline">\(B^2 | \hat{\mathbf{b}} \cdot \mathrm{d} \mathbf{S} | / \mu_0\)</span>. How can this be possible? We have seen that the magnetic force is always perpendicular to <span class="math inline">\(\mathbf{B}\)</span>. The point is that this term represents the net force from the magnetic tension on the whole volume <span class="math inline">\(V\)</span>, not the force at a specific point. In other words, we should not confuse the force on individual fluid elements, which is always perpendicular to <span class="math inline">\(\mathbf{B}\)</span>, with the net force on a control volume, which can be in any direction.</p>
@@ -845,7 +845,7 @@ p + \frac{B_z^2}{2 \mu_0} = \mathrm{const} .
 B_z = B_{\infty} \tanh (x / w), \qquad w = \frac{2 B_x}{B_{\infty}} \frac{c_{\mathrm{iso}}^2}{g},
 \tag{21.32}\]</span></span> and find <span class="math inline">\(\rho (x)\)</span>. Sketch the field lines.</p></li>
 <li><p>Show that the mass per unit area of the sheet is <span id="eq-tension-ks-mass"><span class="math display">\[
-\Sigma = \int_{- \infty}^{\infty} \rho \, \mathrm{d} x = \frac{2 B_x B_{\infty}}{\mu_0 g} .
+\Sigma = \int_{- \infty}^{\infty} \rho\, \mathrm{d} x = \frac{2 B_x B_{\infty}}{\mu_0 g} .
 \tag{21.33}\]</span></span> Evaluate <span class="math inline">\(w\)</span>, the central number density <span class="math inline">\(n (0)\)</span> and <span class="math inline">\(\Sigma\)</span> for <span class="math inline">\(B_x = 1\,\mathrm{mT}\)</span> (<span class="math inline">\(10\,\mathrm{G}\)</span>), <span class="math inline">\(B_{\infty} = 0.2\,\mathrm{mT}\)</span> (<span class="math inline">\(2\,\mathrm{G}\)</span>), <span class="math inline">\(T = 7000\,\mathrm{K}\)</span>, mean molecular weight <span class="math inline">\(\mu = 0.6\)</span>, and <span class="math inline">\(g = 270\,\mathrm{m\,s^{-2}}\)</span>. Compare with observed prominences, which have widths of a few thousand km and densities <span class="math inline">\(n \sim 10^{10}\)</span>–<span class="math inline">\(10^{11}\,\mathrm{cm^{-3}}\)</span>.</p></li>
 </ol>
 </div>

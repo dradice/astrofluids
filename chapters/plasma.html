@@ -72,9 +72,9 @@ div.csl-indent {
 <script id="quarto-axe-checker-options" type="text/plain">dHJ1ZQ==</script>
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-6fad8067fca3f0d3deaad148c4208e30.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-17c11bfb9c2ce41ce23a8c82cecc4c2f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-6fad8067fca3f0d3deaad148c4208e30.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-09765bc7177842cc228ad62f20052a67.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-c1bcdac81c6bc25be869bc58a487a70b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-09765bc7177842cc228ad62f20052a67.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -675,11 +675,11 @@ F_r = e \partial_r \Phi .
 \tag{18.12}\]</span></span> From the Poisson equation <span id="eq-plasma-13"><span class="math display">\[
 \nabla \cdot \nabla \Phi = - \frac{q}{\epsilon_0} .
 \tag{18.13}\]</span></span> Integrating both sides over a sphere of radius <span class="math inline">\(r\)</span>, we find <span id="eq-plasma-14"><span class="math display">\[
-- \frac{1}{\epsilon_0} \int_V q \mathrm{d} V = - \frac{Q}{\epsilon_0} = \int_V \nabla \cdot \nabla \Phi
+- \frac{1}{\epsilon_0} \int_V q\, \mathrm{d} V = - \frac{Q}{\epsilon_0} = \int_V \nabla \cdot \nabla \Phi\,
 \mathrm{d} V.
 \tag{18.14}\]</span></span> The RHS gives (using the divergence theorem) <span id="eq-plasma-15"><span class="math display">\[
-\int_V \nabla \cdot \nabla \Phi \mathrm{d} V = \int_S \nabla \Phi \cdot
-\hat{\mathbf{r}} \mathrm{d} S = 4 \pi r^2 \partial_r \Phi \Longrightarrow
+\int_V \nabla \cdot \nabla \Phi\, \mathrm{d} V = \int_S \nabla \Phi \cdot
+\hat{\mathbf{r}}\, \mathrm{d} S = 4 \pi r^2 \partial_r \Phi \Longrightarrow
 \partial_r \Phi = - \frac{Q}{4 \pi \epsilon_0 r^2} \Longrightarrow F_r = - \frac{Qe}{4 \pi \epsilon_0 r^2} .
 \tag{18.15}\]</span></span> So the electron is attracted by the sphere if <span class="math inline">\(Q &gt; 0\)</span>, and repelled if <span class="math inline">\(Q &lt; 0\)</span>.</p>
 </div>
@@ -1081,13 +1081,13 @@ t_p = \int_0^d \frac{\mathrm{d} s}{v_g (\omega)},
 \omega_p = \sqrt{\frac{ne^2}{\epsilon_0 m_e}},
 \tag{18.56}\]</span></span> where <span class="math inline">\(n\)</span> is the number density of free electrons, and that <span class="math inline">\(\omega \gg \omega_p\)</span>. Show that <span id="eq-plasma-ws3"><span class="math display">\[
 t_p (\omega) \approx \frac{d}{c} + \frac{1}{2 c \omega^2}  \int_0^d
-\omega_p^2 \mathrm{d} s.
+\omega_p^2\, \mathrm{d} s.
 \tag{18.57}\]</span></span></p></li>
 <li><p>Show that <span id="eq-plasma-ws4"><span class="math display">\[
 \frac{\mathrm{d} t_p}{\mathrm{d} \omega} = - \frac{e^2}{\epsilon_0 c m_e \omega^3}
 \mathrm{DM},
 \tag{18.58}\]</span></span> where DM is the dispersion measure: <span id="eq-plasma-ws5"><span class="math display">\[
-\mathrm{DM} = \int_0^d n \mathrm{d} s.
+\mathrm{DM} = \int_0^d n\, \mathrm{d} s.
 \tag{18.59}\]</span></span></p></li>
 <li><p>Compute the DM for FRB 010724. In the direction of this source, the DM due to free electrons within the Milky Way is estimated to be <span class="math inline">\(\mathrm{DM} = 25\,\mathrm{cm^{-3}\,pc}\)</span>. Is this source extragalactic? [Remember that <span class="math inline">\(\omega = 2 \pi f\)</span>. It is convenient to plot <span class="math inline">\(t_p\)</span> against <span class="math inline">\(1 / f^2\)</span>.]</p></li>
 </ol>

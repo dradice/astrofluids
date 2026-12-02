@@ -72,9 +72,9 @@ div.csl-indent {
 <script id="quarto-axe-checker-options" type="text/plain">dHJ1ZQ==</script>
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-6fad8067fca3f0d3deaad148c4208e30.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-17c11bfb9c2ce41ce23a8c82cecc4c2f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-6fad8067fca3f0d3deaad148c4208e30.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-09765bc7177842cc228ad62f20052a67.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-c1bcdac81c6bc25be869bc58a487a70b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-09765bc7177842cc228ad62f20052a67.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -625,10 +625,10 @@ Figure&nbsp;4.1: Force diagram for a fluid element in a static water container.
 <p>However, there is a class of fluids, known as <strong>perfect fluids</strong>, for which the internal forces are particularly simple. In a perfect fluid the surface forces are assumed to be always directed along the perpendicular to each face, also when the fluid is in motion (as is the case in <a href="#fig-euler-pressure-gradient" class="quarto-xref">Figure&nbsp;<span>4.1</span></a>). The problem of finding the internal forces thus reduces to that of finding a scalar quantity, called the <strong>pressure</strong>, that gives the magnitude of the force per unit area across each face of the fluid element. One can show, by considering the forces acting on a small wedge of fluid, that this magnitude does not depend on the orientation of the face<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a>: <span id="eq-euler-5"><span class="math display">\[
 p = \text{``force per unit area''} \qquad [\mathrm{Pa} = \mathrm{N} \, \mathrm{m}^{- 2}] .
 \tag{4.5}\]</span></span> In particular, for a perfect fluid the force exerted by the fluid on an infinitesimal surface with outward-directed area element <span class="math inline">\(\mathrm{d} \mathbf{A}\)</span> is <span id="eq-euler-6"><span class="math display">\[
-\mathrm{d} \mathbf{F}= - p \mathrm{d} \mathbf{A}.
+\mathrm{d} \mathbf{F}= - p\, \mathrm{d} \mathbf{A}.
 \tag{4.6}\]</span></span> In most cases the pressure is positive <span class="math inline">\(p &gt; 0\)</span>, so a fluid element, or equivalently an object immersed in a fluid, is subject to compression.</p>
 <p>The concept of perfect fluid is an idealization of reality, but, in practice, liquids and gases can be considered as perfect fluids to very good approximation in most situations. More generally, because the force needs to transform under basis change in the same way as a vector, it can be shown that internal forces can be written as <span id="eq-euler-7"><span class="math display">\[
-\mathrm{d} \mathbf{F}=\mathbf{T} \mathrm{d} \mathbf{A},
+\mathrm{d} \mathbf{F}=\mathbf{T}\, \mathrm{d} \mathbf{A},
 \tag{4.7}\]</span></span> where <span class="math inline">\(\mathbf{T}\)</span> is a matrix that depends on the properties of the fluid, the so-called <strong>stress tensor</strong> of the fluid. The perfect fluid is the special case of this general theory in which <span id="eq-euler-8"><span class="math display">\[
 \mathbf{T}= - p\mathbf{I},
 \tag{4.8}\]</span></span> where <span class="math inline">\(\mathbf{I}\)</span> is the identity matrix. We will encounter examples of non-perfect fluids later in the course (<a href="turbulence.html" class="quarto-xref"><span>Chapter 17</span></a> and <a href="viscous-flows.html" class="quarto-xref"><span>Chapter 15</span></a>).</p>
@@ -638,8 +638,8 @@ p = \text{``force per unit area''} \qquad [\mathrm{Pa} = \mathrm{N} \, \mathrm{m
 <p>We can now consider the net acceleration of the fluid element in the vertical direction. There are three forces to consider: the force of gravity, and the forces at the bottom and at the top of <span class="math inline">\(\mathcal{V}\)</span>. The forces from the side do not contribute, since they are orthogonal to the <span class="math inline">\(z\)</span>-direction. Putting everything together we find: <span id="eq-euler-9"><span class="math display">\[
 \mathcal{M} \frac{\mathrm{d} v_z}{\mathrm{d} t} = - \left[ p \left( z =
 \tfrac{\mathrm{d} z}{2} \right) - p \left( z = - \tfrac{\mathrm{d} z}{2} \right)
-\right] \mathrm{d} A +\mathcal{M}g_z,
-\tag{4.9}\]</span></span> where <span class="math inline">\(\mathrm{d} A = \mathrm{d} x \mathrm{d} y\)</span>, and <span class="math inline">\(\mathcal{M}= \rho V = \rho \mathrm{d} x \mathrm{d} y \mathrm{d} z\)</span>. Dividing both terms by <span class="math inline">\(V\)</span> gives <span id="eq-euler-acceleration-balance-vertical"><span class="math display">\[
+\right]\, \mathrm{d} A +\mathcal{M}g_z,
+\tag{4.9}\]</span></span> where <span class="math inline">\(\mathrm{d} A = \mathrm{d} x\, \mathrm{d} y\)</span>, and <span class="math inline">\(\mathcal{M}= \rho V = \rho\, \mathrm{d} x\, \mathrm{d} y\, \mathrm{d} z\)</span>. Dividing both terms by <span class="math inline">\(V\)</span> gives <span id="eq-euler-acceleration-balance-vertical"><span class="math display">\[
 \rho \frac{\mathrm{d} v_z}{\mathrm{d} t} = - \frac{1}{\mathrm{d} z}  \left[ p \left( z =
 \tfrac{\mathrm{d} z}{2} \right) - p \left( z = - \tfrac{\mathrm{d} z}{2} \right)
 \right] + \rho g_z = - \partial_z p + \rho g_z .
@@ -673,7 +673,7 @@ p = \text{``force per unit area''} \qquad [\mathrm{Pa} = \mathrm{N} \, \mathrm{m
 <p>We can take <span class="math inline">\(z\)</span> to be the vertical coordinate, pointing upwards, with <span class="math inline">\(z = 0\)</span> being the bottom of the tank and <span class="math inline">\(z = d &gt; 0\)</span> being the surface of the liquid. The force balance in the <span class="math inline">\(z\)</span>-direction is <span id="eq-euler-15"><span class="math display">\[
 \partial_z p = - \rho g,
 \tag{4.15}\]</span></span> where <span class="math inline">\(g &gt; 0\)</span> is the gravitational acceleration. Integrating this equation from the surface, we find <span id="eq-euler-16"><span class="math display">\[
-p (z) = p_0 + \int_z^d \rho g \mathrm{d} z' = p_0 + \rho g (d - z).
+p (z) = p_0 + \int_z^d \rho\, g\, \mathrm{d} z' = p_0 + \rho g (d - z).
 \tag{4.16}\]</span></span> The pressure at the bottom of the tank is <span class="math inline">\(p_0 + \rho gd\)</span>. For water, <span class="math inline">\(\rho \approx 1\,\mathrm{g\,cm^{-3}} = 10^3\,\mathrm{kg\,m^{-3}}\)</span>, so for <span class="math inline">\(d = 10\,\mathrm{m}\)</span> we find <span class="math inline">\(\rho g d \approx 10^5\,\mathrm{Pa}\)</span>, which is about one atmosphere. In other words, every <span class="math inline">\(10\,\mathrm{m}\)</span> of water adds about one atmosphere of pressure.</p>
 </div>
 </div>
@@ -688,8 +688,8 @@ p (z) = p_0 + \int_z^d \rho g \mathrm{d} z' = p_0 + \rho g (d - z).
 </div>
 <div class="callout-body-container callout-body">
 <p>Consider a body of volume <span class="math inline">\(V\)</span> fully immersed in a fluid at rest. What is the net force exerted by the fluid on the body?</p>
-<p>The force is obtained by integrating <a href="#eq-euler-6" class="quarto-xref">Equation&nbsp;<span>4.6</span></a> over the surface <span class="math inline">\(\partial V\)</span> of the body. Using a variant of the divergence theorem, <span class="math inline">\(\oint_{\partial V} p \mathrm{d} \mathbf{A} = \int_V \nabla p \mathrm{d} V\)</span>, we find <span id="eq-euler-archimedes-1"><span class="math display">\[
-\mathbf{F}_b = - \oint_{\partial V} p \mathrm{d} \mathbf{A} = - \int_V \nabla p \mathrm{d} V .
+<p>The force is obtained by integrating <a href="#eq-euler-6" class="quarto-xref">Equation&nbsp;<span>4.6</span></a> over the surface <span class="math inline">\(\partial V\)</span> of the body. Using a variant of the divergence theorem, <span class="math inline">\(\oint_{\partial V} p\, \mathrm{d} \mathbf{A} = \int_V \nabla p\, \mathrm{d} V\)</span>, we find <span id="eq-euler-archimedes-1"><span class="math display">\[
+\mathbf{F}_b = - \oint_{\partial V} p\, \mathrm{d} \mathbf{A} = - \int_V \nabla p\, \mathrm{d} V .
 \tag{4.17}\]</span></span> The pressure in the fluid does not know about the body: it is the same pressure that would be there if the body were replaced by fluid. So, from <a href="#eq-euler-11" class="quarto-xref">Equation&nbsp;<span>4.11</span></a> with <span class="math inline">\(\mathbf{v} = 0\)</span>, <span class="math inline">\(\nabla p = \rho_f \mathbf{g}\)</span>, where <span class="math inline">\(\rho_f\)</span> is the density of the fluid. If <span class="math inline">\(\rho_f\)</span> is constant, we find <span id="eq-euler-archimedes-2"><span class="math display">\[
 \mathbf{F}_b = - \rho_f V \mathbf{g} = \rho_f V g \hat{\mathbf{z}} .
 \tag{4.18}\]</span></span> The body is pushed upwards with a force equal to the weight of the fluid it displaces. This is Archimedes’ principle. Note that only the gradient of <span class="math inline">\(p\)</span> enters in this result. For example, increasing the atmospheric pressure <span class="math inline">\(p_0\)</span> at the surface of the fluid does not change the force on the body.</p>

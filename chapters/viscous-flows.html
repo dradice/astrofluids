@@ -72,9 +72,9 @@ div.csl-indent {
 <script id="quarto-axe-checker-options" type="text/plain">dHJ1ZQ==</script>
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-6fad8067fca3f0d3deaad148c4208e30.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-17c11bfb9c2ce41ce23a8c82cecc4c2f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-6fad8067fca3f0d3deaad148c4208e30.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-09765bc7177842cc228ad62f20052a67.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-c1bcdac81c6bc25be869bc58a487a70b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-09765bc7177842cc228ad62f20052a67.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -649,7 +649,7 @@ P (t, x \pm \Delta x) &amp;= P (t, x) \pm \Delta x \, \frac{\partial P}{\partial
 \boxed{\frac{\partial P}{\partial t} = D \frac{\partial^2 P}{\partial x^2},}
 \tag{15.6}\]</span></span> where <span id="eq-visc-diffusion-coefficient"><span class="math display">\[
 D = \frac{\Delta x^2}{2 \Delta t}
-\tag{15.7}\]</span></span> is the <strong>diffusion coefficient</strong>. This is the same combination we found in <a href="#eq-visc-random-walk-scale" class="quarto-xref">Equation&nbsp;<span>15.2</span></a>. In the continuum limit, <span class="math inline">\(P (t, x)\)</span> becomes a <em>probability distribution function</em> (pdf), meaning that <span class="math inline">\(P (t, x) \mathrm{d} x\)</span> is the probability of finding the particle between <span class="math inline">\(x\)</span> and <span class="math inline">\(x + \mathrm{d} x\)</span> at time <span class="math inline">\(t\)</span>.</p>
+\tag{15.7}\]</span></span> is the <strong>diffusion coefficient</strong>. This is the same combination we found in <a href="#eq-visc-random-walk-scale" class="quarto-xref">Equation&nbsp;<span>15.2</span></a>. In the continuum limit, <span class="math inline">\(P (t, x)\)</span> becomes a <em>probability distribution function</em> (pdf), meaning that <span class="math inline">\(P (t, x)\, \mathrm{d} x\)</span> is the probability of finding the particle between <span class="math inline">\(x\)</span> and <span class="math inline">\(x + \mathrm{d} x\)</span> at time <span class="math inline">\(t\)</span>.</p>
 <p>The diffusion coefficient has units of <span class="math inline">\(\mathrm{m^2\,s^{-1}}\)</span>, as in <a href="conservation-laws.html#eq-conserv-30" class="quarto-xref">Equation&nbsp;<span>6.30</span></a>. For the photon, <span class="math inline">\(\Delta x\)</span> is the mean free path <span class="math inline">\(\lambda\)</span> and <span class="math inline">\(D = \lambda c / 2\)</span>. This agrees with <a href="conservation-laws.html#eq-conserv-ch6-eq-fick-law" class="quarto-xref">Equation&nbsp;<span>6.28</span></a>, apart from the factor <span class="math inline">\(1/2\)</span> in place of <span class="math inline">\(1/3\)</span>. The exact factor depends on the number of dimensions and on the distribution of the distances traveled between two scatterings, which in our model are all equal to <span class="math inline">\(\Delta x\)</span>.</p>
 <p>The solution of <a href="#eq-visc-diffusion" class="quarto-xref">Equation&nbsp;<span>15.6</span></a> for a particle that starts at <span class="math inline">\(x = 0\)</span>, that is with <span class="math inline">\(P (0, x) = \delta (x)\)</span>, is called the <strong>fundamental solution</strong>: <span id="eq-visc-fundamental-solution"><span class="math display">\[
 \Gamma (t, x) = \frac{1}{\sqrt{4 \pi D t}} \mathrm{e}^{- \frac{x^2}{4 D t}} .
@@ -757,16 +757,16 @@ t_{\mathrm{visc}} \sim \frac{L^2}{\nu} \sim 5 \times 10^{22}\,\mathrm{s} \approx
 \tag{15.25}\]</span></span> The last term is new and describes the <strong>viscous dissipation</strong> of kinetic energy.</p>
 <p>Consider first the incompressible case. Integrating over a volume <span class="math inline">\(V\)</span>, we find <span id="eq-visc-dissipation-shear"><span class="math display">\[
 \begin{aligned}
-\int_V (\nabla \cdot \boldsymbol{\tau}) \cdot \mathbf{v} \mathrm{d} V &amp;= \int_V \rho \nu \nabla^2 \mathbf{v} \cdot \mathbf{v} \mathrm{d} V \\
-&amp;= \int_V \rho \nu \nabla \cdot \left[ \nabla \left( \tfrac{1}{2} v^2 \right) \right] \mathrm{d} V \\
-&amp;\quad {} - \rho \nu \int_V | \nabla \mathbf{v} |^2 \mathrm{d} V .
+\int_V (\nabla \cdot \boldsymbol{\tau}) \cdot \mathbf{v}\, \mathrm{d} V &amp;= \int_V \rho\, \nu\, \nabla^2 \mathbf{v} \cdot \mathbf{v}\, \mathrm{d} V \\
+&amp;= \int_V \rho\, \nu\, \nabla \cdot \left[ \nabla \left( \tfrac{1}{2} v^2 \right) \right]\, \mathrm{d} V \\
+&amp;\quad {} - \rho\, \nu \int_V | \nabla \mathbf{v} |^2\, \mathrm{d} V .
 \end{aligned}
-\tag{15.26}\]</span></span> The first term on the RHS can be written as a surface integral using the divergence theorem, and it vanishes if, for example, the fluid is at rest on the boundary of <span class="math inline">\(V\)</span>. So the shear viscosity always decreases the kinetic energy of the flow, and it does so at a rate proportional to <span class="math inline">\(\int_V | \nabla \mathbf{v} |^2 \mathrm{d} V\)</span>. For an incompressible flow, and if the boundary terms vanish, this integral is equal to <span class="math inline">\(\int_V | \boldsymbol{\omega} |^2 \mathrm{d} V\)</span>, where <span class="math inline">\(\boldsymbol{\omega} = \nabla \times \mathbf{v}\)</span> is the vorticity (<a href="winds-and-accretion.html#eq-wind-vorticity-def" class="quarto-xref">Equation&nbsp;<span>13.2</span></a>). This is the <strong>enstrophy</strong> of the flow. We will use this result in <a href="turbulence.html" class="quarto-xref"><span>Chapter 17</span></a> (<a href="turbulence.html#eq-turb-11" class="quarto-xref">Equation&nbsp;<span>17.11</span></a>).</p>
+\tag{15.26}\]</span></span> The first term on the RHS can be written as a surface integral using the divergence theorem, and it vanishes if, for example, the fluid is at rest on the boundary of <span class="math inline">\(V\)</span>. So the shear viscosity always decreases the kinetic energy of the flow, and it does so at a rate proportional to <span class="math inline">\(\int_V | \nabla \mathbf{v} |^2\, \mathrm{d} V\)</span>. For an incompressible flow, and if the boundary terms vanish, this integral is equal to <span class="math inline">\(\int_V | \boldsymbol{\omega} |^2\, \mathrm{d} V\)</span>, where <span class="math inline">\(\boldsymbol{\omega} = \nabla \times \mathbf{v}\)</span> is the vorticity (<a href="winds-and-accretion.html#eq-wind-vorticity-def" class="quarto-xref">Equation&nbsp;<span>13.2</span></a>). This is the <strong>enstrophy</strong> of the flow. We will use this result in <a href="turbulence.html" class="quarto-xref"><span>Chapter 17</span></a> (<a href="turbulence.html#eq-turb-11" class="quarto-xref">Equation&nbsp;<span>17.11</span></a>).</p>
 <p>If instead the flow is compressible and <span class="math inline">\(\nu = 0\)</span>, we find <span id="eq-visc-dissipation-bulk"><span class="math display">\[
 \begin{aligned}
-\int_V (\nabla \cdot \boldsymbol{\tau}) \cdot \mathbf{v} \mathrm{d} V &amp;= \zeta \int_V \nabla (\nabla \cdot \mathbf{v}) \cdot \mathbf{v} \mathrm{d} V \\
-&amp;= \zeta \int_V \nabla \cdot \left[ (\nabla \cdot \mathbf{v}) \mathbf{v} \right] \mathrm{d} V \\
-&amp;\quad {} - \zeta \int_V (\nabla \cdot \mathbf{v})^2 \mathrm{d} V .
+\int_V (\nabla \cdot \boldsymbol{\tau}) \cdot \mathbf{v}\, \mathrm{d} V &amp;= \zeta \int_V \nabla (\nabla \cdot \mathbf{v}) \cdot \mathbf{v}\, \mathrm{d} V \\
+&amp;= \zeta \int_V \nabla \cdot \left[ (\nabla \cdot \mathbf{v})\, \mathbf{v} \right]\, \mathrm{d} V \\
+&amp;\quad {} - \zeta \int_V (\nabla \cdot \mathbf{v})^2\, \mathrm{d} V .
 \end{aligned}
 \tag{15.27}\]</span></span> Once again, the first term on the RHS is a surface term that vanishes for suitable boundary conditions. So the bulk viscosity dissipates kinetic energy whenever the fluid is compressed or expanded. As we will see next, the kinetic energy lost to viscous dissipation is not destroyed, but it is converted into internal energy.</p>
 </section>
@@ -774,16 +774,16 @@ t_{\mathrm{visc}} \sim \frac{L^2}{\nu} \sim 5 \times 10^{22}\,\mathrm{s} \approx
 <h2 data-number="15.4" class="anchored" data-anchor-id="sec-visc-navier-stokes"><span class="header-section-number">15.4</span> The Navier–Stokes equations</h2>
 <p>To complete the description of a viscous fluid, we need an equation for the total energy. The rate of change of the energy in a fixed region <span class="math inline">\(\Omega\)</span> is given by the work done by external forces in <span class="math inline">\(\Omega\)</span>, plus the work done by the stresses on the boundary <span class="math inline">\(\partial \Omega\)</span>, minus the energy carried out of <span class="math inline">\(\Omega\)</span> by the flow and by the heat flux <span class="math inline">\(\mathbf{F}_{\mathrm{heat}}\)</span>: <span id="eq-visc-energy-integral"><span class="math display">\[
 \begin{aligned}
-&amp;\frac{\partial}{\partial t} \int_{\Omega} \rho \left( \varepsilon + \tfrac{1}{2} v^2 \right) \mathrm{d} V \\
-&amp;\quad = \int_{\Omega} \mathbf{f} \cdot \mathbf{v} \mathrm{d} V + \int_{\partial \Omega} \mathbf{v} \cdot \mathbf{T} \cdot \mathbf{n} \mathrm{d} A \\
-&amp;\qquad {} - \int_{\partial \Omega} \left[ \rho \left( \varepsilon + \tfrac{1}{2} v^2 \right) \mathbf{v} + \mathbf{F}_{\mathrm{heat}} \right] \cdot \mathbf{n} \mathrm{d} A .
+&amp;\frac{\partial}{\partial t} \int_{\Omega} \rho \left( \varepsilon + \tfrac{1}{2} v^2 \right)\, \mathrm{d} V \\
+&amp;\quad = \int_{\Omega} \mathbf{f} \cdot \mathbf{v}\, \mathrm{d} V + \int_{\partial \Omega} \mathbf{v} \cdot \mathbf{T} \cdot \mathbf{n}\, \mathrm{d} A \\
+&amp;\qquad {} - \int_{\partial \Omega} \left[ \rho \left( \varepsilon + \tfrac{1}{2} v^2 \right)\, \mathbf{v} + \mathbf{F}_{\mathrm{heat}} \right] \cdot \mathbf{n}\, \mathrm{d} A .
 \end{aligned}
-\tag{15.28}\]</span></span> Here <span class="math inline">\(\mathbf{T} \cdot \mathbf{n} \mathrm{d} A\)</span> is the force exerted on the surface element <span class="math inline">\(\mathrm{d} A\)</span> by the fluid outside of <span class="math inline">\(\Omega\)</span> (for an ideal fluid it is <span class="math inline">\(- p \mathbf{n} \mathrm{d} A\)</span>), so <span class="math inline">\(\mathbf{v} \cdot \mathbf{T} \cdot \mathbf{n} \mathrm{d} A\)</span> is the work done per unit time by this force. Using the divergence theorem, we can rewrite this as <span id="eq-visc-energy-integral-2"><span class="math display">\[
+\tag{15.28}\]</span></span> Here <span class="math inline">\(\mathbf{T} \cdot \mathbf{n}\, \mathrm{d} A\)</span> is the force exerted on the surface element <span class="math inline">\(\mathrm{d} A\)</span> by the fluid outside of <span class="math inline">\(\Omega\)</span> (for an ideal fluid it is <span class="math inline">\(- p\, \mathbf{n}\, \mathrm{d} A\)</span>), so <span class="math inline">\(\mathbf{v} \cdot \mathbf{T} \cdot \mathbf{n}\, \mathrm{d} A\)</span> is the work done per unit time by this force. Using the divergence theorem, we can rewrite this as <span id="eq-visc-energy-integral-2"><span class="math display">\[
 \begin{aligned}
 &amp;\int_{\Omega} \biggl\{ \frac{\partial \left[ \rho \left( \varepsilon + \frac{1}{2} v^2 \right) \right]}{\partial t} \\
 &amp;\quad {} + \nabla \cdot \biggl[ \left( \rho \varepsilon + \tfrac{1}{2} \rho v^2 \right) \mathbf{v} \\
-&amp;\qquad\quad {} - \mathbf{T} \cdot \mathbf{v} + \mathbf{F}_{\mathrm{heat}} \biggr] \biggr\} \mathrm{d} V \\
-&amp;\quad = \int_{\Omega} \mathbf{f} \cdot \mathbf{v} \mathrm{d} V,
+&amp;\qquad\quad {} - \mathbf{T} \cdot \mathbf{v} + \mathbf{F}_{\mathrm{heat}} \biggr] \biggr\}\, \mathrm{d} V \\
+&amp;\quad = \int_{\Omega} \mathbf{f} \cdot \mathbf{v}\, \mathrm{d} V,
 \end{aligned}
 \tag{15.29}\]</span></span> where we have used the fact that <span class="math inline">\(\mathbf{T}\)</span> is symmetric. Since this must hold for any region <span class="math inline">\(\Omega\)</span>, and using <span class="math inline">\(\mathbf{T} = - p \mathbf{I} + \boldsymbol{\tau}\)</span>, we obtain <span id="eq-visc-energy-total"><span class="math display">\[
 \begin{aligned}
@@ -817,7 +817,7 @@ t_{\mathrm{visc}} \sim \frac{L^2}{\nu} \sim 5 \times 10^{22}\,\mathrm{s} \approx
 \tag{15.34}\]</span></span> where <span class="math inline">\(\rho\)</span> is the mass density of the newly synthesized elements, <span class="math inline">\(\mathbf{v}\)</span> is the local velocity of the ISM, and <span class="math inline">\(D\)</span> is a diffusion coefficient.</p>
 <ol type="1">
 <li><p>Show that, under suitable assumptions, <span id="eq-visc-35"><span class="math display">\[
-\frac{\mathrm{d}}{\mathrm{d} t} \int_V \rho \mathrm{d}^3 \mathbf{r}= 0.
+\frac{\mathrm{d}}{\mathrm{d} t} \int_V \rho\, \mathrm{d}^3 \mathbf{r}= 0.
 \tag{15.35}\]</span></span></p></li>
 <li><p>Assume that <span class="math inline">\(\mathbf{v}= \mathrm{const}\)</span>, <span class="math inline">\(D = \mathrm{const} &gt; 0\)</span>, and look for solutions in the form <span id="eq-visc-ansatz"><span class="math display">\[
 \rho (t, \mathbf{x}) = \rho_0 \mathrm{e}^{\mathrm{i} (\mathbf{k} \cdot \mathbf{x}-

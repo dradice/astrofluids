@@ -52,9 +52,9 @@ ul.task-list li input[type="checkbox"] {
 <script id="quarto-axe-checker-options" type="text/plain">dHJ1ZQ==</script>
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-6fad8067fca3f0d3deaad148c4208e30.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-17c11bfb9c2ce41ce23a8c82cecc4c2f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-6fad8067fca3f0d3deaad148c4208e30.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-09765bc7177842cc228ad62f20052a67.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-c1bcdac81c6bc25be869bc58a487a70b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-09765bc7177842cc228ad62f20052a67.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -634,20 +634,20 @@ window.Quarto = {
 \tag{B.7}\]</span></span></p>
 <p>Integral theorems. For a region <span class="math inline">\(\Omega\)</span> with boundary <span class="math inline">\(\partial \Omega\)</span> and outward normal <span class="math inline">\(\mathbf{n}\)</span>, and for a surface <span class="math inline">\(A\)</span> bounded by the curve <span class="math inline">\(\partial A\)</span>: <span id="eq-eqs-gauss-stokes"><span class="math display">\[
 \begin{aligned}
-\int_{\Omega} \nabla \cdot \mathbf{F} \mathrm{d} V &amp;= \oint_{\partial \Omega} \mathbf{F} \cdot \mathbf{n} \mathrm{d} A, \\
-\int_{\Omega} \nabla f \mathrm{d} V &amp;= \oint_{\partial \Omega} f \mathbf{n} \mathrm{d} A, \\
-\int_{\Omega} \nabla \cdot \mathbf{T} \mathrm{d} V &amp;= \oint_{\partial \Omega} \mathbf{T} \cdot \mathbf{n} \mathrm{d} A, \\
+\int_{\Omega} \nabla \cdot \mathbf{F}\, \mathrm{d} V &amp;= \oint_{\partial \Omega} \mathbf{F} \cdot \mathbf{n}\, \mathrm{d} A, \\
+\int_{\Omega} \nabla f\, \mathrm{d} V &amp;= \oint_{\partial \Omega} f\, \mathbf{n}\, \mathrm{d} A, \\
+\int_{\Omega} \nabla \cdot \mathbf{T}\, \mathrm{d} V &amp;= \oint_{\partial \Omega} \mathbf{T} \cdot \mathbf{n}\, \mathrm{d} A, \\
 \int_A (\nabla \times \mathbf{F}) \cdot \mathrm{d} \mathbf{A} &amp;= \oint_{\partial A} \mathbf{F} \cdot \mathrm{d} \mathbf{l}.
 \end{aligned}
 \tag{B.8}\]</span></span> For a region <span class="math inline">\(\Omega (t)\)</span> moving with the fluid (Reynolds transport theorem): <span id="eq-eqs-reynolds"><span class="math display">\[
-\frac{\mathrm{d}}{\mathrm{d} t} \int_{\Omega (t)} f \mathrm{d} V = \int_{\Omega (t)} \frac{\partial f}{\partial t} \mathrm{d} V + \oint_{\partial \Omega (t)} f \mathbf{v} \cdot \mathbf{n} \mathrm{d} A.
+\frac{\mathrm{d}}{\mathrm{d} t} \int_{\Omega (t)} f\, \mathrm{d} V = \int_{\Omega (t)} \frac{\partial f}{\partial t}\, \mathrm{d} V + \oint_{\partial \Omega (t)} f\, \mathbf{v} \cdot \mathbf{n}\, \mathrm{d} A.
 \tag{B.9}\]</span></span></p>
 </section>
 <section id="curvilinear-coordinates" class="level2" data-number="B.2">
 <h2 data-number="B.2" class="anchored" data-anchor-id="curvilinear-coordinates"><span class="header-section-number">B.2</span> Curvilinear Coordinates</h2>
 <section id="cylindrical-coordinates-r-phi-z" class="level3" data-number="B.2.1">
 <h3 data-number="B.2.1" class="anchored" data-anchor-id="cylindrical-coordinates-r-phi-z"><span class="header-section-number">B.2.1</span> Cylindrical coordinates <span class="math inline">\((R, \phi, z)\)</span></h3>
-<p><span class="math inline">\(x = R \cos \phi\)</span>, <span class="math inline">\(y = R \sin \phi\)</span>, <span class="math inline">\(\mathrm{d} V = R \mathrm{d} R \mathrm{d} \phi \mathrm{d} z\)</span>, <span class="math inline">\(\partial_{\phi} \hat{\mathbf{R}} = \hat{\boldsymbol{\phi}}\)</span>, <span class="math inline">\(\partial_{\phi} \hat{\boldsymbol{\phi}} = - \hat{\mathbf{R}}\)</span>. <span id="eq-eqs-cyl-grad"><span class="math display">\[
+<p><span class="math inline">\(x = R \cos \phi\)</span>, <span class="math inline">\(y = R \sin \phi\)</span>, <span class="math inline">\(\mathrm{d} V = R\, \mathrm{d} R\, \mathrm{d} \phi\, \mathrm{d} z\)</span>, <span class="math inline">\(\partial_{\phi} \hat{\mathbf{R}} = \hat{\boldsymbol{\phi}}\)</span>, <span class="math inline">\(\partial_{\phi} \hat{\boldsymbol{\phi}} = - \hat{\mathbf{R}}\)</span>. <span id="eq-eqs-cyl-grad"><span class="math display">\[
 \begin{aligned}
 \nabla f &amp;= \partial_R f \, \hat{\mathbf{R}} + \frac{1}{R} \partial_{\phi} f \, \hat{\boldsymbol{\phi}} + \partial_z f \, \hat{\mathbf{z}}, \\
 \nabla \cdot \mathbf{A} &amp;= \frac{1}{R} \partial_R (R A_R) + \frac{1}{R} \partial_{\phi} A_{\phi} + \partial_z A_z, \\
@@ -675,7 +675,7 @@ window.Quarto = {
 </section>
 <section id="spherical-coordinates-r-theta-phi" class="level3" data-number="B.2.2">
 <h3 data-number="B.2.2" class="anchored" data-anchor-id="spherical-coordinates-r-theta-phi"><span class="header-section-number">B.2.2</span> Spherical coordinates <span class="math inline">\((r, \theta, \phi)\)</span></h3>
-<p><span class="math inline">\(x = r \sin \theta \cos \phi\)</span>, <span class="math inline">\(y = r \sin \theta \sin \phi\)</span>, <span class="math inline">\(z = r \cos \theta\)</span>, <span class="math inline">\(\mathrm{d} V = r^2 \sin \theta \mathrm{d} r \mathrm{d} \theta \mathrm{d} \phi\)</span>, <span class="math inline">\(\hat{\mathbf{z}} = \cos \theta \, \hat{\mathbf{r}} - \sin \theta \, \hat{\boldsymbol{\theta}}\)</span>. <span id="eq-eqs-sph-grad"><span class="math display">\[
+<p><span class="math inline">\(x = r \sin \theta \cos \phi\)</span>, <span class="math inline">\(y = r \sin \theta \sin \phi\)</span>, <span class="math inline">\(z = r \cos \theta\)</span>, <span class="math inline">\(\mathrm{d} V = r^2 \sin \theta\, \mathrm{d} r\, \mathrm{d} \theta\, \mathrm{d} \phi\)</span>, <span class="math inline">\(\hat{\mathbf{z}} = \cos \theta \, \hat{\mathbf{r}} - \sin \theta \, \hat{\boldsymbol{\theta}}\)</span>. <span id="eq-eqs-sph-grad"><span class="math display">\[
 \begin{aligned}
 \nabla f &amp;= \partial_r f \, \hat{\mathbf{r}} + \frac{1}{r} \partial_{\theta} f \, \hat{\boldsymbol{\theta}} + \frac{1}{r \sin \theta} \partial_{\phi} f \, \hat{\boldsymbol{\phi}}, \\
 \nabla \cdot \mathbf{A} &amp;= \frac{1}{r^2} \partial_r (r^2 A_r) + \frac{1}{r \sin \theta} \partial_{\theta} (\sin \theta A_{\theta}) \\
@@ -706,9 +706,9 @@ window.Quarto = {
 \rho = \mu m_u n, \qquad \mu = \sum_i Y_i \frac{m_i}{m_u}, \qquad X_i = \frac{\rho_i}{\rho}.
 \tag{B.17}\]</span></span> First law, also per unit mass with <span class="math inline">\(v = 1/\rho\)</span>, and the specific enthalpy <span class="math inline">\(h\)</span>: <span id="eq-eqs-first-law"><span class="math display">\[
 \begin{aligned}
-\mathrm{d} E &amp;= T \mathrm{d} S - p \mathrm{d} V, \\
-\mathrm{d} \varepsilon &amp;= T \mathrm{d} s - p \mathrm{d} v = T \mathrm{d} s + \frac{p}{\rho^2} \mathrm{d} \rho, \\
-h &amp;= \varepsilon + \frac{p}{\rho}, \qquad \mathrm{d} h = T \mathrm{d} s + \frac{\mathrm{d} p}{\rho}.
+\mathrm{d} E &amp;= T\, \mathrm{d} S - p\, \mathrm{d} V, \\
+\mathrm{d} \varepsilon &amp;= T\, \mathrm{d} s - p\, \mathrm{d} v = T\, \mathrm{d} s + \frac{p}{\rho^2}\, \mathrm{d} \rho, \\
+h &amp;= \varepsilon + \frac{p}{\rho}, \qquad \mathrm{d} h = T\, \mathrm{d} s + \frac{\mathrm{d} p}{\rho}.
 \end{aligned}
 \tag{B.18}\]</span></span> Ideal gas and <span class="math inline">\(\Gamma\)</span>-law equation of state, with <span class="math inline">\(u = \rho \varepsilon\)</span> the internal energy density (<span class="math inline">\(\Gamma = 5/3\)</span> for a monatomic gas, <span class="math inline">\(7/5\)</span> for a diatomic gas, <span class="math inline">\(4/3\)</span> for radiation): <span id="eq-eqs-eos"><span class="math display">\[
 p = n k_B T = \frac{\rho k_B T}{\mu m_u}, \qquad p = (\Gamma - 1) \rho \varepsilon = (\Gamma - 1) u.
@@ -746,11 +746,11 @@ B_{\nu} &amp;= \frac{2 h \nu^3}{c^2} \frac{1}{\mathrm{e}^{h \nu / k_B T} - 1}.
 \tag{B.26}\]</span></span> Gravity: potential, Poisson equation, and gravitational energy: <span id="eq-eqs-gravity"><span class="math display">\[
 \begin{aligned}
 \mathbf{g} &amp;= - \nabla \Psi, \qquad \nabla^2 \Psi = 4 \pi G \rho, \\
-\Psi (\mathbf{r}) &amp;= - G \int \frac{\rho (\mathbf{r}')}{|\mathbf{r} - \mathbf{r}'|} \mathrm{d}^3 r', \\
-W &amp;= \frac{1}{2} \int \rho \Psi \mathrm{d} V.
+\Psi (\mathbf{r}) &amp;= - G \int \frac{\rho (\mathbf{r}')}{|\mathbf{r} - \mathbf{r}'|}\, \mathrm{d}^3 r', \\
+W &amp;= \frac{1}{2} \int \rho\, \Psi\, \mathrm{d} V.
 \end{aligned}
 \tag{B.27}\]</span></span> Hydrostatic equilibrium, and the virial theorem for a system in equilibrium, with <span class="math inline">\(K\)</span> the kinetic energy: <span id="eq-eqs-hydrostatic-virial"><span class="math display">\[
-\nabla p = - \rho \nabla \Psi, \qquad 2 K + W + 3 \int p \mathrm{d} V = 0.
+\nabla p = - \rho \nabla \Psi, \qquad 2 K + W + 3 \int p\, \mathrm{d} V = 0.
 \tag{B.28}\]</span></span> Vorticity equation and Bernoulli’s constant, with <span class="math inline">\(\mathcal{H} = \int \mathrm{d} p / \rho\)</span> for a barotropic gas: <span id="eq-eqs-vorticity"><span class="math display">\[
 \begin{aligned}
 \boldsymbol{\omega} &amp;= \nabla \times \mathbf{v}, \qquad \mathcal{B} = \frac{1}{2} v^2 + \mathcal{H} + \Psi, \\
@@ -788,7 +788,7 @@ h_1 + \frac{1}{2} u_1^2 &amp;= h_2 + \frac{1}{2} u_2^2.
 \mathrm{Re} = \frac{L V}{\nu}.
 \tag{B.35}\]</span></span> Thin disks: surface density, Keplerian angular velocity, scale height, and <span class="math inline">\(\alpha\)</span> viscosity: <span id="eq-eqs-disks"><span class="math display">\[
 \begin{aligned}
-&amp; \Sigma = \int \rho \mathrm{d} z, \qquad \Omega = \left( \frac{G M}{R^3} \right)^{1 / 2}, \\
+&amp; \Sigma = \int \rho\, \mathrm{d} z, \qquad \Omega = \left( \frac{G M}{R^3} \right)^{1 / 2}, \\
 &amp; H = \frac{c_s}{\Omega}, \qquad \nu = \alpha c_s H.
 \end{aligned}
 \tag{B.36}\]</span></span></p>
@@ -848,8 +848,8 @@ a x^2 + b x + c = 0 &amp; \;\Rightarrow\; x = \frac{- b \pm \sqrt{b^2 - 4 a c}}{
 \end{aligned}
 \tag{B.45}\]</span></span> Some integrals: <span id="eq-eqs-integrals"><span class="math display">\[
 \begin{aligned}
-&amp; \int_{- \infty}^{\infty} \mathrm{e}^{- x^2} \mathrm{d} x = \sqrt{\pi}, \qquad \int \frac{\mathrm{d} x}{\cosh^2 x} = \tanh x, \\
-&amp; \int_0^{\pi} \sin \theta \cos^2 \theta \mathrm{d} \theta = \frac{2}{3}.
+&amp; \int_{- \infty}^{\infty} \mathrm{e}^{- x^2}\, \mathrm{d} x = \sqrt{\pi}, \qquad \int \frac{\mathrm{d} x}{\cosh^2 x} = \tanh x, \\
+&amp; \int_0^{\pi} \sin \theta \cos^2 \theta\, \mathrm{d} \theta = \frac{2}{3}.
 \end{aligned}
 \tag{B.46}\]</span></span></p>
 </section>

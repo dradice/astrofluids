@@ -72,9 +72,9 @@ div.csl-indent {
 <script id="quarto-axe-checker-options" type="text/plain">dHJ1ZQ==</script>
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-6fad8067fca3f0d3deaad148c4208e30.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-17c11bfb9c2ce41ce23a8c82cecc4c2f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-6fad8067fca3f0d3deaad148c4208e30.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-09765bc7177842cc228ad62f20052a67.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-c1bcdac81c6bc25be869bc58a487a70b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-09765bc7177842cc228ad62f20052a67.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -629,7 +629,7 @@ window.Quarto = {
 \tag{20.7}\]</span></span> The analogy between vorticity and magnetic field plays an important role in our understanding of MHD phenomena such as dynamos and is sometimes known as the Batchelor’s analogy.</p>
 <p>Consider now a surface <span class="math inline">\(S (t)\)</span> that moves with the fluid, and the magnetic flux across it <span id="eq-flux-8"><span class="math display">\[
 \Phi (t) = \int_{S (t)} \mathbf{B} \cdot \mathrm{d} \mathbf{A} .
-\tag{20.8}\]</span></span> The flux can change for two reasons: because <span class="math inline">\(\mathbf{B}\)</span> changes with time, and because the surface moves. In a time <span class="math inline">\(\mathrm{d} t\)</span>, each element <span class="math inline">\(\mathrm{d} \mathbf{l}\)</span> of the boundary <span class="math inline">\(C (t)\)</span> of the surface sweeps an area <span class="math inline">\(\mathbf{v} \mathrm{d} t \times \mathrm{d} \mathbf{l}\)</span>, so the boundary adds a flux <span class="math inline">\(\mathbf{B} \cdot (\mathbf{v} \mathrm{d} t \times \mathrm{d} \mathbf{l}) = - (\mathbf{v} \times \mathbf{B}) \cdot \mathrm{d} \mathbf{l} \, \mathrm{d} t\)</span>. Using Stokes’ theorem, we find <span id="eq-flux-9"><span class="math display">\[
+\tag{20.8}\]</span></span> The flux can change for two reasons: because <span class="math inline">\(\mathbf{B}\)</span> changes with time, and because the surface moves. In a time <span class="math inline">\(\mathrm{d} t\)</span>, each element <span class="math inline">\(\mathrm{d} \mathbf{l}\)</span> of the boundary <span class="math inline">\(C (t)\)</span> of the surface sweeps an area <span class="math inline">\(\mathbf{v}\, \mathrm{d} t \times \mathrm{d} \mathbf{l}\)</span>, so the boundary adds a flux <span class="math inline">\(\mathbf{B} \cdot (\mathbf{v}\, \mathrm{d} t \times \mathrm{d} \mathbf{l}) = - (\mathbf{v} \times \mathbf{B}) \cdot \mathrm{d} \mathbf{l}\, \mathrm{d} t\)</span>. Using Stokes’ theorem, we find <span id="eq-flux-9"><span class="math display">\[
 \boxed{
 \begin{aligned}
 \frac{\mathrm{d} \Phi}{\mathrm{d} t} &amp;= \int_{S (t)} \frac{\partial \mathbf{B}}{\partial t} \cdot \mathrm{d} \mathbf{A} - \oint_{C (t)} (\mathbf{v} \times \mathbf{B}) \cdot \mathrm{d} \mathbf{l} \\
@@ -724,13 +724,13 @@ B \sim \rho^{2 / 3} .
 \frac{\partial B}{\partial t} \sim \frac{\eta}{L^2} B =
 \frac{1}{T_{\mathrm{decay}}} B, \qquad T_{\mathrm{decay}} = \frac{L^2}{\eta} .
 \tag{20.18}\]</span></span> For many astrophysical applications <span class="math inline">\(L\)</span> is very large, so <span class="math inline">\(T_{\mathrm{decay}}\)</span> is very long. We will put actual numbers for <span class="math inline">\(\eta\)</span> and <span class="math inline">\(L\)</span> when we discuss the problem of star formation below. If the magnetic field has more than one characteristic scale, then the smaller scales will be dissipated more rapidly by the resistivity. This has the effect of “smoothing” the field lines. To quantify this, we can use the Fourier transform. Accordingly, we represent the magnetic field as a superposition of plane waves <span id="eq-flux-b-field-fourier"><span class="math display">\[
-\mathbf{B} (t, \mathbf{x}) = \int \mathrm{d}^3 \mathbf{k}
-\hat{\mathbf{B}}_{\mathbf{k}} (t) \mathrm{e}^{\mathrm{i} \mathbf{k} \cdot \mathbf{x}},
-\qquad \hat{\mathbf{B}}_{\mathbf{k}} = \frac{1}{(2 \pi)^3} \int \mathbf{B} (t, \mathbf{x}) \mathrm{e}^{- \mathrm{i} \mathbf{k} \cdot
-\mathbf{x}} \mathrm{d} V .
+\mathbf{B} (t, \mathbf{x}) = \int \mathrm{d}^3 \mathbf{k}\,
+\hat{\mathbf{B}}_{\mathbf{k}} (t)\, \mathrm{e}^{\mathrm{i} \mathbf{k} \cdot \mathbf{x}},
+\qquad \hat{\mathbf{B}}_{\mathbf{k}} = \frac{1}{(2 \pi)^3} \int \mathbf{B} (t, \mathbf{x})\, \mathrm{e}^{- \mathrm{i} \mathbf{k} \cdot
+\mathbf{x}}\, \mathrm{d} V .
 \tag{20.19}\]</span></span> Note that the <span class="math inline">\(\mathbf{k}= 0\)</span> mode of the B-field is proportional to the average value of the field in the volume <span class="math inline">\(V\)</span>: <span id="eq-flux-20"><span class="math display">\[
 \hat{\mathbf{B}}_0 = \frac{1}{(2 \pi)^3} \int \mathbf{B} (t,
-\mathbf{x}) \mathrm{d} V = \frac{V}{(2 \pi)^3} \langle \mathbf{B} \rangle .
+\mathbf{x})\, \mathrm{d} V = \frac{V}{(2 \pi)^3} \langle \mathbf{B} \rangle .
 \tag{20.20}\]</span></span> Inserting <a href="#eq-flux-b-field-fourier" class="quarto-xref">Equation&nbsp;<span>20.19</span></a> into <a href="#eq-flux-b-field-diffusion" class="quarto-xref">Equation&nbsp;<span>20.17</span></a>, we obtain: <span id="eq-flux-21"><span class="math display">\[
 \int \mathrm{d}^3 \mathbf{k}\mathrm{e}^{\mathrm{i} \mathbf{k} \cdot \mathbf{x}}  \left[
 \frac{\mathrm{d} \hat{\mathbf{B}}_{\mathbf{k}}}{\mathrm{d} t} + \eta k^2  \hat{\mathbf{B}}_{\mathbf{k}} \right] = 0
@@ -995,7 +995,7 @@ Figure&nbsp;20.12: Dipolar magnetic field of a sphere.
 <li><p>To first order in <span class="math inline">\(\epsilon\)</span>, the field lines are the curves <span class="math inline">\(x (z)\)</span> that solve <span id="eq-flux-hw2"><span class="math display">\[
 \frac{\mathrm{d} x}{\mathrm{d} z} = \frac{B_x}{B_0} .
 \tag{20.53}\]</span></span> Find these curves. Then compute the displacement of the fluid elements, <span id="eq-flux-hw3"><span class="math display">\[
-x (z, t) = \int v_x \mathrm{d} t ,
+x (z, t) = \int v_x\, \mathrm{d} t ,
 \tag{20.54}\]</span></span> and show that it gives the same curves. This is what we expect if the field lines are frozen into the plasma.</p></li>
 </ol>
 <p>Adapted from <span class="citation" data-cites="kulsrud2005">Kulsrud (<a href="#ref-kulsrud2005" role="doc-biblioref">2005</a>)</span>, Problem 3.1.</p>

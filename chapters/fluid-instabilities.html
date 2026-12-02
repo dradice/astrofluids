@@ -72,9 +72,9 @@ div.csl-indent {
 <script id="quarto-axe-checker-options" type="text/plain">dHJ1ZQ==</script>
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-6fad8067fca3f0d3deaad148c4208e30.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-17c11bfb9c2ce41ce23a8c82cecc4c2f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-6fad8067fca3f0d3deaad148c4208e30.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-09765bc7177842cc228ad62f20052a67.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-c1bcdac81c6bc25be869bc58a487a70b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-09765bc7177842cc228ad62f20052a67.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -635,15 +635,15 @@ f_z = - \partial_z p - \rho^* g = g \left[ \rho (z + \delta z) - \rho^* \right] 
 \rho^* = \rho + \left( \frac{\partial \rho}{\partial p} \right)_s \frac{\mathrm{d} p}{\mathrm{d} z} \delta z = \rho \left[ 1 + \frac{1}{\Gamma p} \frac{\mathrm{d} p}{\mathrm{d} z} \delta z \right] .
 \tag{14.2}\]</span></span> On the other hand, the density of the background at the new location is <span id="eq-inst-background-density"><span class="math display">\[
 \rho (z + \delta z) = \rho + \frac{\mathrm{d} \rho}{\mathrm{d} z} \delta z .
-\tag{14.3}\]</span></span> The fluid is stable if <span class="math inline">\(\rho^* \geq \rho (z + \delta z)\)</span> for <span class="math inline">\(\delta z &gt; 0\)</span>, that is if <span class="math inline">\((\rho / \Gamma p) \, \mathrm{d} p / \mathrm{d} z \geq \mathrm{d} \rho / \mathrm{d} z\)</span>. Since both the pressure and the density decrease with height, the condition for stability is <span id="eq-inst-stability"><span class="math display">\[
+\tag{14.3}\]</span></span> The fluid is stable if <span class="math inline">\(\rho^* \geq \rho (z + \delta z)\)</span> for <span class="math inline">\(\delta z &gt; 0\)</span>, that is if <span class="math inline">\((\rho / \Gamma p)\, \mathrm{d} p / \mathrm{d} z \geq \mathrm{d} \rho / \mathrm{d} z\)</span>. Since both the pressure and the density decrease with height, the condition for stability is <span id="eq-inst-stability"><span class="math display">\[
 \boxed{\frac{\rho}{\Gamma p} \left| \frac{\mathrm{d} p}{\mathrm{d} z} \right| \leq \left| \frac{\mathrm{d} \rho}{\mathrm{d} z} \right| .}
 \tag{14.4}\]</span></span> Note that <span class="math inline">\(\rho / \Gamma p = c_s^{- 2}\)</span>. In words, the density of the background has to decrease with height at least as fast as the density of a fluid element that is moved up adiabatically.</p>
 <section id="the-schwarzschild-criterion" class="level3" data-number="14.1.1">
 <h3 data-number="14.1.1" class="anchored" data-anchor-id="the-schwarzschild-criterion"><span class="header-section-number">14.1.1</span> The Schwarzschild criterion</h3>
 <p>For an ideal gas with uniform composition (constant <span class="math inline">\(\mu\)</span>), <span class="math inline">\(p = \rho k_B T / (\mu m_u)\)</span>, so <span id="eq-inst-ideal-gas"><span class="math display">\[
 \begin{aligned}
-\rho = \frac{\mu m_u p}{k_B T} \Longrightarrow \mathrm{d} \rho &amp;= \frac{\mu m_u}{k_B T} \mathrm{d} p - \frac{\mu m_u p}{k_B T^2} \mathrm{d} T \\
-&amp;= \frac{\rho}{p} \mathrm{d} p - \frac{\rho}{T} \mathrm{d} T .
+\rho = \frac{\mu m_u p}{k_B T} \Longrightarrow \mathrm{d} \rho &amp;= \frac{\mu m_u}{k_B T}\, \mathrm{d} p - \frac{\mu m_u p}{k_B T^2}\, \mathrm{d} T \\
+&amp;= \frac{\rho}{p}\, \mathrm{d} p - \frac{\rho}{T}\, \mathrm{d} T .
 \end{aligned}
 \tag{14.5}\]</span></span> Combining <a href="#eq-inst-element-density" class="quarto-xref">Equation&nbsp;<span>14.2</span></a>, <a href="#eq-inst-background-density" class="quarto-xref">Equation&nbsp;<span>14.3</span></a>, and <a href="#eq-inst-ideal-gas" class="quarto-xref">Equation&nbsp;<span>14.5</span></a>, we find <span id="eq-inst-density-difference"><span class="math display">\[
 \begin{aligned}
@@ -652,10 +652,10 @@ f_z = - \partial_z p - \rho^* g = g \left[ \rho (z + \delta z) - \rho^* \right] 
 \end{aligned}
 \tag{14.6}\]</span></span> So the condition for instability is that <span id="eq-inst-instability-T"><span class="math display">\[
 \frac{\mathrm{d} T}{\mathrm{d} z} &lt; \left( 1 - \frac{1}{\Gamma} \right) \frac{T}{p} \frac{\mathrm{d} p}{\mathrm{d} z} .
-\tag{14.7}\]</span></span> What is the meaning of the right-hand side? Suppose that the background is isentropic, <span class="math inline">\(p = p_0 (\rho / \rho_0)^{\Gamma}\)</span>. Then <span class="math inline">\(\mathrm{d} \rho = \rho \, \mathrm{d} p / (\Gamma p)\)</span> and <span id="eq-inst-adiabatic-gradient"><span class="math display">\[
+\tag{14.7}\]</span></span> What is the meaning of the right-hand side? Suppose that the background is isentropic, <span class="math inline">\(p = p_0 (\rho / \rho_0)^{\Gamma}\)</span>. Then <span class="math inline">\(\mathrm{d} \rho = \rho\, \mathrm{d} p / (\Gamma p)\)</span> and <span id="eq-inst-adiabatic-gradient"><span class="math display">\[
 \begin{aligned}
-\mathrm{d} p &amp;= \frac{k_B T}{\mu m_u} \mathrm{d} \rho + \frac{\rho k_B}{\mu m_u} \mathrm{d} T = \frac{1}{\Gamma} \mathrm{d} p + \frac{p}{T} \mathrm{d} T \\
-\Longrightarrow \mathrm{d} T &amp;= \left( 1 - \frac{1}{\Gamma} \right) \frac{T}{p} \mathrm{d} p .
+\mathrm{d} p &amp;= \frac{k_B T}{\mu m_u}\, \mathrm{d} \rho + \frac{\rho k_B}{\mu m_u}\, \mathrm{d} T = \frac{1}{\Gamma}\, \mathrm{d} p + \frac{p}{T}\, \mathrm{d} T \\
+\Longrightarrow \mathrm{d} T &amp;= \left( 1 - \frac{1}{\Gamma} \right)\, \frac{T}{p}\, \mathrm{d} p .
 \end{aligned}
 \tag{14.8}\]</span></span> So the right-hand side of <a href="#eq-inst-instability-T" class="quarto-xref">Equation&nbsp;<span>14.7</span></a> is the <strong>adiabatic temperature gradient</strong>, <span class="math inline">\((\mathrm{d} T / \mathrm{d} z)_{\mathrm{ad}}\)</span>, that is the temperature gradient that the fluid would have if it were isentropic, with the same pressure gradient. Since the temperature decreases with height, the condition for instability is <span id="eq-inst-schwarzschild"><span class="math display">\[
 \boxed{\left| \frac{\mathrm{d} T}{\mathrm{d} z} \right| &gt; \left| \frac{\mathrm{d} T}{\mathrm{d} z} \right|_{\mathrm{ad}} .}
@@ -806,9 +806,9 @@ k (c - V_1) X, &amp; x = 0^-, \\
 \tag{14.32}\]</span></span> so that <span id="eq-inst-sheet-jump"><span class="math display">\[
 \begin{aligned}
 0 &amp;= \int_{- \epsilon}^{\epsilon} \biggl[ (c - V) \left( \frac{\mathrm{d}^2 \Psi}{\mathrm{d} x^2} - k^2 \Psi \right) \\
-&amp;\qquad {} + \frac{\mathrm{d}^2 V}{\mathrm{d} x^2} \Psi \biggr] \mathrm{d} x \\
+&amp;\qquad {} + \frac{\mathrm{d}^2 V}{\mathrm{d} x^2} \Psi \biggr]\, \mathrm{d} x \\
 &amp;= \left[ (c - V) \frac{\mathrm{d} \Psi}{\mathrm{d} x} + \frac{\mathrm{d} V}{\mathrm{d} x} \Psi \right]_{- \epsilon}^{\epsilon} \\
-&amp;\qquad {} - k^2 \int_{- \epsilon}^{\epsilon} (c - V) \Psi \, \mathrm{d} x \\
+&amp;\qquad {} - k^2 \int_{- \epsilon}^{\epsilon} (c - V)\, \Psi\, \mathrm{d} x \\
 &amp;\xrightarrow{\epsilon \to 0} - k X \left[ (c - V_1)^2 + (c - V_2)^2 \right] ,
 \end{aligned}
 \tag{14.33}\]</span></span> where we have used <span class="math inline">\(\mathrm{d} V / \mathrm{d} x = 0\)</span> at <span class="math inline">\(x = \pm \epsilon\)</span> and the fact that the last integral vanishes as <span class="math inline">\(\epsilon \to 0\)</span>. So the dispersion relation is <span id="eq-inst-sheet-dispersion"><span class="math display">\[
@@ -881,9 +881,9 @@ Figure&nbsp;14.5: Sketch of the eigenvalues <span class="math inline">\(\omega =
 \tag{14.51}\]</span></span> where <span class="math inline">\(\mathcal{H}\)</span> and <span class="math inline">\(\mathcal{C}\)</span> are the heating and cooling rates per unit mass, and <span class="math inline">\(\mathcal{L}\)</span> is the <em>net cooling function</em>. In thermal equilibrium, heating and cooling balance, <span class="math inline">\(\mathcal{H} = \mathcal{C}\)</span>, so <span class="math inline">\(\mathcal{L} = 0\)</span>. As an example, we will consider <span id="eq-inst-thrm-cooling"><span class="math display">\[
     \mathcal{C} = A \rho T^\alpha, \qquad \mathcal{H} = \mathrm{const},
 \tag{14.52}\]</span></span> where <span class="math inline">\(A\)</span> and <span class="math inline">\(\alpha\)</span> are constants. For instance, the thermal bremsstrahlung emissivity per unit volume is proportional to <span class="math inline">\(\rho^2 T^{1/2}\)</span>, so <span class="math inline">\(\alpha = 1/2\)</span>. Note that we take the heating rate to be constant <em>per unit mass</em>, as is the case for cosmic-ray heating. The treatment that follows is, however, fully general.</p>
-<p>Before we examine the effect of perturbations, we rewrite <a href="#eq-inst-thrm-energy" class="quarto-xref">Equation&nbsp;<span>14.51</span></a> in a more convenient form. The second term on the LHS is just <span class="math inline">\(p \, \mathrm{d} v / \mathrm{d} t\)</span>, where <span class="math inline">\(v = 1/\rho\)</span> is the specific volume. For an ideal gas <span id="eq-inst-thrm-dpv"><span class="math display">\[
-    p v = \frac{k_B}{\mu m_u} T \Longrightarrow v \, \mathrm{d} p + p \, \mathrm{d} v = \frac{k_B}{\mu m_u} \mathrm{d} T .
-\tag{14.53}\]</span></span> Since the specific internal energy of an ideal gas depends only on the temperature, <span class="math inline">\(\mathrm{d} \varepsilon = c_v \mathrm{d} T\)</span>, and, using <a href="thermodynamics.html#eq-thermo-mayer" class="quarto-xref">Equation&nbsp;<span>2.23</span></a>, we can write <a href="#eq-inst-thrm-energy" class="quarto-xref">Equation&nbsp;<span>14.51</span></a> in two equivalent forms: <span id="eq-inst-thrm-first-law"><span class="math display">\[
+<p>Before we examine the effect of perturbations, we rewrite <a href="#eq-inst-thrm-energy" class="quarto-xref">Equation&nbsp;<span>14.51</span></a> in a more convenient form. The second term on the LHS is just <span class="math inline">\(p\, \mathrm{d} v / \mathrm{d} t\)</span>, where <span class="math inline">\(v = 1/\rho\)</span> is the specific volume. For an ideal gas <span id="eq-inst-thrm-dpv"><span class="math display">\[
+    p v = \frac{k_B}{\mu m_u} T \Longrightarrow v\, \mathrm{d} p + p\, \mathrm{d} v = \frac{k_B}{\mu m_u}\, \mathrm{d} T .
+\tag{14.53}\]</span></span> Since the specific internal energy of an ideal gas depends only on the temperature, <span class="math inline">\(\mathrm{d} \varepsilon = c_v\, \mathrm{d} T\)</span>, and, using <a href="thermodynamics.html#eq-thermo-mayer" class="quarto-xref">Equation&nbsp;<span>2.23</span></a>, we can write <a href="#eq-inst-thrm-energy" class="quarto-xref">Equation&nbsp;<span>14.51</span></a> in two equivalent forms: <span id="eq-inst-thrm-first-law"><span class="math display">\[
     c_v \frac{\mathrm{d} T}{\mathrm{d} t} - \frac{p}{\rho^2} \frac{\mathrm{d} \rho}{\mathrm{d} t} =
     c_p \frac{\mathrm{d} T}{\mathrm{d} t} - \frac{1}{\rho} \frac{\mathrm{d} p}{\mathrm{d} t} = - \mathcal{L} .
 \tag{14.54}\]</span></span></p>

@@ -72,9 +72,9 @@ div.csl-indent {
 <script id="quarto-axe-checker-options" type="text/plain">dHJ1ZQ==</script>
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-6fad8067fca3f0d3deaad148c4208e30.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-17c11bfb9c2ce41ce23a8c82cecc4c2f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-6fad8067fca3f0d3deaad148c4208e30.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-09765bc7177842cc228ad62f20052a67.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-c1bcdac81c6bc25be869bc58a487a70b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-09765bc7177842cc228ad62f20052a67.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -784,10 +784,10 @@ u_{\mathrm{B}},
 <p><span class="theorem-title"><strong>Exercise 19.1 (Angular momentum of the solar wind)</strong></span> &nbsp;</p>
 <ol type="1">
 <li><p>Starting from the equations of ideal MHD, show that the angular momentum of the plasma, <span id="eq-mhd-angular-momentum"><span class="math display">\[
-\mathbf{J} = \int_V \mathbf{r} \times \rho \mathbf{v} \mathrm{d} V,
+\mathbf{J} = \int_V \mathbf{r} \times \rho\, \mathbf{v}\, \mathrm{d} V,
 \tag{19.34}\]</span></span> subject to an external force per unit volume <span class="math inline">\(\mathbf{f}\)</span>, satisfies <span id="eq-mhd-angular-momentum-balance"><span class="math display">\[
 \begin{aligned}
-\frac{\mathrm{d} \mathbf{J}}{\mathrm{d} t} &amp;= \int_V \mathbf{r} \times \mathbf{f} \mathrm{d} V \\
+\frac{\mathrm{d} \mathbf{J}}{\mathrm{d} t} &amp;= \int_V \mathbf{r} \times \mathbf{f}\, \mathrm{d} V \\
 &amp;\quad {} - \oint_S \biggl[ (\mathbf{v} \cdot \mathrm{d} \mathbf{S}) (\mathbf{r} \times
 \rho \mathbf{v}) \\
 &amp;\qquad\quad {} + (p + B^2 / 2 \mu_0) \mathbf{r}
@@ -801,7 +801,7 @@ B_{\phi} v_R = (v_{\phi} - \Omega R) B_R,
 \tag{19.36}\]</span></span> where <span class="math inline">\(\Omega\)</span> is the angular velocity of the Sun.</p></li>
 <li><p>Let <span class="math inline">\(\dot{J}\)</span> be the <span class="math inline">\(z\)</span>-component of the torque across a cylinder of radius <span class="math inline">\(R\)</span> and height <span class="math inline">\(2 R\)</span>. Assume that <span class="math inline">\(\dot{J}\)</span> does not depend on <span class="math inline">\(R\)</span>, and neglect the flux of angular momentum through the top and bottom of the cylinder. Show that <span class="math inline">\(\dot{J}\)</span> can be written as <span id="eq-mhd-torque"><span class="math display">\[
 - \dot{J} = 2 \pi \int_{- R}^R \left( R \rho v_R v_{\phi} - R
-\frac{B_{\phi} B_R}{\mu_0} \right) R \mathrm{d} z.
+\frac{B_{\phi} B_R}{\mu_0} \right)\, R\, \mathrm{d} z.
 \tag{19.37}\]</span></span> Assume that the expression in parentheses is independent of <span class="math inline">\(z\)</span>, and that <span class="math inline">\(4 \pi \rho R^2 v_R\)</span>, the mass flux of the solar wind through the cylinder, is a constant. Show that <span id="eq-mhd-torque-ratio"><span class="math display">\[
 - \frac{\dot{J}}{4 \pi \rho R^2 v_R} = Rv_{\phi}  \left( 1 - \frac{B_R^2}{\mu_0 \rho v_R^2} \right) + \frac{B_R^2}{\mu_0 \rho v_R^2} \Omega R^2 .
 \tag{19.38}\]</span></span></p></li>
