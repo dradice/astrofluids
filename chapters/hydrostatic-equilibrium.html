@@ -634,16 +634,16 @@ r^2\, \mathrm{d} V = \int_V \rho\, \mathbf{v} \cdot \mathbf{r}\, \mathrm{d} V.
 \end{aligned}
 \tag{8.6}\]</span></span> where the notation <span class="math inline">\(\mathbf{A}: \mathbf{B}\)</span> denotes the inner product between two tensors: <span id="eq-hydro-7"><span class="math display">\[
 \begin{aligned}
-\mathbf{A}: \mathbf{B} &amp;= \sum_{i = 1}^3 \sum_{k = 1}^3 A_{i k} B_{k i} \\
+\mathbf{A}: \mathbf{B} &amp;= \sum_{i = 1}^3 \sum_{k = 1}^3 A_{i k} B_{i k} \\
 &amp;= \mathrm{Trace} \Biggl[ \begin{pmatrix}
 A_{x x} &amp; A_{x y} &amp; A_{x z}\\
 A_{y x} &amp; A_{y y} &amp; A_{y z}\\
 A_{z x} &amp; A_{z y} &amp; A_{z z}
-\end{pmatrix} \\
-&amp;\qquad \begin{pmatrix}
-B_{x x} &amp; B_{x y} &amp; B_{x z}\\
-B_{y x} &amp; B_{y y} &amp; B_{y z}\\
-B_{z x} &amp; B_{z y} &amp; B_{z z}
+\end{pmatrix}
+\begin{pmatrix}
+B_{x x} &amp; B_{y x} &amp; B_{z x}\\
+B_{x y} &amp; B_{y y} &amp; B_{z y}\\
+B_{x z} &amp; B_{y z} &amp; B_{z z}
 \end{pmatrix} \Biggr] .
 \end{aligned}
 \tag{8.7}\]</span></span> Once again, we can drop the total divergence terms, since, by the divergence theorem, they are equal to boundary integrals that vanish because <span class="math inline">\(\rho\)</span> and <span class="math inline">\(p\)</span> vanish at the boundary of <span class="math inline">\(V\)</span>. We find <span id="eq-hydro-virial-base"><span class="math display">\[
@@ -681,8 +681,8 @@ r'  \frac{G \rho (\mathbf{r}')}{ | \mathbf{r}-\mathbf{r}' |} \cdot
 \begin{aligned}
 &amp; \nabla_{\mathbf{r}} \frac{1}{| \mathbf{r}-\mathbf{r}' |} \\
 &amp; \quad = \nabla_{\mathbf{r}} \frac{1}{\sqrt{(x - x')^2 + (y - y')^2 + (z - z')^2}} \\
-&amp; \quad = \frac{- 1}{[(x - x')^2 + (y - y')^2 + (z - z')^2]^{3 / 2}} \\
-&amp; \qquad\quad \times \left(\begin{array}{c}
+&amp; \quad = \frac{- 1}{[(x - x')^2 + (y - y')^2 + (z - z')^2]^{3 / 2}}
+\times \left(\begin{array}{c}
 x - x' \\
 y - y' \\
 z - z'
@@ -718,7 +718,7 @@ z - z'
 </section>
 <section id="hydrostatic-equilibria" class="level2" data-number="8.2">
 <h2 data-number="8.2" class="anchored" data-anchor-id="hydrostatic-equilibria"><span class="header-section-number">8.2</span> Hydrostatic equilibria</h2>
-<p>A fluid is in hydrostatic equilibrium when <span class="math inline">\(\mathbf{v} = 0\)</span>, so that Euler’s equation reduces to <span class="math inline">\(\nabla p = - \rho \nabla \Psi\)</span>. For a spherical star, this reads <span class="math inline">\(\mathrm{d} p / \mathrm{d} r = - G M (r) \rho / r^2\)</span>, where <span class="math inline">\(M (r)\)</span> is the mass enclosed within the radius <span class="math inline">\(r\)</span> (see also <a href="euler-equation.html#eq-euler-hydrostatic-equilibrium" class="quarto-xref">Equation&nbsp;<span>4.21</span></a>).</p>
+<p>A fluid is in hydrostatic equilibrium when <span class="math inline">\(\mathbf{v} = 0\)</span>, so that Euler’s equation reduces to <span class="math inline">\(\nabla p = - \rho \nabla \Psi\)</span>. For a spherical star, this reads <span class="math inline">\(\mathrm{d} p / \mathrm{d} r = - G M (r) \rho / r^2\)</span>, where <span class="math inline">\(M (r)\)</span> is the mass enclosed within the radius <span class="math inline">\(r\)</span> (see also <a href="euler-equation.html#eq-euler-hydrostatic-equilibrium" class="quarto-xref">Equation&nbsp;<span>4.28</span></a>).</p>
 <p>The virial theorem has an important consequence for the stability of hydrostatic equilibria. Consider a cloud of gas or star in hydrostatic equilibrium, that is with no large scale motion (no rotation). Then the virial theorem states that <span id="eq-hydro-virial-simple"><span class="math display">\[
 W + 3 (\Gamma - 1) U = 0.
 \tag{8.21}\]</span></span> On the other hand, the energy of the cloud is <span id="eq-hydro-energy"><span class="math display">\[
@@ -728,10 +728,10 @@ U \leq - W = 3 (\Gamma - 1) U \Longrightarrow [- 1 + 3 (\Gamma -
 1)] U \geq 0,
 \tag{8.23}\]</span></span> since <span class="math inline">\(U \geq 0\)</span>, this requires <span id="eq-hydro-24"><span class="math display">\[
 \Gamma \geq 4 / 3.
-\tag{8.24}\]</span></span> Monoatomic gas has <span class="math inline">\(\Gamma = 5 / 3\)</span>, so regular stars are stable. Matter dominated by relativistic particles, such as radiation or the relativistic degenerate electrons in white dwarfs and in the iron cores of massive stars, has <span class="math inline">\(\Gamma \approx 4 / 3\)</span>. Stars made of such matter are only marginally stable, and small effects that reduce <span class="math inline">\(\Gamma\)</span> below <span class="math inline">\(4/3\)</span> can make them collapse. This happens in the iron cores of massive stars, where electron captures reduce the pressure, triggering core-collapse supernovae (<a href="supernovae.html" class="quarto-xref"><span>Chapter 3</span></a> and <a href="euler-equation.html#sec-euler-worksheet" class="quarto-xref"><span>Section 4.3</span></a>), and in very massive stars, where the production of electron–positron pairs triggers so-called pair-instability supernovae.</p>
-<p>A surprising consequence of the virial theorem is that self-gravitating systems have <em>negative specific heat</em>. Consider a self-gravitating cloud (a protostar) emitting infrared radiation. As its energy <span class="math inline">\(E\)</span> becomes more negative its gravitational binding energy <span class="math inline">\(- W\)</span> must increase, because <span class="math inline">\(U \geq 0\)</span>. We can use <a href="#eq-hydro-virial-simple" class="quarto-xref">Equation&nbsp;<span>8.21</span></a> and <a href="#eq-hydro-energy" class="quarto-xref">Equation&nbsp;<span>8.22</span></a> to solve for <span class="math inline">\(U\)</span> in terms of <span class="math inline">\(E\)</span>: <span id="eq-hydro-internal-energy-from-virial"><span class="math display">\[
+\tag{8.24}\]</span></span> Monatomic gas has <span class="math inline">\(\Gamma = 5 / 3\)</span>, so regular stars are stable. Matter dominated by relativistic particles, such as radiation or the relativistic degenerate electrons in white dwarfs and in the iron cores of massive stars, has <span class="math inline">\(\Gamma \approx 4 / 3\)</span>. Stars made of such matter are only marginally stable, and small effects that reduce <span class="math inline">\(\Gamma\)</span> below <span class="math inline">\(4/3\)</span> can make them collapse. This happens in the iron cores of massive stars, where electron captures reduce the pressure, triggering core-collapse supernovae (<a href="supernovae.html" class="quarto-xref"><span>Chapter 3</span></a> and <a href="euler-equation.html#sec-euler-worksheet" class="quarto-xref"><span>Section 4.3</span></a>), and in very massive stars, where the production of electron–positron pairs triggers so-called pair-instability supernovae.</p>
+<p>A surprising consequence of the virial theorem is that self-gravitating systems have <em>negative specific heat</em>. Consider a self-gravitating cloud (a protostar) emitting infrared radiation. We can use <a href="#eq-hydro-virial-simple" class="quarto-xref">Equation&nbsp;<span>8.21</span></a> and <a href="#eq-hydro-energy" class="quarto-xref">Equation&nbsp;<span>8.22</span></a> to solve for <span class="math inline">\(U\)</span> in terms of <span class="math inline">\(E\)</span>: <span id="eq-hydro-internal-energy-from-virial"><span class="math display">\[
 U = - \frac{E}{3 \Gamma - 4} .
-\tag{8.25}\]</span></span> If <span class="math inline">\(\Gamma &gt; 4 / 3\)</span>, <a href="#eq-hydro-internal-energy-from-virial" class="quarto-xref">Equation&nbsp;<span>8.25</span></a> predicts that <span class="math inline">\(U\)</span> will increase as <span class="math inline">\(E\)</span> becomes more negative. Meaning that the system heats up as it loses energy! Eventually the cloud contracts to the point that nuclear fusion starts occurring and a star is born. Nuclear burning <em>prevents</em> the star from heating up further.</p>
+\tag{8.25}\]</span></span> So, as its energy <span class="math inline">\(E\)</span> becomes more negative, its gravitational binding energy <span class="math inline">\(- W = 3 (\Gamma - 1) U\)</span> increases: the cloud contracts. If <span class="math inline">\(\Gamma &gt; 4 / 3\)</span>, <a href="#eq-hydro-internal-energy-from-virial" class="quarto-xref">Equation&nbsp;<span>8.25</span></a> predicts that <span class="math inline">\(U\)</span> will increase as <span class="math inline">\(E\)</span> becomes more negative. Meaning that the system heats up as it loses energy! Eventually the cloud contracts to the point that nuclear fusion starts occurring and a star is born. Nuclear burning <em>prevents</em> the star from heating up further.</p>
 <div class="callout callout-style-default callout-tip no-icon callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -820,7 +820,7 @@ r_{\mathrm{ISCO}} = \frac{6 G M_{\mathrm{BH}}}{c^2} \approx 9\,\mathrm{km} \left
 \end{aligned}
 \tag{8.40}\]</span></span> or <span id="eq-hydro-tde-max-mass"><span class="math display">\[
 \boxed{M_{\mathrm{BH}} &lt; \frac{c^3 R_*^{3 / 2}}{6^{3 / 2} G^{3 / 2} M_*^{1 / 2}}} \approx 2 \times 10^7\,M_{\odot},
-\tag{8.41}\]</span></span> for a Sun-like star, with <span class="math inline">\(R_* = R_{\odot} = 7 \times 10^8\,\mathrm{m}\)</span> and <span class="math inline">\(M_* = M_{\odot} = 2 \times 10^{30}\,\mathrm{kg}\)</span>. In other words, only BHs lighter than about <span class="math inline">\(10^7\,M_{\odot}\)</span> can disrupt Sun-like stars. Note that the spin of the BH changes this estimate, because the ISCO of a rotating BH can be closer to (or farther from) the BH. Even if we only require the star to be disrupted outside the horizon of the BH, <span class="math inline">\(r_{\mathrm{BH}} = 2 G M_{\mathrm{BH}} / c^2\)</span>, we find <span class="math inline">\(M_{\mathrm{BH}} \lesssim 10^8\,M_{\odot}\)</span>.</p>
+\tag{8.41}\]</span></span> for a Sun-like star, with <span class="math inline">\(R_* = R_{\odot} = 7 \times 10^8\,\mathrm{m}\)</span> and <span class="math inline">\(M_* = M_{\odot} = 2 \times 10^{30}\,\mathrm{kg}\)</span>. In other words, only BHs lighter than a few <span class="math inline">\(\times 10^7\,M_{\odot}\)</span> can disrupt Sun-like stars. Note that the spin of the BH changes this estimate, because the ISCO of a rotating BH can be closer to (or farther from) the BH. Even if we only require the star to be disrupted outside the horizon of the BH, <span class="math inline">\(r_{\mathrm{BH}} = 2 G M_{\mathrm{BH}} / c^2\)</span>, we find <span class="math inline">\(M_{\mathrm{BH}} \lesssim 10^8\,M_{\odot}\)</span>.</p>
 </section>
 <section id="sec-hydro-worksheet" class="level2" data-number="8.5">
 <h2 data-number="8.5" class="anchored" data-anchor-id="sec-hydro-worksheet"><span class="header-section-number">8.5</span> In-class worksheet</h2>

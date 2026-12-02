@@ -622,7 +622,18 @@ r (t) = \left( - \frac{3 \sqrt{2 GM} t}{2} + r_0^{3 / 2} \right)^{2 / 3} .
 \sqrt{2 GM} t - 2 r_0^{3 / 2}} .
 \tag{5.6}\]</span></span> This can be solved with initial conditions <span class="math inline">\(\rho (0) = \rho_0\)</span> to yield <span id="eq-lagrange-ff-rhot"><span class="math display">\[
 \rho (t) = \frac{2 r_0^{3 / 2} \rho_0}{2 r_0^{3 / 2} - 3 \sqrt{2 GM} t} .
-\tag{5.7}\]</span></span> After all of this work, we still do not have <span class="math inline">\(\rho\)</span> as a function of radius: for that we need to solve <span class="math inline">\(t\)</span> from <a href="#eq-lagrange-ff-radius" class="quarto-xref">Equation&nbsp;<span>5.5</span></a> and plug the result back into <a href="#eq-lagrange-ff-rhot" class="quarto-xref">Equation&nbsp;<span>5.7</span></a>. Note, however, that the denominator in <a href="#eq-lagrange-ff-rhot" class="quarto-xref">Equation&nbsp;<span>5.7</span></a> is just <span class="math inline">\(2 r^{3 / 2}\)</span>, so <span class="math inline">\(\rho = \rho_0 (r_0 / r)^{3 / 2}\)</span> along each fluid element. Since the flow is steady, every fluid element has density <span class="math inline">\(\rho_0\)</span> when it crosses <span class="math inline">\(r_0\)</span>, so this is also <span class="math inline">\(\rho (r)\)</span>. We got there, but only after solving for the trajectory of each fluid element. We also still need to relate <span class="math inline">\(\rho_0\)</span> to <span class="math inline">\(\dot{M}\)</span>… Wouldn’t our lives have been much simpler if we could have solved directly for <span class="math inline">\(\rho (t, r)\)</span>? As we will see shortly, the Eulerian formulation of fluid mechanics gives us <span class="math inline">\(\rho (r)\)</span> directly, without ever computing a trajectory.</p>
+\tag{5.7}\]</span></span> The density grows without bound as <span class="math inline">\(t\)</span> approaches the free-fall time <span class="math inline">\(t_{\mathrm{ff}} = 2 r_0^{3/2} / (3 \sqrt{2 GM})\)</span>, when the fluid element reaches the center (<a href="#fig-lagrange-ff-density" class="quarto-xref">Figure&nbsp;<span>5.1</span></a>).</p>
+<div id="fig-lagrange-ff-density" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Plot of density over initial density against time over free-fall time. The curve starts at 1 and rises slowly at first, reaching 2 at half the free-fall time, then steeply, passing 10 at 0.9 free-fall times. A dashed vertical line at one free-fall time marks when the fluid element reaches r equals 0, where the density diverges. A top axis gives the radius over the initial radius at the same times, falling from 1 to 0.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-lagrange-ff-density-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../figures/eulerian-lagrangian/free-fall-density.svg" class="img-fluid figure-img" alt="Plot of density over initial density against time over free-fall time. The curve starts at 1 and rises slowly at first, reaching 2 at half the free-fall time, then steeply, passing 10 at 0.9 free-fall times. A dashed vertical line at one free-fall time marks when the fluid element reaches r equals 0, where the density diverges. A top axis gives the radius over the initial radius at the same times, falling from 1 to 0.">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-lagrange-ff-density-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;5.1: Density of a fluid element in free fall (<a href="#eq-lagrange-ff-rhot" class="quarto-xref">Equation&nbsp;<span>5.7</span></a>) as a function of time, in units of the free-fall time <span class="math inline">\(t_{\mathrm{ff}}\)</span>. The top axis shows the radius of the fluid element at the same times (<a href="#eq-lagrange-ff-radius" class="quarto-xref">Equation&nbsp;<span>5.5</span></a>).
+</figcaption>
+</figure>
+</div>
+<p>After all of this work, we still do not have <span class="math inline">\(\rho\)</span> as a function of radius: for that we need to solve <span class="math inline">\(t\)</span> from <a href="#eq-lagrange-ff-radius" class="quarto-xref">Equation&nbsp;<span>5.5</span></a> and plug the result back into <a href="#eq-lagrange-ff-rhot" class="quarto-xref">Equation&nbsp;<span>5.7</span></a>. Note, however, that the denominator in <a href="#eq-lagrange-ff-rhot" class="quarto-xref">Equation&nbsp;<span>5.7</span></a> is just <span class="math inline">\(2 r^{3 / 2}\)</span>, so <span class="math inline">\(\rho = \rho_0 (r_0 / r)^{3 / 2}\)</span> along each fluid element. Since the flow is steady, every fluid element has density <span class="math inline">\(\rho_0\)</span> when it crosses <span class="math inline">\(r_0\)</span>, so this is also <span class="math inline">\(\rho (r)\)</span>. We got there, but only after solving for the trajectory of each fluid element. We also still need to relate <span class="math inline">\(\rho_0\)</span> to <span class="math inline">\(\dot{M}\)</span>… Wouldn’t our lives have been much simpler if we could have solved directly for <span class="math inline">\(\rho (t, r)\)</span>? As we will see shortly, the Eulerian formulation of fluid mechanics gives us <span class="math inline">\(\rho (r)\)</span> directly, without ever computing a trajectory.</p>
 </section>
 <section id="advective-derivative" class="level2" data-number="5.2">
 <h2 data-number="5.2" class="anchored" data-anchor-id="advective-derivative"><span class="header-section-number">5.2</span> Advective derivative</h2>
@@ -635,11 +646,10 @@ A (t ; \mathcal{V}) = A (t, \mathbf{x} (t)) .
 \tag{5.9}\]</span></span> We can differentiate both sides with respect to <span class="math inline">\(t\)</span> to find <span id="eq-lagrange-advective-derivative-long"><span class="math display">\[
 \begin{aligned}
 &amp; \frac{\mathrm{d} A (t ; \mathcal{V})}{\mathrm{d} t} =  \frac{\mathrm{d} A (t,
-\mathbf{x} (t))}{\mathrm{d} t}  \\
+\mathbf{x} (t))}{\mathrm{d} t} \\
 &amp; \quad = \frac{\partial A (t, \mathbf{x} (t))}{\partial t} + \biggl(
 \frac{\mathrm{d} x}{\mathrm{d} t} \partial_x + \frac{\mathrm{d} y}{\mathrm{d} t}
-\partial_y \\
-&amp; \qquad\qquad + \frac{\mathrm{d} z}{\mathrm{d} t} \partial_z \biggr) A (t, \mathbf{x}
+\partial_y + \frac{\mathrm{d} z}{\mathrm{d} t} \partial_z \biggr) A (t, \mathbf{x}
 (t))  \\
 &amp; \quad = \frac{\partial A (t, \mathbf{x} (t))}{\partial t} + \left(
 \frac{\mathrm{d} \mathbf{x}}{\mathrm{d} t} \cdot \nabla \right) A (t, \mathbf{x}
@@ -650,14 +660,14 @@ A (t ; \mathcal{V}) = A (t, \mathbf{x} (t)) .
 \tag{5.10}\]</span></span> where we used the chain rule for differentiation and the definition of velocity. <a href="#eq-lagrange-advective-derivative-long" class="quarto-xref">Equation&nbsp;<span>5.10</span></a> gives us a way to relate the time derivative of a quantity defined with respect to fluid elements to the same quantity taken to be a function of spatial position and time. The reason why <span id="eq-lagrange-11"><span class="math display">\[
 \frac{\mathrm{d} A (t ; \mathcal{V})}{\mathrm{d} t} \neq \frac{\partial A (t,
 \mathbf{x} (t))}{\partial t}
-\tag{5.11}\]</span></span> is that the partial derivative with respect to time considers the rate of change of <span class="math inline">\(A\)</span> at a fixed location, but there are <em>different</em> fluid elements crossing that location as a function of time. This is illustrated in <a href="#fig-lagrange-frames" class="quarto-xref">Figure&nbsp;<span>5.1</span></a>. The operator <span class="math inline">\(\frac{\mathrm{d}}{\mathrm{d} t}\)</span> that we have used so far is called the <strong>advective derivative</strong> (also material, or Lagrangian, derivative; many books write it as <span class="math inline">\(D / Dt\)</span>), because it represents the rate of change of a quantity measured when riding along a fluid element.</p>
+\tag{5.11}\]</span></span> is that the partial derivative with respect to time considers the rate of change of <span class="math inline">\(A\)</span> at a fixed location, but there are <em>different</em> fluid elements crossing that location as a function of time. This is illustrated in <a href="#fig-lagrange-frames" class="quarto-xref">Figure&nbsp;<span>5.2</span></a>. The operator <span class="math inline">\(\frac{\mathrm{d}}{\mathrm{d} t}\)</span> that we have used so far is called the <strong>advective derivative</strong> (also material, or Lagrangian, derivative; many books write it as <span class="math inline">\(D / Dt\)</span>), because it represents the rate of change of a quantity measured when riding along a fluid element.</p>
 <div id="fig-lagrange-frames" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Two panels with the same three curved streamlines, flowing left to right. Left, labelled Eulerian, partial derivative with respect to time at a fixed point: a red cross in a circle marks a fixed point x on the middle streamline, with three fluid elements, numbered 1 to 3, on their way through it. Right, labelled Lagrangian, d/dt following a fluid element: one fluid element, V, drawn at three successive positions along the middle streamline, at times t1, t2 and t3.">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-lagrange-frames-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="../figures/eulerian-lagrangian/eulerian-lagrangian.svg" class="img-fluid figure-img" alt="Two panels with the same three curved streamlines, flowing left to right. Left, labelled Eulerian, partial derivative with respect to time at a fixed point: a red cross in a circle marks a fixed point x on the middle streamline, with three fluid elements, numbered 1 to 3, on their way through it. Right, labelled Lagrangian, d/dt following a fluid element: one fluid element, V, drawn at three successive positions along the middle streamline, at times t1, t2 and t3.">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-lagrange-frames-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;5.1: Eulerian (left) and Lagrangian (right) descriptions of a flow. In the Eulerian description, we measure the rate of change of a quantity at a fixed point <span class="math inline">\(\mathbf{x}\)</span>, across which different fluid elements (1, 2, 3) pass over time. In the Lagrangian description, we follow a single fluid element <span class="math inline">\(\mathcal{V}\)</span> along its trajectory.
+Figure&nbsp;5.2: Eulerian (left) and Lagrangian (right) descriptions of a flow. In the Eulerian description, we measure the rate of change of a quantity at a fixed point <span class="math inline">\(\mathbf{x}\)</span>, across which different fluid elements (1, 2, 3) pass over time. In the Lagrangian description, we follow a single fluid element <span class="math inline">\(\mathcal{V}\)</span> along its trajectory.
 </figcaption>
 </figure>
 </div>
@@ -685,11 +695,11 @@ Figure&nbsp;5.1: Eulerian (left) and Lagrangian (right) descriptions of a flow. 
 <h2 data-number="5.3" class="anchored" data-anchor-id="eulerian-formulation-of-fluid-mechanics"><span class="header-section-number">5.3</span> Eulerian formulation of fluid mechanics</h2>
 <p>The Eulerian equations can be obtained from the Lagrangian equations by replacing all advective derivatives: <span id="eq-lagrange-14"><span class="math display">\[
 \begin{aligned}
-\frac{\mathrm{d} \rho}{\mathrm{d} t} &amp; \rightarrow \frac{\partial \rho}{\partial t} +
+\frac{\mathrm{d} \rho}{\mathrm{d} t} &amp; \rightarrow \frac{\partial \rho}{\partial t}
 (\mathbf{v} \cdot \nabla) \rho, \\
 \frac{\mathrm{d} \mathbf{v}}{\mathrm{d} t} &amp; \rightarrow \frac{\partial \mathbf{v}}{\partial t} + (\mathbf{v} \cdot
 \nabla) \mathbf{v}, \\
-\frac{\mathrm{d} \varepsilon}{\mathrm{d} t} &amp; \rightarrow \frac{\partial \varepsilon}{\partial t} +
+\frac{\mathrm{d} \varepsilon}{\mathrm{d} t} &amp; \rightarrow \frac{\partial \varepsilon}{\partial t}
 (\mathbf{v} \cdot \nabla) \varepsilon .
 \end{aligned}
 \tag{5.14}\]</span></span></p>
@@ -711,7 +721,7 @@ v_z) \\
 \boxed{\frac{\partial \rho}{\partial t} + \nabla \cdot (\rho \mathbf{v})
 = 0.}
 \tag{5.17}\]</span></span></p>
-<p>The velocity equation (<a href="euler-equation.html#eq-euler" class="quarto-xref">Equation&nbsp;<span>4.12</span></a>) can be written as <span id="eq-lagrange-18"><span class="math display">\[
+<p>The velocity equation (<a href="euler-equation.html#eq-euler" class="quarto-xref">Equation&nbsp;<span>4.19</span></a>) can be written as <span id="eq-lagrange-18"><span class="math display">\[
 \boxed{\rho \frac{\partial \mathbf{v}}{\partial t} + \rho (\mathbf{v}
 \cdot \nabla) \mathbf{v}= - \nabla p + \mathbf{f}.}
 \tag{5.18}\]</span></span> The term <span class="math inline">\((\mathbf{v} \cdot \nabla) \mathbf{v}\)</span> is the acceleration of a fluid element due to the fact that it moves to places where the velocity is different. For this reason, fluid elements can accelerate even in a steady flow, in which <span class="math inline">\(\partial_t \mathbf{v} = 0\)</span>. The spherical accretion flow of the next section is an example.</p>

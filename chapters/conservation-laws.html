@@ -602,7 +602,7 @@ window.Quarto = {
 <section id="momentum-equation-in-conservation-form" class="level2" data-number="6.1">
 <h2 data-number="6.1" class="anchored" data-anchor-id="momentum-equation-in-conservation-form"><span class="header-section-number">6.1</span> Momentum equation in conservation form</h2>
 <p>In this chapter, we wish to reformulate the hydrodynamics equations in a way that makes conservation of momentum and energy manifest. These equations will also be useful later on, when we discuss shock waves (<a href="shock-waves.html" class="quarto-xref"><span>Chapter 11</span></a>). We start with the equation for the momentum.</p>
-<p>The starting point is the velocity equation (<a href="euler-equation.html#eq-euler-general" class="quarto-xref">Equation&nbsp;<span>4.13</span></a>), which reads <span id="eq-conserv-1"><span class="math display">\[
+<p>The starting point is the velocity equation (<a href="euler-equation.html#eq-euler-general" class="quarto-xref">Equation&nbsp;<span>4.20</span></a>), which reads <span id="eq-conserv-1"><span class="math display">\[
 \rho \left[ \frac{\partial \mathbf{v}}{\partial t} + (\mathbf{v} \cdot
 \nabla) \mathbf{v} \right] = \nabla \cdot \mathbf{T}+ \rho \mathbf{g}.
 \tag{6.1}\]</span></span> We can bring <span class="math inline">\(\rho\)</span> inside the time derivative at the price of including new terms to the equation: <span id="eq-conserv-2"><span class="math display">\[
@@ -732,13 +732,11 @@ p+\mathbf{f} \cdot \mathbf{v}.
 \tag{6.21}\]</span></span> This is the wanted equation for the kinetic energy. We notice two things. First, this equation shows that pressure can be interpreted also as an energy density. Second, this equation has the same pdV term as the internal energy equation, but with opposite sign! This is the term describing the conversion of internal energy into kinetic energy and vice versa. Also note that the work done by external forces appears in the kinetic energy equation, but heating and cooling terms do not.</p>
 <p>Adding <a href="#eq-conserv-ch6-eq-kinene-eulerian" class="quarto-xref">Equation&nbsp;<span>6.19</span></a> to <a href="#eq-conserv-ch6-eq-energy-eulerian" class="quarto-xref">Equation&nbsp;<span>6.13</span></a> gives the equation describing conservation of the total energy (internal + kinetic): <span id="eq-conserv-ch6-eq-energy-total"><span class="math display">\[
 \boxed{
-\begin{aligned}
-&amp;\frac{\partial \left[ \rho \left( \frac{1}{2} v^2 + \varepsilon
+\frac{\partial \left[ \rho \left( \frac{1}{2} v^2 + \varepsilon
 \right) \right]}{\partial t} + \nabla \cdot \left[ \left(
 \tfrac{1}{2} \rho v^2 + \rho \varepsilon + p \right) \mathbf{v}
-\right] \\
-&amp;\qquad = \rho \dot{q} +\mathbf{f} \cdot \mathbf{v}.
-\end{aligned}}
+\right] = \rho \dot{q} +\mathbf{f} \cdot \mathbf{v}.
+}
 \tag{6.22}\]</span></span> This shows that the total energy in the fluid is conserved in absence of external forces and heating/cooling. If <span class="math inline">\(\mathbf{f}\)</span> is a conservative force, it is possible to rewrite the energy equation in a way that is manifestly conservative by including the potential inside the time derivative. For example, consider gravity, <span class="math inline">\(\mathbf{f} = - \rho \nabla \Psi\)</span>, and assume that the potential <span class="math inline">\(\Psi\)</span> does not depend on time, as is the case for an external, static potential. Then, using the continuity equation, <span id="eq-conserv-gravity-work"><span class="math display">\[
 \mathbf{f} \cdot \mathbf{v} = - \rho \mathbf{v} \cdot \nabla \Psi = - \nabla \cdot (\rho \Psi \mathbf{v}) + \Psi \nabla \cdot (\rho \mathbf{v}) = - \nabla \cdot (\rho \Psi \mathbf{v}) - \frac{\partial (\rho \Psi)}{\partial t},
 \tag{6.23}\]</span></span> so that <a href="#eq-conserv-ch6-eq-energy-total" class="quarto-xref">Equation&nbsp;<span>6.22</span></a> becomes <span id="eq-conserv-energy-gravity"><span class="math display">\[
