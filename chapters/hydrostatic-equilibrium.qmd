@@ -48,16 +48,16 @@ $$ {#eq-hydro-6}
 where the notation $\vb{A}: \vb{B}$ denotes the inner product between two tensors:
 $$
 \begin{aligned}
-\vb{A}: \vb{B} &= \sum_{i = 1}^3 \sum_{k = 1}^3 A_{i k} B_{k i} \\
+\vb{A}: \vb{B} &= \sum_{i = 1}^3 \sum_{k = 1}^3 A_{i k} B_{i k} \\
 &= \mathrm{Trace} \Biggl[ \begin{pmatrix}
 A_{x x} & A_{x y} & A_{x z}\\
 A_{y x} & A_{y y} & A_{y z}\\
 A_{z x} & A_{z y} & A_{z z}
-\end{pmatrix} \\
-&\qquad \begin{pmatrix}
-B_{x x} & B_{x y} & B_{x z}\\
-B_{y x} & B_{y y} & B_{y z}\\
-B_{z x} & B_{z y} & B_{z z}
+\end{pmatrix}
+\begin{pmatrix}
+B_{x x} & B_{y x} & B_{z x}\\
+B_{x y} & B_{y y} & B_{z y}\\
+B_{x z} & B_{y z} & B_{z z}
 \end{pmatrix} \Biggr] .
 \end{aligned}
 $$ {#eq-hydro-7}
@@ -110,8 +110,8 @@ $$
 \begin{aligned}
 & \nabla_{\vb{r}} \frac{1}{| \vb{r}-\vb{r}' |} \\
 & \quad = \nabla_{\vb{r}} \frac{1}{\sqrt{(x - x')^2 + (y - y')^2 + (z - z')^2}} \\
-& \quad = \frac{- 1}{[(x - x')^2 + (y - y')^2 + (z - z')^2]^{3 / 2}} \\
-& \qquad\quad \times \left(\begin{array}{c}
+& \quad = \frac{- 1}{[(x - x')^2 + (y - y')^2 + (z - z')^2]^{3 / 2}} 
+\times \left(\begin{array}{c}
 x - x' \\
 y - y' \\
 z - z'
@@ -179,12 +179,13 @@ since $U \geq 0$, this requires
 $$
 \Gamma \geq 4 / 3.
 $$ {#eq-hydro-24}
-Monoatomic gas has $\Gamma = 5 / 3$, so regular stars are stable. Matter dominated by relativistic particles, such as radiation or the relativistic degenerate electrons in white dwarfs and in the iron cores of massive stars, has $\Gamma \approx 4 / 3$. Stars made of such matter are only marginally stable, and small effects that reduce $\Gamma$ below $4/3$ can make them collapse. This happens in the iron cores of massive stars, where electron captures reduce the pressure, triggering core-collapse supernovae (@sec-sn and @sec-euler-worksheet), and in very massive stars, where the production of electron–positron pairs triggers so-called pair-instability supernovae.
+Monatomic gas has $\Gamma = 5 / 3$, so regular stars are stable. Matter dominated by relativistic particles, such as radiation or the relativistic degenerate electrons in white dwarfs and in the iron cores of massive stars, has $\Gamma \approx 4 / 3$. Stars made of such matter are only marginally stable, and small effects that reduce $\Gamma$ below $4/3$ can make them collapse. This happens in the iron cores of massive stars, where electron captures reduce the pressure, triggering core-collapse supernovae (@sec-sn and @sec-euler-worksheet), and in very massive stars, where the production of electron–positron pairs triggers so-called pair-instability supernovae.
 
-A surprising consequence of the virial theorem is that self-gravitating systems have *negative specific heat*. Consider a self-gravitating cloud (a protostar) emitting infrared radiation. As its energy $E$ becomes more negative its gravitational binding energy $- W$ must increase, because $U \geq 0$. We can use @eq-hydro-virial-simple and @eq-hydro-energy to solve for $U$ in terms of $E$:
+A surprising consequence of the virial theorem is that self-gravitating systems have *negative specific heat*. Consider a self-gravitating cloud (a protostar) emitting infrared radiation. We can use @eq-hydro-virial-simple and @eq-hydro-energy to solve for $U$ in terms of $E$:
 $$
 U = - \frac{E}{3 \Gamma - 4} .
 $$ {#eq-hydro-internal-energy-from-virial}
+So, as its energy $E$ becomes more negative, its gravitational binding energy $- W = 3 (\Gamma - 1) U$ increases: the cloud contracts.
 If $\Gamma > 4 / 3$, @eq-hydro-internal-energy-from-virial predicts that $U$ will increase as $E$ becomes more negative. Meaning that the system heats up as it loses energy! Eventually the cloud contracts to the point that nuclear fusion starts occurring and a star is born. Nuclear burning *prevents* the star from heating up further.
 
 ::: {.callout-tip icon=false}
@@ -287,7 +288,7 @@ or
 $$
 \boxed{M_{\mathrm{BH}} < \frac{c^3 R_*^{3 / 2}}{6^{3 / 2} G^{3 / 2} M_*^{1 / 2}}} \approx 2 \times 10^7\,M_{\odot},
 $$ {#eq-hydro-tde-max-mass}
-for a Sun-like star, with $R_* = R_{\odot} = 7 \times 10^8\,\mathrm{m}$ and $M_* = M_{\odot} = 2 \times 10^{30}\,\mathrm{kg}$. In other words, only BHs lighter than about $10^7\,M_{\odot}$ can disrupt Sun-like stars. Note that the spin of the BH changes this estimate, because the ISCO of a rotating BH can be closer to (or farther from) the BH. Even if we only require the star to be disrupted outside the horizon of the BH, $r_{\mathrm{BH}} = 2 G M_{\mathrm{BH}} / c^2$, we find $M_{\mathrm{BH}} \lesssim 10^8\,M_{\odot}$.
+for a Sun-like star, with $R_* = R_{\odot} = 7 \times 10^8\,\mathrm{m}$ and $M_* = M_{\odot} = 2 \times 10^{30}\,\mathrm{kg}$. In other words, only BHs lighter than a few $\times 10^7\,M_{\odot}$ can disrupt Sun-like stars. Note that the spin of the BH changes this estimate, because the ISCO of a rotating BH can be closer to (or farther from) the BH. Even if we only require the star to be disrupted outside the horizon of the BH, $r_{\mathrm{BH}} = 2 G M_{\mathrm{BH}} / c^2$, we find $M_{\mathrm{BH}} \lesssim 10^8\,M_{\odot}$.
 
 ## In-class worksheet {#sec-hydro-worksheet}
 
@@ -305,6 +306,32 @@ $$ {#eq-hydro-ws2}
 2.  What is the maximum magnetic field strength for a Sun-like star ($R = 7 \times 10^5\,\mathrm{km}$, $M = 2 \times 10^{30}\,\mathrm{kg}$)? Neglect factors of order unity, and give the answer in tesla and in gauss ($1\,\mathrm{T} = 10^4\,\mathrm{G}$).
 
 3.  What is the maximum magnetic field strength for a neutron star ($R = 12\,\mathrm{km}$, $M = 3 \times 10^{30}\,\mathrm{kg}$)?
+
+::: {.content-visible when-profile="solutions"}
+::: {.solution}
+1.  For a nonrotating star $K = 0$, so the virial theorem gives
+    $$
+    W + 3 (\Gamma - 1) U + \mathfrak{M} = 0 .
+    $$
+    The total energy now includes the magnetic energy, $E = W + U + \mathfrak{M}$. Eliminating $U$, we find
+    $$
+    E = \frac{3 \Gamma - 4}{3 (\Gamma - 1)} (W + \mathfrak{M}) .
+    $$
+    Since $U \geq 0$, the virial theorem requires $W + \mathfrak{M} \leq 0$. So the star is bound, $E \leq 0$, if
+    $$
+    \Gamma \geq \frac{4}{3} \qquad \text{and} \qquad \mathfrak{M} \leq | W | .
+    $$
+    The magnetic field provides support against gravity, but it cannot hold the star together: if $\mathfrak{M} > | W |$, the star has no equilibrium.
+
+2.  Neglecting factors of order unity, $\mathfrak{M} \sim B^2 R^3 / \mu_0$ and $| W | \sim G M^2 / R$. The condition $\mathfrak{M} \lesssim | W |$ gives
+    $$
+    B_{\max} \sim \sqrt{\mu_0 G}\, \frac{M}{R^2} .
+    $$
+    For the Sun, $B_{\max} \sim 4 \times 10^4\,\mathrm{T} = 4 \times 10^8\,\mathrm{G}$. This is much larger than the fields measured in the Sun (about $10^{-4}\,\mathrm{T}$ on average at the surface and up to about $0.4\,\mathrm{T}$ in sunspots), so the magnetic field plays no role in the global equilibrium of the Sun.
+
+3.  For a neutron star, $B_{\max} \sim 2 \times 10^{14}\,\mathrm{T} = 2 \times 10^{18}\,\mathrm{G}$. The strongest fields inferred for magnetars, about $10^{11}\,\mathrm{T}$ ($10^{15}\,\mathrm{G}$) at the surface, are still well below this limit.
+:::
+:::
 
 ## Exercises {#sec-hydro-exercises}
 

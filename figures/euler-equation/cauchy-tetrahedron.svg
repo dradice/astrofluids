@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" width="560" height="420" role="img" aria-labelledby="cauchy-t cauchy-d">
+<title id="cauchy-t">Cauchy's tetrahedron</title>
+<desc id="cauchy-d">A small tetrahedron with one vertex at the origin O and three edges along the x, y, and z axes. Its three back faces lie in the coordinate planes; their outward normals point along minus x-hat, minus y-hat, and minus z-hat, and their areas are A_x, A_y, and A_z. The fourth, slanted face, shaded and facing the viewer, has area A and outward unit normal n-hat. The force per unit area acting on the slanted face, t(n-hat), is drawn in blue and is in general not parallel to n-hat.</desc>
+<defs><marker id="ah-k" viewBox="0 0 12 12" refX="10.5" refY="6" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 1.5 1.5 L 10.5 6 L 1.5 10.5" fill="none" stroke="#000" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/></marker><marker id="ah-1f4fbf" viewBox="0 0 12 12" refX="10.5" refY="6" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 1.5 1.5 L 10.5 6 L 1.5 10.5" fill="none" stroke="#1f4fbf" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/></marker></defs>
+<rect width="560" height="420" fill="#fff"/>
+<g font-family="'Latin Modern Math', 'STIX Two Math', 'Cambria Math', serif">
+<line x1="250.0" y1="262.0" x2="140.0" y2="346.0" stroke="#000" stroke-width="1.5" stroke-dasharray="6 5"/>
+<line x1="140.0" y1="346.0" x2="79.5" y2="392.2" stroke="#000" stroke-width="1.5" marker-end="url(#ah-k)"/>
+<text x="55.5" y="396.2" text-anchor="start" font-size="20" font-style="italic" font-weight="normal" fill="#000">x</text>
+<line x1="250.0" y1="262.0" x2="480.0" y2="262.0" stroke="#000" stroke-width="1.5" stroke-dasharray="6 5"/>
+<line x1="480.0" y1="262.0" x2="535.0" y2="262.0" stroke="#000" stroke-width="1.5" marker-end="url(#ah-k)"/>
+<text x="541.0" y="284.0" text-anchor="start" font-size="20" font-style="italic" font-weight="normal" fill="#000">y</text>
+<line x1="250.0" y1="262.0" x2="250.0" y2="72.0" stroke="#000" stroke-width="1.5" stroke-dasharray="6 5"/>
+<line x1="250.0" y1="72.0" x2="250.0" y2="27.0" stroke="#000" stroke-width="1.5" marker-end="url(#ah-k)"/>
+<text x="260.0" y="35.0" text-anchor="start" font-size="20" font-style="italic" font-weight="normal" fill="#000">z</text>
+<text x="256" y="284" text-anchor="start" font-size="20" font-style="italic" font-weight="normal" fill="#000">O</text>
+<circle cx="296.0" cy="144.2" r="3" fill="#000" stroke="#000" stroke-width="0"/>
+<line x1="296.0" y1="144.2" x2="340.0" y2="110.6" stroke="#000" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#ah-k)"/>
+<text x="346.0" y="106.6" text-anchor="start" font-size="20" font-style="normal" font-weight="bold" fill="#000">−x̂</text>
+<circle cx="213.3" cy="226.7" r="3" fill="#000" stroke="#000" stroke-width="0"/>
+<line x1="213.3" y1="226.7" x2="118.3" y2="226.7" stroke="#000" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#ah-k)"/>
+<text x="82.33333333333333" y="216.66666666666666" text-anchor="start" font-size="20" font-style="normal" font-weight="bold" fill="#000">−ŷ</text>
+<circle cx="290.0" cy="290.0" r="3" fill="#000" stroke="#000" stroke-width="0"/>
+<line x1="290.0" y1="290.0" x2="290.0" y2="385.0" stroke="#000" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#ah-k)"/>
+<text x="300.0" y="385.0" text-anchor="start" font-size="20" font-style="normal" font-weight="bold" fill="#000">−ẑ</text>
+<path d="M 140.0 346.0 L 480.0 262.0 L 250.0 72.0 Z" fill="rgba(31,79,191,0.10)" stroke="#000" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="290.0" cy="226.7" r="3.5" fill="#000" stroke="#000" stroke-width="0"/>
+<line x1="290.0" y1="226.7" x2="314.5" y2="178.1" stroke="#000" stroke-width="2" marker-end="url(#ah-k)"/>
+<text x="288.5472550973594" y="174.07136309190122" text-anchor="start" font-size="22" font-style="normal" font-weight="bold" fill="#000">n̂</text>
+<line x1="290.0" y1="226.7" x2="421.0" y2="158.3" stroke="#1f4fbf" stroke-width="2.4" marker-end="url(#ah-1f4fbf)"/>
+<text x="429.0" y="162.26666666666665" text-anchor="start" font-size="20" font-style="normal" font-weight="bold" fill="#1f4fbf">t</text>
+<text x="441.0" y="162.26666666666665" text-anchor="start" font-size="20" font-style="normal" font-weight="normal" fill="#1f4fbf">(</text>
+<text x="448.0" y="162.26666666666665" text-anchor="start" font-size="20" font-style="normal" font-weight="bold" fill="#1f4fbf">n̂</text>
+<text x="461.0" y="162.26666666666665" text-anchor="start" font-size="20" font-style="normal" font-weight="normal" fill="#1f4fbf">)</text>
+<text x="214" y="186" text-anchor="start" font-size="22" font-style="italic" font-weight="normal" fill="#000">A</text>
+</g>
+</svg>
