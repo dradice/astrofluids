@@ -85,13 +85,13 @@ $$
 $$ {#eq-plasma-13}
 Integrating both sides over a sphere of radius $r$, we find
 $$
-- \frac{1}{\epsilon_0} \int_V q \dd V = - \frac{Q}{\epsilon_0} = \int_V \nabla \cdot \nabla \Phi
+- \frac{1}{\epsilon_0} \int_V q\, \dd V = - \frac{Q}{\epsilon_0} = \int_V \nabla \cdot \nabla \Phi\,
 \dd V.
 $$ {#eq-plasma-14}
 The RHS gives (using the divergence theorem)
 $$
-\int_V \nabla \cdot \nabla \Phi \dd V = \int_S \nabla \Phi \cdot
-\hat{\vb{r}} \dd S = 4 \pi r^2 \partial_r \Phi \Longrightarrow
+\int_V \nabla \cdot \nabla \Phi\, \dd V = \int_S \nabla \Phi \cdot
+\hat{\vb{r}}\, \dd S = 4 \pi r^2 \partial_r \Phi \Longrightarrow
 \partial_r \Phi = - \frac{Q}{4 \pi \epsilon_0 r^2} \Longrightarrow F_r = - \frac{Qe}{4 \pi \epsilon_0 r^2} .
 $$ {#eq-plasma-15}
 So the electron is attracted by the sphere if $Q > 0$, and repelled if $Q < 0$.
@@ -426,7 +426,7 @@ where $d$ is the distance to the source and $v_g (\omega)$ is the group velocity
     where $n$ is the number density of free electrons, and that $\omega \gg \omega_p$. Show that
     $$
     t_p (\omega) \approx \frac{d}{c} + \frac{1}{2 c \omega^2}  \int_0^d
-    \omega_p^2 \dd s.
+    \omega_p^2\, \dd s.
     $$ {#eq-plasma-ws3}
 
 2.  Show that
@@ -436,7 +436,7 @@ where $d$ is the distance to the source and $v_g (\omega)$ is the group velocity
     $$ {#eq-plasma-ws4}
     where DM is the dispersion measure:
     $$
-    \mathrm{DM} = \int_0^d n \dd s.
+    \mathrm{DM} = \int_0^d n\, \dd s.
     $$ {#eq-plasma-ws5}
 
 3.  Compute the DM for FRB 010724. In the direction of this source, the DM due to free electrons within the Milky Way is estimated to be $\mathrm{DM} = 25\,\mathrm{cm^{-3}\,pc}$. Is this source extragalactic? \[Remember that $\omega = 2 \pi f$. It is convenient to plot $t_p$ against $1 / f^2$.\]

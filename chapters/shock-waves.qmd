@@ -454,7 +454,7 @@ Second, we will assume that the shock is strong ($T_1 \approx 0$), so that $\rho
     To evaluate $\rho_0$ we use the fact that
     $$
     \begin{aligned}
-    & \int_0^{\infty} \rho (z) \dd z = \frac{\sqrt{\rho_0}}{A} = \Sigma =
+    & \int_0^{\infty} \rho (z)\, \dd z = \frac{\sqrt{\rho_0}}{A} = \Sigma =
     0.5 \times  10^{- 2}\, \mathrm{g} \, \mathrm{cm}^{- 2} = 0.05\, \mathrm{kg} \, \mathrm{m}^{- 2} \\
     & \quad \Longrightarrow \rho_0 = A^2 \Sigma^2 \sim 2.5 \times  10^{- 17}\, \mathrm{kg} \,
     \mathrm{m}^{- 3} = 2.5 \times  10^{- 20}\, \mathrm{g} \, \mathrm{cm}^{- 3} .
@@ -463,7 +463,7 @@ Second, we will assume that the shock is strong ($T_1 \approx 0$), so that $\rho
     The fraction of material contained within a width of $x$ is
     $$
     f = \frac{1}{\Sigma}  \int_0^x \frac{A^2 \Sigma^2}{\cosh^2  (A^2 \Sigma
-    z)} \dd z = \int_0^{A^2 \Sigma x} \frac{\dd y}{\cosh^2 y} =
+    z)}\, \dd z = \int_0^{A^2 \Sigma x} \frac{\dd y}{\cosh^2 y} =
     \tanh (A^2 \Sigma x) \approx A^2 \Sigma x \approx 0.15.
     $$
 :::

@@ -143,11 +143,11 @@ $$
 $$ {#eq-blast-sedov-odes}
 These are three ordinary differential equations, which can be integrated numerically from the shock, $\xi = \xi_0$, towards the centre. Note that $\xi_0$ only enters through $\xi / \xi_0 = r / r_{\mathrm{sh}}$. Its value is set by the requirement of energy conservation:
 $$
-4 \pi \int_0^{r_{\mathrm{sh}}} \rho \left( \varepsilon + \frac{1}{2} v^2 \right) r^2 \dd r = E .
+4 \pi \int_0^{r_{\mathrm{sh}}} \rho \left( \varepsilon + \frac{1}{2} v^2 \right)\, r^2\, \dd r = E .
 $$ {#eq-blast-17}
 Using @eq-blast-postshock and @eq-blast-similarity, this requires
 $$
-\frac{32 \pi}{25 (\Gamma^2 - 1)} \int_0^{\xi_0} \left[ \hat{p} + \hat{\rho} \hat{v}^2 \right] \xi^4 \dd \xi = 1 .
+\frac{32 \pi}{25 (\Gamma^2 - 1)} \int_0^{\xi_0} \left[ \hat{p} + \hat{\rho} \hat{v}^2 \right]\, \xi^4\, \dd \xi = 1 .
 $$ {#eq-blast-xi0}
 For $\Gamma = 5 / 3$, we find $\xi_0 \approx 1.15$. The solution is shown in @fig-blast-sedov. Note that most of the mass is in a thin shell behind the shock, while the interior is filled with hot gas at low density and nearly uniform pressure. Since the shock compresses the gas by a factor $(\Gamma + 1) / (\Gamma - 1) = 4$, the swept-up mass would fill a uniform shell of thickness $r_{\mathrm{sh}} / 12$.
 
@@ -173,7 +173,7 @@ $$ {#eq-blast-20}
 The momentum of the shell changes because of the pressure of the hot gas:
 $$
 \begin{gathered}
-\frac{\dd}{\dd t} \int_{\mathrm{shell}} \rho v_r \dd V = \oint_{\mathrm{shell}} p \dd A \\
+\frac{\dd}{\dd t} \int_{\mathrm{shell}} \rho\, v_r\, \dd V = \oint_{\mathrm{shell}} p\, \dd A \\
 \Longrightarrow \quad \frac{\dd}{\dd t} (M_{\mathrm{sh}} U_{\mathrm{sh}}) = 4 \pi r_{\mathrm{sh}}^2 p_{\mathrm{hot}},
 \end{gathered}
 $$ {#eq-blast-snowplough}

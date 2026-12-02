@@ -36,13 +36,13 @@ p = \text{``force per unit area''} \qquad [\mathrm{Pa} = \mathrm{N} \, \mathrm{m
 $$ {#eq-euler-5}
 In particular, for a perfect fluid the force exerted by the fluid on an infinitesimal surface with outward-directed area element $\dd \vb{A}$ is
 $$
-\dd \vb{F}= - p \dd \vb{A}.
+\dd \vb{F}= - p\, \dd \vb{A}.
 $$ {#eq-euler-6}
 In most cases the pressure is positive $p > 0$, so a fluid element, or equivalently an object immersed in a fluid, is subject to compression.
 
 The concept of perfect fluid is an idealization of reality, but, in practice, liquids and gases can be considered as perfect fluids to very good approximation in most situations. More generally, because the force needs to transform under basis change in the same way as a vector, it can be shown that internal forces can be written as
 $$
-\dd \vb{F}=\vb{T} \dd \vb{A},
+\dd \vb{F}=\vb{T}\, \dd \vb{A},
 $$ {#eq-euler-7}
 where $\vb{T}$ is a matrix that depends on the properties of the fluid, the so-called **stress tensor** of the fluid. The perfect fluid is the special case of this general theory in which
 $$
@@ -56,9 +56,9 @@ We can now consider the net acceleration of the fluid element in the vertical di
 $$
 \mathcal{M} \frac{\dd v_z}{\dd t} = - \left[ p \left( z =
 \tfrac{\dd z}{2} \right) - p \left( z = - \tfrac{\dd z}{2} \right)
-\right] \dd A +\mathcal{M}g_z,
+\right]\, \dd A +\mathcal{M}g_z,
 $$ {#eq-euler-9}
-where $\dd A = \dd x \dd y$, and $\mathcal{M}= \rho V = \rho \dd x \dd y \dd z$. Dividing both terms by $V$ gives
+where $\dd A = \dd x\, \dd y$, and $\mathcal{M}= \rho V = \rho\, \dd x\, \dd y\, \dd z$. Dividing both terms by $V$ gives
 $$
 \rho \frac{\dd v_z}{\dd t} = - \frac{1}{\dd z}  \left[ p \left( z =
 \tfrac{\dd z}{2} \right) - p \left( z = - \tfrac{\dd z}{2} \right)
@@ -101,7 +101,7 @@ $$
 $$ {#eq-euler-15}
 where $g > 0$ is the gravitational acceleration. Integrating this equation from the surface, we find
 $$
-p (z) = p_0 + \int_z^d \rho g \dd z' = p_0 + \rho g (d - z).
+p (z) = p_0 + \int_z^d \rho\, g\, \dd z' = p_0 + \rho g (d - z).
 $$ {#eq-euler-16}
 The pressure at the bottom of the tank is $p_0 + \rho gd$. For water, $\rho \approx 1\,\mathrm{g\,cm^{-3}} = 10^3\,\mathrm{kg\,m^{-3}}$, so for $d = 10\,\mathrm{m}$ we find $\rho g d \approx 10^5\,\mathrm{Pa}$, which is about one atmosphere. In other words, every $10\,\mathrm{m}$ of water adds about one atmosphere of pressure.
 :::
@@ -111,9 +111,9 @@ The pressure at the bottom of the tank is $p_0 + \rho gd$. For water, $\rho \app
 
 Consider a body of volume $V$ fully immersed in a fluid at rest. What is the net force exerted by the fluid on the body?
 
-The force is obtained by integrating @eq-euler-6 over the surface $\partial V$ of the body. Using a variant of the divergence theorem, $\oint_{\partial V} p \dd \vb{A} = \int_V \nabla p \dd V$, we find
+The force is obtained by integrating @eq-euler-6 over the surface $\partial V$ of the body. Using a variant of the divergence theorem, $\oint_{\partial V} p\, \dd \vb{A} = \int_V \nabla p\, \dd V$, we find
 $$
-\vb{F}_b = - \oint_{\partial V} p \dd \vb{A} = - \int_V \nabla p \dd V .
+\vb{F}_b = - \oint_{\partial V} p\, \dd \vb{A} = - \int_V \nabla p\, \dd V .
 $$ {#eq-euler-archimedes-1}
 The pressure in the fluid does not know about the body: it is the same pressure that would be there if the body were replaced by fluid. So, from @eq-euler-11 with $\vb{v} = 0$, $\nabla p = \rho_f \vb{g}$, where $\rho_f$ is the density of the fluid. If $\rho_f$ is constant, we find
 $$

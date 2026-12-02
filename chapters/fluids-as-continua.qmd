@@ -82,12 +82,12 @@ We now consider a system that can be described as a fluid. We wish to derive equ
 
 ![Fluid element stretching in the $x$-direction.](../figures/fluids-as-continua/stretching-along-x.svg){#fig-continua-stretching-along-x fig-alt="A cube of side dx. A dashed arrow at the left face points to the right and is labelled with the velocity v_x at x equal to minus dx over 2; a longer solid arrow beyond the right face is labelled with v_x at x equal to dx over 2, showing that the element is stretched along x."}
 
-Consider the infinitesimal fluid element $\mathcal{V}$ shown in @fig-continua-stretching-along-x. Let $\dd x$ be the size of the fluid element along the $x$-direction at some time $t$. Let $v_x$ be the $x$-component of the velocity. If we take the origin to be the center of the fluid element, the velocity with which the left face is moving is $v_x \left( - \tfrac{\dd x}{2} \right)$, while the velocity of the right face is $v_x \left( \tfrac{\dd x}{2} \right)$. For the moment, we assume $v_y = v_z = 0$. The initial volume of $\mathcal{V}$ is $V = \dd x\ \dd y\ \dd z$. At time $t + \dd t$, $\mathcal{V}$ is deformed and has volume
+Consider the infinitesimal fluid element $\mathcal{V}$ shown in @fig-continua-stretching-along-x. Let $\dd x$ be the size of the fluid element along the $x$-direction at some time $t$. Let $v_x$ be the $x$-component of the velocity. If we take the origin to be the center of the fluid element, the velocity with which the left face is moving is $v_x \left( - \tfrac{\dd x}{2} \right)$, while the velocity of the right face is $v_x \left( \tfrac{\dd x}{2} \right)$. For the moment, we assume $v_y = v_z = 0$. The initial volume of $\mathcal{V}$ is $V = \dd x\, \dd y\, \dd z$. At time $t + \dd t$, $\mathcal{V}$ is deformed and has volume
 $$
 V' = \left( \dd x + \left[ v_x \left( \tfrac{\dd x}{2} \right) - v_x
-\left( - \tfrac{\dd x}{2} \right) \right] \dd t \right) \dd y\
-\dd z = \left( \dd x + \frac{\partial v_x}{\partial x} \dd x\ \dd
-t \right) \dd y\ \dd z,
+\left( - \tfrac{\dd x}{2} \right) \right]\, \dd t \right)\, \dd y\,
+\dd z = \left( \dd x + \frac{\partial v_x}{\partial x}\, \dd x\, \dd
+t \right)\, \dd y\, \dd z,
 $$ {#eq-continua-10}
 so the relative rate in the change of volume of $\mathcal{V}$ is
 $$
@@ -103,11 +103,11 @@ $$ {#eq-continua-volume}
 We have derived this equation for a cubical fluid element. However, it turns out that this equation holds for infinitesimal fluid elements of any shape. The extension of this result to finite (as opposed to infinitesimal) regions is a special case of the **Reynolds transport theorem**, which states that
 $$
 \frac{\dd V_\Omega}{\dd t} = \oint_{\partial \Omega} \vb{v} \cdot
-\vb{n} \dd A = \int_{\Omega} \nabla \cdot \vb{v}\ \dd V,
+\vb{n}\, \dd A = \int_{\Omega} \nabla \cdot \vb{v}\, \dd V,
 $$ {#eq-continua-13}
 where $\Omega$ is some extended region comoving with the flow, $V_\Omega$ is its volume, $\partial \Omega$ is the surface enclosing $\Omega$, $\vb{n}$ is the outwards pointing normal to it, and $\dd A$ and $\dd V$ are the area and volume elements.
 
-The second equality follows from the Gauss divergence theorem. To see why the theorem holds, we can think of $\Omega$ as being composed of many infinitesimal fluid elements. Each of them changes its volume at the rate $(\nabla \cdot \vb{v}) \dd V$ (@eq-continua-volume), so the rate of change of $V_\Omega$ is obtained by summing over all of them, which gives the volume integral of $\nabla \cdot \vb{v}$. The geometrical interpretation of the first equality is illustrated in @fig-continua-reynolds-theorem. The rate of change of the volume of $\Omega$ is equal to the surface integral of the component of the velocity normal to its boundary. This makes sense, because the tangential part of the velocity only slides the boundary along itself, while the normal component moves it outwards or inwards. Because $\nabla \cdot \vb{v}$ determines the rate of change of the fluid element volumes, it is also called the **expansion**.
+The second equality follows from the Gauss divergence theorem. To see why the theorem holds, we can think of $\Omega$ as being composed of many infinitesimal fluid elements. Each of them changes its volume at the rate $(\nabla \cdot \vb{v})\, \dd V$ (@eq-continua-volume), so the rate of change of $V_\Omega$ is obtained by summing over all of them, which gives the volume integral of $\nabla \cdot \vb{v}$. The geometrical interpretation of the first equality is illustrated in @fig-continua-reynolds-theorem. The rate of change of the volume of $\Omega$ is equal to the surface integral of the component of the velocity normal to its boundary. This makes sense, because the tangential part of the velocity only slides the boundary along itself, while the normal component moves it outwards or inwards. Because $\nabla \cdot \vb{v}$ determines the rate of change of the fluid element volumes, it is also called the **expansion**.
 
 ![The instantaneous rate of change in the volume of a region is equal to the flux of the velocity field through its boundary.](../figures/fluids-as-continua/reynolds-theorem.svg){#fig-continua-reynolds-theorem fig-alt="A closed region Omega with a thick outline, and the slightly displaced outline of the same region a short time later. Arrows labelled v show the velocity of the boundary and n the outward normal. The thin sliver between the two outlines has volume dV of order v dot n dt per unit area."}
 
@@ -171,8 +171,8 @@ That is, as long as all fluid elements with fixed $(R, z)$ rotate with the same 
 
 Flows for which $\nabla \cdot \vb{v}= 0$ everywhere are said to be **incompressible**. An important property of incompressible flows is that the net flux of the velocity field across any closed surface should vanish:
 $$
-\oint_{\partial \Omega} \vb{v} \cdot \vb{n}\ \dd A =
-\int_{\Omega} \nabla \cdot \vb{v}\ \dd V = 0.
+\oint_{\partial \Omega} \vb{v} \cdot \vb{n}\, \dd A =
+\int_{\Omega} \nabla \cdot \vb{v}\, \dd V = 0.
 $$ {#eq-continua-20}
 We can interpret this result graphically by introducing the velocity field lines, also called **streamlines**. These are curves $(x (s), y (s), z (s))$ satisfying
 $$

@@ -15,18 +15,18 @@ is the average velocity and $\vb{w}_i$ is the peculiar velocity of each particle
 
 ![Decomposition of the velocity of particles in a fluid element.](../figures/thermodynamics/particle-velocities.svg){#fig-thermo-particle-velocities fig-alt="A cube representing a fluid element, filled with dots for the particles. One particle carries an arrow labelled v plus w, the sum of the mean velocity and its peculiar velocity. An arrow labelled x-hat points right, normal to the shaded right face of the cube, which is labelled dA."}
 
-Because the random component of the velocity averages to zero, it does not impact the continuity equation. To see this, consider the net mass crossing the grayed surface in @fig-thermo-particle-velocities. Over any given $\dd t$, only the particles in the region with volume $\langle u_x \rangle \dd t \dd A$ cross the surface, so the mass crossing the surface is
+Because the random component of the velocity averages to zero, it does not impact the continuity equation. To see this, consider the net mass crossing the grayed surface in @fig-thermo-particle-velocities. Over any given $\dd t$, only the particles in the region with volume $\langle u_x \rangle\, \dd t\, \dd A$ cross the surface, so the mass crossing the surface is
 $$
-nm \langle u_x  \rangle \dd t \dd A = \rho v_x \dd t \dd A .
+n\, m\, \langle u_x  \rangle\, \dd t\, \dd A = \rho\, v_x\, \dd t\, \dd A .
 $$ {#eq-thermo-3}
-However, the random motion of particles contributes to a net *momentum* flux. This is because each particle contributes a momentum $mu_x$, so the momentum flux is
+However, the random motion of particles contributes to a net *momentum* flux. This is because each particle contributes a momentum $m\, u_x$, so the momentum flux is
 $$
-F \dd t = nm \langle u_x^2 \rangle \dd t \dd A = \rho v_x^2 \dd
-t \dd A + \rho \langle w_x^2 \rangle \dd t \dd A.
+F\, \dd t = n\, m\, \langle u_x^2 \rangle\, \dd t\, \dd A = \rho\, v_x^2\, \dd
+t\, \dd A + \rho\, \langle w_x^2 \rangle\, \dd t\, \dd A.
 $$ {#eq-thermo-4}
 Note that the momentum flux per unit time has units of
 $$
-[F] = [\rho v_x^2 \dd A] = \mathrm{kg} \, \mathrm{m} \, \mathrm{s}^{- 2} = \mathrm{N},
+[F] = [\rho\, v_x^2\, \dd A] = \mathrm{kg} \, \mathrm{m} \, \mathrm{s}^{- 2} = \mathrm{N},
 $$ {#eq-thermo-5}
 where $\mathrm{N}$ (newton) is the SI unit of force, so the quantity $\rho \langle w_x^2 \rangle$ is a force per unit area. Pressure is measured in pascal, $1\,\mathrm{Pa} = 1\,\mathrm{N\,m^{-2}}$. If the random motions are isotropic, that is, if they have no preferred direction, then $\langle w_x^2 \rangle = \langle w_y^2 \rangle = \langle w_z^2 \rangle = \frac{1}{3} \langle | \vb{w} |^2 \rangle$. Accordingly, we define as *gas pressure* the quantity
 $$
@@ -89,13 +89,13 @@ It states that the amount of energy in the fluid element increases by the amount
 
 For a perfect fluid, the mechanical work is given by
 $$
-\delta W = p \dd V,
+\delta W = p\, \dd V,
 $$ {#eq-thermo-18}
 where $V$ is the volume of the fluid element. In the case of nonperfect fluids, there are corrections that arise from the anisotropic components of the stress tensor.
 
 For a reversible process, the amount of absorbed heat is given by
 $$
-\delta Q = T \dd S.
+\delta Q = T\, \dd S.
 $$ {#eq-thermo-19}
 In many cases, it is convenient to work with the first law of thermodynamics using specific (per unit mass) quantities:
 $$
@@ -106,15 +106,15 @@ $$ {#eq-thermo-20}
 Note that here $v$ denotes the specific volume, that is, the volume per unit mass, and not the velocity.
 In terms of the specific quantities, the first law reads
 $$
-\dd \varepsilon = \delta q - \delta w = T \dd s - p \dd v = T
-\dd s + \frac{p}{\rho^2} \dd \rho .
+\dd \varepsilon = \delta q - \delta w = T\, \dd s - p\, \dd v = T\,
+\dd s + \frac{p}{\rho^2}\, \dd \rho .
 $$ {#eq-thermo-first-law2}
 The **specific heats** at constant volume and at constant pressure are the amounts of heat per unit mass needed to raise the temperature by one kelvin, while holding the volume or the pressure fixed:
 $$
 c_v = \left( \frac{\delta q}{\delta T} \right)_v = \left( \frac{\partial \varepsilon}{\partial T} \right)_v , \qquad
 c_p = \left( \frac{\delta q}{\delta T} \right)_p .
 $$ {#eq-thermo-specific-heats}
-For an ideal gas with a $\Gamma$-law equation of state, $\varepsilon = k_B T / [(\Gamma - 1) \mu m_u]$ depends only on the temperature, so $\dd \varepsilon = c_v \dd T$ with $c_v = k_B / [(\Gamma - 1) \mu m_u]$. Using $p v = k_B T / (\mu m_u)$, we can write $p \dd v = \frac{k_B}{\mu m_u} \dd T - v \dd p$, so @eq-thermo-first-law2 gives $\delta q = \big( c_v + \frac{k_B}{\mu m_u} \big) \dd T - v \dd p$, and
+For an ideal gas with a $\Gamma$-law equation of state, $\varepsilon = k_B T / [(\Gamma - 1) \mu m_u]$ depends only on the temperature, so $\dd \varepsilon = c_v\, \dd T$ with $c_v = k_B / [(\Gamma - 1) \mu m_u]$. Using $p v = k_B T / (\mu m_u)$, we can write $p\, \dd v = \frac{k_B}{\mu m_u}\, \dd T - v\, \dd p$, so @eq-thermo-first-law2 gives $\delta q = \big( c_v + \frac{k_B}{\mu m_u} \big)\, \dd T - v\, \dd p$, and
 $$
 c_p = c_v + \frac{k_B}{\mu m_u}, \qquad \frac{c_p}{c_v} = \Gamma .
 $$ {#eq-thermo-mayer}
@@ -122,12 +122,12 @@ For a monoatomic gas, $c_v = \frac{3}{2} \frac{k_B}{\mu m_u}$ and $c_p = \frac{5
 
 In the case of adiabatic flows $\delta q = 0$, the first law simplifies to
 $$
-\dd \varepsilon = \frac{p}{\rho^2} \dd \rho .
+\dd \varepsilon = \frac{p}{\rho^2}\, \dd \rho .
 $$ {#eq-thermo-22}
 For a $\Gamma$-law equation of state $\varepsilon = \frac{p}{(\Gamma - 1) \rho}$, so we find
 $$
-\frac{1}{\rho} \dd p - \frac{p}{\rho^2} \dd \rho = (\Gamma - 1)
-\frac{p}{\rho^2} \dd \rho \Longrightarrow \frac{\dd p}{p} = \Gamma
+\frac{1}{\rho}\, \dd p - \frac{p}{\rho^2}\, \dd \rho = (\Gamma - 1)\,
+\frac{p}{\rho^2}\, \dd \rho \Longrightarrow \frac{\dd p}{p} = \Gamma
 \frac{\dd \rho}{\rho} .
 $$ {#eq-thermo-23}
 If $\Gamma$ is constant, this can be integrated to yield
@@ -146,7 +146,7 @@ For an ideal gas, $K$ is a function of the specific entropy only, so we can thin
 Consider a fluid element of monoatomic ideal gas ($\Gamma = 5/3$) that is compressed adiabatically, so that its density doubles. Since $K$ is constant, the pressure increases by a factor $2^{5/3} \approx 3.2$. From the ideal-gas law, $T \propto p / \rho \propto \rho^{\Gamma - 1}$, so the temperature increases by a factor $2^{2/3} \approx 1.6$.
 :::
 
-Note that, if $K$ is the same for all fluid elements, @eq-thermo-poly is barotropic, that is, the pressure depends only on the density. In this case, this equation of state, together with the continuity equation and the equation for the velocity (Euler's equation, @sec-euler), form a closed system of equations, using which it is, in principle, possible to compute all quantities in the flow. If $K$ differs between fluid elements, the system is still closed, since $K$ is constant along each fluid element ($\dd K / \dd t = 0$). However, the polytropic equation of state cannot be applied if $\delta q \neq 0$, due to the presence of heating or cooling of the gas. Even if the flow is adiabatic ($\delta q = 0$), there are irreversible thermodynamic processes that operate in shocks. When this happens, the steps we took to get  @eq-thermo-poly from @eq-thermo-first-law2 are no longer valid, because in irreversible processes the entropy of a fluid element increases even if no heat is exchanged, $T \dd s > \delta q$. In all these situations, it is necessary to derive a new equation, in addition to the equation of state and the velocity and continuity equations, to close the system. In the presence of heating and cooling, this is the energy equation discussed below. Shocks require a different treatment, which we will discuss in @sec-conserv and @sec-shock.
+Note that, if $K$ is the same for all fluid elements, @eq-thermo-poly is barotropic, that is, the pressure depends only on the density. In this case, this equation of state, together with the continuity equation and the equation for the velocity (Euler's equation, @sec-euler), form a closed system of equations, using which it is, in principle, possible to compute all quantities in the flow. If $K$ differs between fluid elements, the system is still closed, since $K$ is constant along each fluid element ($\dd K / \dd t = 0$). However, the polytropic equation of state cannot be applied if $\delta q \neq 0$, due to the presence of heating or cooling of the gas. Even if the flow is adiabatic ($\delta q = 0$), there are irreversible thermodynamic processes that operate in shocks. When this happens, the steps we took to get  @eq-thermo-poly from @eq-thermo-first-law2 are no longer valid, because in irreversible processes the entropy of a fluid element increases even if no heat is exchanged, $T\, \dd s > \delta q$. In all these situations, it is necessary to derive a new equation, in addition to the equation of state and the velocity and continuity equations, to close the system. In the presence of heating and cooling, this is the energy equation discussed below. Shocks require a different treatment, which we will discuss in @sec-conserv and @sec-shock.
 
 ## Radiation pressure
 
@@ -156,11 +156,11 @@ Consider a region filled with radiation and let $u$ be the energy density in rad
 
 ![Area element for the calculation of the radiation pressure.](../figures/thermodynamics/radiation-area.svg){#fig-thermo-radiation-area fig-alt="A shaded parallelogram, the area element dA, with its unit normal n-hat pointing up from its centre. A second arrow, the photon direction Omega-hat, makes an angle theta with the normal and ends in a small circle that represents the solid angle dOmega."}
 
-Each photon with energy $\varepsilon_{\mathrm{ph}}$ carries a momentum $\varepsilon_{\mathrm{ph}} / c$. Over the time interval $\dd t$ photons in the volume $\dd V = c \dd t \dd A \cos \theta$ will cross $\dd A$, each carrying a normal component of the momentum equal to $(\varepsilon_{\mathrm{ph}} / c) \cos \theta$, so the overall flux of momentum is
+Each photon with energy $\varepsilon_{\mathrm{ph}}$ carries a momentum $\varepsilon_{\mathrm{ph}} / c$. Over the time interval $\dd t$ photons in the volume $\dd V = c\, \dd t\, \dd A \cos \theta$ will cross $\dd A$, each carrying a normal component of the momentum equal to $(\varepsilon_{\mathrm{ph}} / c) \cos \theta$, so the overall flux of momentum is
 $$
-\int J (\cos \theta)^2 \dd t \dd A \dd \Omega = \frac{u \dd t
-\dd A}{4 \pi} \int_0^{2 \pi} \dd \phi \int_0^{\pi} \dd \theta \sin \theta
-(\cos \theta)^2 = \frac{1}{3} u \dd t \dd A \Longrightarrow
+\int J\, (\cos \theta)^2\, \dd t\, \dd A\, \dd \Omega = \frac{u\, \dd t\,
+\dd A}{4 \pi} \int_0^{2 \pi} \dd \phi \int_0^{\pi} \dd \theta\, \sin \theta\,
+(\cos \theta)^2 = \frac{1}{3}\, u\, \dd t\, \dd A \Longrightarrow
 \boxed{p = \frac{1}{3} u.}
 $$ {#eq-thermo-radiation-pressure}
 So we have found that the radiation pressure can be described with a $\Gamma$-law equation of state with $\Gamma = 4 / 3$. However, to be able to actually compute the pressure, we need to find a relation between $u$, $p$, and the temperature $T$. Consider the following thought experiment (@fig-thermo-blackbody-enclosure):
@@ -169,17 +169,17 @@ So we have found that the radiation pressure can be described with a $\Gamma$-la
 
 The first and second law of thermodynamics read
 $$
-\delta Q = \dd E + p \dd V, \quad T \dd S = \delta Q.
+\delta Q = \dd E + p\, \dd V, \quad T\, \dd S = \delta Q.
 $$ {#eq-thermo-first-and-second-law}
 The energy can be written in terms of the energy density as $E = uV$, so
 $$
-\dd E = V \dd u + u \dd V = V \frac{\dd u}{\dd T} \dd T + u
+\dd E = V\, \dd u + u\, \dd V = V\, \frac{\dd u}{\dd T}\, \dd T + u\,
 \dd V
 $$ {#eq-thermo-28}
 Solving @eq-thermo-first-and-second-law for $\dd S$ and using @eq-thermo-radiation-pressure to eliminate $p$, we find
 $$
-\dd S = \frac{V}{T}  \frac{\dd u}{\dd T} \dd T + \frac{4}{3}
-\frac{u}{T} \dd V.
+\dd S = \frac{V}{T}  \frac{\dd u}{\dd T}\, \dd T + \frac{4}{3}
+\frac{u}{T}\, \dd V.
 $$ {#eq-thermo-29}
 We can rewrite the previous equation as:
 $$
@@ -247,7 +247,7 @@ The first term on the RHS contains the net heating rate per unit mass, $\dot{q} 
 
 For a reversible process in a gas with fixed composition, the first law of thermodynamics reads
 $$
-\dd E = T \dd S - p \dd V.
+\dd E = T\, \dd S - p\, \dd V.
 $$ {#eq-thermo-ws1}
 Define the specific (per unit mass) quantities:
 $$

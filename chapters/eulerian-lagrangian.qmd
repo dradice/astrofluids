@@ -167,7 +167,7 @@ r^2 \rho v = \mathrm{const} .
 $$ {#eq-lagrange-23}
 Apart from a $4 \pi$ factor, this is the accretion rate, because the inflow of mass across a surface of radius $r$ is (assuming spherical symmetry):
 $$
-\dot{M} = - \oint r^2 \rho v \dd \Omega = - 4 \pi r^2 \rho v.
+\dot{M} = - \oint r^2\, \rho\, v\, \dd \Omega = - 4 \pi r^2 \rho v.
 $$ {#eq-lagrange-24}
 So
 $$

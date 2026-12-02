@@ -88,11 +88,11 @@ considering two points $A = (x,y,z)$ and $B = (x+\dd x, y+\dd y, z + \dd
 z)$. Taylor expanding to first order, the LHS of @eq-vec-gradient is
 $$
     f(B) - f(A) = f(x+\dd x, y+\dd y, z + \dd z) - f(x,y,z) =
-    \partial_x f \dd x + \partial_y f \dd y + \partial_z f \dd z .
+    \partial_x f\, \dd x + \partial_y f\, \dd y + \partial_z f\, \dd z .
 $$ {#eq-vec-gradient-lhs}
 The RHS is
 $$
-    \int_A^B \nabla f \cdot \dd \vb{l} = (\nabla f)_x {} \dd x + (\nabla f)_y {} \dd y + (\nabla f)_z {} \dd z ,
+    \int_A^B \nabla f \cdot \dd \vb{l} = (\nabla f)_x {}\, \dd x + (\nabla f)_y {}\, \dd y + (\nabla f)_z {}\, \dd z ,
 $$ {#eq-vec-gradient-rhs}
 so we conclude that
 $$

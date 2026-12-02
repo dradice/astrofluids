@@ -14,7 +14,7 @@ $$
 $$ {#eq-disk-continuity-cylindrical}
 We assume that the disk is axisymmetric, $\partial_{\phi} = 0$, and thin, so that we can neglect $v_z$. We also assume that the gas rotates with angular velocity $\Omega$, that is $v_{\phi} = R \Omega$. It is convenient to introduce the **surface density**
 $$
-\Sigma = \int_{- \infty}^{\infty} \rho \dd z ,
+\Sigma = \int_{- \infty}^{\infty} \rho\, \dd z ,
 $$ {#eq-disk-surface-density}
 which is the mass per unit area of the disk. If we integrate @eq-disk-continuity-cylindrical in the vertical direction, we obtain
 $$
@@ -36,7 +36,7 @@ When we integrate in the vertical direction, the last term vanishes and we find
 $$
 \frac{\partial (\Sigma R^2 \Omega)}{\partial t} + \frac{1}{R} \frac{\partial (\Sigma R^3 \Omega v_R)}{\partial R} = \frac{1}{R} \frac{\partial}{\partial R} \left( \nu \Sigma R^3 \frac{\partial \Omega}{\partial R} \right) ,
 $$ {#eq-disk-angular-momentum}
-where $\nu$ now denotes the density-weighted average of the viscosity, $\nu \Sigma = \int \rho \nu \dd z$.
+where $\nu$ now denotes the density-weighted average of the viscosity, $\nu \Sigma = \int \rho\, \nu\, \dd z$.
 
 We still need an equation for $\Omega$, which is given by the radial component of the momentum equation. The radial pressure gradient term is of order $p / (\rho R) \sim c_s^2 / R$. As we will see below, this is smaller than the gravitational acceleration, $G M / R^2 = \Omega^2 R$, by a factor $(H / R)^2$, where $H$ is the thickness of the disk. So, for a thin disk, the gas moves on nearly circular Keplerian orbits. The angular velocity and the specific angular momentum $j$ of a **Keplerian disk** are
 $$
@@ -142,7 +142,7 @@ As shown in @fig-disk-steady, $\nu \Sigma$ vanishes at $R_*$ and approaches the 
 Viscosity converts the kinetic energy of the shear flow into heat (@sec-visc-dissipation). For $\vb{v} = R \Omega (R) \hat{\vb{\phi}}$, the flow is incompressible and the only non-zero components of the rate-of-strain tensor are $S_{R \phi} = S_{\phi R} = \frac{1}{2} R \, \partial_R \Omega$. So the viscous heating (@eq-visc-heating) is $\vb{\tau} : \nabla \vb{v} = \rho \nu R^2 (\partial_R \Omega)^2$. If we integrate in the vertical direction, we find that the energy dissipated per unit time and per unit area of the disk is
 $$
 \begin{aligned}
-D (R) &= \int_{- \infty}^{\infty} \rho \nu R^2 \left( \frac{\partial \Omega}{\partial R} \right)^2 \dd z \\
+D (R) &= \int_{- \infty}^{\infty} \rho\, \nu\, R^2 \left( \frac{\partial \Omega}{\partial R} \right)^2\, \dd z \\
 &= \nu \Sigma R^2 \left( \frac{\partial \Omega}{\partial R} \right)^2 = \frac{9}{4} \nu \Sigma \Omega^2 .
 \end{aligned}
 $$ {#eq-disk-dissipation-def}
@@ -153,14 +153,14 @@ $$ {#eq-disk-dissipation}
 The total energy dissipated in the disk per unit time is
 $$
 \begin{aligned}
-L &= 2 \pi \int_{R_*}^{\infty} D (R) R \dd R \\
+L &= 2 \pi \int_{R_*}^{\infty} D (R)\, R\, \dd R \\
 &= \frac{3}{2} G M \dot{M} \left[ - \frac{1}{R} + \frac{2}{3} \frac{R_*^{1 / 2}}{R^{3 / 2}} \right]_{R_*}^{\infty} \\
 &= \frac{G M \dot{M}}{2 R_*} .
 \end{aligned}
 $$ {#eq-disk-luminosity}
 If the disk is optically thick, all of this energy is radiated away, so $L$ is the luminosity of the disk. Note that this is only half of the gravitational energy released per unit time by gas falling from infinity to $R_*$, which is $G M \dot{M} / R_*$. This should not be surprising, because the gas reaches $R_*$ on a Keplerian orbit, so it still has a kinetic energy per unit mass $\frac{1}{2} G M / R_*$. If the star rotates slowly, this kinetic energy is dissipated in the boundary layer, which can then be as luminous as the whole disk.
 
-It is instructive to compare @eq-disk-dissipation with the gravitational energy released locally. Gas moving from $R + \dd R$ to $R$ on Keplerian orbits releases a binding energy $\dot{M} \, \dd (G M / 2 R) = G M \dot{M} \dd R / (2 R^2)$ per unit time. Dividing by the area of the ring, $2 \pi R \dd R$, we find $G M \dot{M} / (4 \pi R^3)$. So, for $R \gg R_*$, the energy dissipated is three times larger than the energy released locally. The difference is carried outwards from the inner regions of the disk by the viscous torque. On the other hand, for $R < \frac{9}{4} R_*$, the energy dissipated is smaller than the energy released locally.
+It is instructive to compare @eq-disk-dissipation with the gravitational energy released locally. Gas moving from $R + \dd R$ to $R$ on Keplerian orbits releases a binding energy $\dot{M}\, \dd (G M / 2 R) = G M\, \dot{M}\, \dd R / (2 R^2)$ per unit time. Dividing by the area of the ring, $2 \pi R\, \dd R$, we find $G M \dot{M} / (4 \pi R^3)$. So, for $R \gg R_*$, the energy dissipated is three times larger than the energy released locally. The difference is carried outwards from the inner regions of the disk by the viscous torque. On the other hand, for $R < \frac{9}{4} R_*$, the energy dissipated is smaller than the energy released locally.
 
 ## Emergent spectrum {#sec-disk-spectrum}
 
@@ -185,10 +185,10 @@ The effective temperature is shown in @fig-disk-steady. It has a maximum $T_{\ma
 Consider a black hole with $M = 10\,M_{\odot}$ accreting from a companion star at a rate $\dot{M} = 10^{-8}\,M_{\odot}/\mathrm{yr} \approx 6 \times 10^{14}\,\mathrm{kg\,s^{-1}}$. For $R_*$ we take the radius of the innermost stable circular orbit, $R_* = 6 G M / c^2 \approx 90\,\mathrm{km}$. @eq-disk-luminosity gives $L \approx 5 \times 10^{30}\,\mathrm{W}$, which is more than $10^4\,L_{\odot}$, and @eq-disk-teff-2 gives $T_* \approx 7 \times 10^6\,\mathrm{K}$. The innermost regions of the disk have $k_B T_{\mathrm{max}} \approx 0.3\,\mathrm{keV}$, so they emit X-rays. If we repeat the calculation for a white dwarf with $M = 1\,M_{\odot}$, $R_* = 5600\,\mathrm{km}$, and $\dot{M} = 10^{-9}\,M_{\odot}/\mathrm{yr}$, we find $T_* \approx 10^5\,\mathrm{K}$, so disks around white dwarfs emit mostly in the UV. Indeed, the X-ray spectra of black-hole binaries in their so-called "soft" state are well described by the sum of blackbodies that we will compute next, after a correction for the scattering of photons by electrons in the atmosphere of the disk, which makes the spectrum look hotter than $T_{\mathrm{eff}}$ [@davis2006].
 :::
 
-Consider an observer at a distance $d$ who sees the disk inclined by an angle $i$, where $i = 0$ corresponds to a disk seen face on. A ring of area $2 \pi R \dd R$ subtends a solid angle $2 \pi R \dd R \cos i / d^2$, so the flux received at the frequency $\nu$ is
+Consider an observer at a distance $d$ who sees the disk inclined by an angle $i$, where $i = 0$ corresponds to a disk seen face on. A ring of area $2 \pi R\, \dd R$ subtends a solid angle $2 \pi R\, \dd R \cos i / d^2$, so the flux received at the frequency $\nu$ is
 $$
 \begin{aligned}
-F_{\nu} &= \frac{2 \pi \cos i}{d^2} \int_{R_*}^{R_{\mathrm{out}}} B_{\nu} \big( T_{\mathrm{eff}} (R) \big) R \dd R, \\
+F_{\nu} &= \frac{2 \pi \cos i}{d^2} \int_{R_*}^{R_{\mathrm{out}}} B_{\nu} \big( T_{\mathrm{eff}} (R) \big)\, R\, \dd R, \\
 B_{\nu} (T) &= \frac{2 h \nu^3}{c^2} \frac{1}{\ee^{h \nu / k_B T} - 1} ,
 \end{aligned}
 $$ {#eq-disk-spectrum}
@@ -200,19 +200,19 @@ where $R_{\mathrm{out}}$ is the outer radius of the disk and $B_{\nu}$ is the Pl
 
 - For $k_B T_{\mathrm{out}} \ll h \nu \ll k_B T_*$, the emission comes mostly from rings with $R \gg R_*$, where $T_{\mathrm{eff}} \approx T_* (R_* / R)^{3 / 4}$. So
   $$
-  F_{\nu} \propto \int_{R_*}^{R_{\mathrm{out}}} \frac{\nu^3 R \dd R}{\exp \left( \frac{h \nu R^{3 / 4}}{k_B T_* R_*^{3 / 4}} \right) - 1} .
+  F_{\nu} \propto \int_{R_*}^{R_{\mathrm{out}}} \frac{\nu^3\, R\, \dd R}{\exp \left( \frac{h \nu R^{3 / 4}}{k_B T_* R_*^{3 / 4}} \right) - 1} .
   $$ {#eq-disk-spectrum-intermediate}
   We introduce the new variable
   $$
   \begin{aligned}
   x &= \frac{h \nu}{k_B T_*} \left( \frac{R}{R_*} \right)^{3 / 4}, \\
   R &= \left( \frac{k_B T_* x}{h \nu} \right)^{4 / 3} R_*, \\
-  \dd R &= \frac{4}{3} \left( \frac{k_B T_*}{h \nu} \right)^{4 / 3} R_* x^{1 / 3} \dd x ,
+  \dd R &= \frac{4}{3} \left( \frac{k_B T_*}{h \nu} \right)^{4 / 3} R_*\, x^{1 / 3}\, \dd x ,
   \end{aligned}
   $$ {#eq-disk-change-variable}
   to find
   $$
-  F_{\nu} \propto \nu^{1 / 3} \int_{x_{\mathrm{in}}}^{x_{\mathrm{out}}} \frac{x^{5 / 3}}{\ee^x - 1} \dd x ,
+  F_{\nu} \propto \nu^{1 / 3} \int_{x_{\mathrm{in}}}^{x_{\mathrm{out}}} \frac{x^{5 / 3}}{\ee^x - 1}\, \dd x ,
   $$ {#eq-disk-spectrum-flat}
   with $x_{\mathrm{in}} = h \nu / k_B T_* \ll 1$ and $x_{\mathrm{out}} \approx h \nu / k_B T_{\mathrm{out}} \gg 1$. Since the integrand is small for both $x \ll 1$ and $x \gg 1$, we can extend the integral from $0$ to $\infty$. The integral then does not depend on $\nu$, so $F_{\nu} \propto \nu^{1 / 3}$. This part of the spectrum is a distinctive feature of accretion disks, which is not present in the spectrum of a single blackbody.
 
@@ -351,7 +351,7 @@ Adapted from @clarke2007, Problem 47.
     $$
     \tau_{R \phi} = \rho \nu R \frac{\dd \Omega}{\dd R} = - \frac{3}{2} \rho \nu \Omega ,
     $$
-    where $\nu$ is the kinematic viscosity, since $\Omega = \left( \frac{GM}{R^3} \right)^{1 / 2}$. Note that the stress depends on the shear, $R \, \dd \Omega / \dd R$, and not on $\partial_R v_{\phi}$, because a rigid rotation produces no stress. If we assume $\tau_{R \phi} = - \alpha p$, then we obtain
+    where $\nu$ is the kinematic viscosity, since $\Omega = \left( \frac{GM}{R^3} \right)^{1 / 2}$. Note that the stress depends on the shear, $R\, \dd \Omega / \dd R$, and not on $\partial_R v_{\phi}$, because a rigid rotation produces no stress. If we assume $\tau_{R \phi} = - \alpha p$, then we obtain
     $$
     \alpha p = \alpha c_s^2 \rho = \frac{3}{2} \rho \nu \Omega \Longrightarrow \nu = \frac{2}{3} \alpha \frac{c_s^2}{\Omega} = \frac{2}{3} \alpha c_s H \sim \alpha c_s H .
     $$

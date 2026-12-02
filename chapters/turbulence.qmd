@@ -20,7 +20,7 @@ where $\vb{g}$ is some external acceleration field, typically gravity in astroph
 
 A turbulent flow has structure on many scales (@fig-turb-filter). To separate the large-scale motion from the small-scale fluctuations, we decompose the velocity into an average and a fluctuating component:
 $$
-\vb{v} = \bar{\vb{v}} + \delta\vb{v}, \qquad \bar{\vb{v}} (\vb{x}) = \int K (\vb{x} - \vb{x}') \, \vb{v} (\vb{x}') \dd^3 x',
+\vb{v} = \bar{\vb{v}} + \delta\vb{v}, \qquad \bar{\vb{v}} (\vb{x}) = \int K (\vb{x} - \vb{x}')\, \vb{v} (\vb{x}')\, \dd^3 x',
 $$ {#eq-turb-filter}
 where the *filter* $K$ is a smooth, positive function of width $\ell$, with integral equal to one. In other words, $\bar{\vb{v}}$ is the average of $\vb{v}$ over a region of size $\ell$, and $\delta\vb{v}$ contains the motions on scales smaller than $\ell$.
 
@@ -73,19 +73,19 @@ This suggests that the evolution of $v$ for $\ell \ll \ell_0$ is independent of 
 Let's now consider the role of pressure (note that $\rho = \mathrm{const}$):
 $$
 \overline{\nabla p \cdot \vb{v}} = \frac{1}{V} \int_V \nabla p
-\cdot \vb{v} \dd V = \frac{1}{V} \int_V [\nabla \cdot (p
-\vb{v}) - p \nabla \cdot \vb{v}] \dd V = \frac{1}{V} \oint_S
-p\vb{v} \cdot \vb{n} \dd S = 0.
+\cdot \vb{v}\, \dd V = \frac{1}{V} \int_V [\nabla \cdot (p
+\vb{v}) - p \nabla \cdot \vb{v}]\, \dd V = \frac{1}{V} \oint_S
+p\, \vb{v} \cdot \vb{n}\, \dd S = 0.
 $$ {#eq-turb-10}
 In the last equation we have assumed that $\vb{v}$ is isotropic (no preferred direction), so $\vb{v} \cdot \vb{n}$ is zero on average.
 
 In a similar way, we can rewrite the average of the last term in the RHS of @eq-turb-kinetic-energy-full as
 $$
 \begin{aligned}
-\int_V \nabla^2 \vb{v} \cdot \vb{v} \dd V
-&= \oint_S \vb{n} \cdot \nabla \left( \tfrac{1}{2} v^2 \right) \dd S \\
-&\quad {} - \int_V | \nabla \vb{v} |^2 \dd V \\
-&= - \int_V | \nabla \vb{v} |^2 \dd V .
+\int_V \nabla^2 \vb{v} \cdot \vb{v}\, \dd V
+&= \oint_S \vb{n} \cdot \nabla \left( \tfrac{1}{2} v^2 \right)\, \dd S \\
+&\quad {} - \int_V | \nabla \vb{v} |^2\, \dd V \\
+&= - \int_V | \nabla \vb{v} |^2\, \dd V .
 \end{aligned}
 $$ {#eq-turb-11}
 This means that, on average, we can simplify the kinetic energy equation to read
@@ -101,7 +101,7 @@ where $v (\ell)$ is the characteristic velocity fluctuation on a length scale $\
 $$
 v (\ell) = \overline{| \vb{v} (\vb{x}+\vb{l}) -\vb{v}
 (\vb{x}) |} = \frac{1}{V} \int_V | \vb{v}
-(\vb{x}+\vb{l}) -\vb{v} (\vb{x}) | \dd V.
+(\vb{x}+\vb{l}) -\vb{v} (\vb{x}) |\, \dd V.
 $$ {#eq-turb-14}
 Here $| \vb{l} | = \ell$. We use the notation $A \sim B$ to signify that two quantities, $A$ and $B$, are equal up to factors of order unity.
 
@@ -134,9 +134,9 @@ $$
 $$ {#eq-turb-kolmogorov-scaling}
 This result is key to the theory of turbulence and is called Kolmogorov's second similarity hypothesis[^turb-1]. It has been verified many times through direct numerical simulations and experiments. Note that $v (\ell)$ decreases at smaller scales, so the flow is subsonic at sufficiently small scales, as we anticipated.
 
-Often this hypothesis is formulated in terms of the *energy spectrum* $E (k)$. This is defined so that $E (k) \dd k$ is the kinetic energy per unit mass in eddies with wave numbers between $k$ and $k + \dd k$:
+Often this hypothesis is formulated in terms of the *energy spectrum* $E (k)$. This is defined so that $E (k)\, \dd k$ is the kinetic energy per unit mass in eddies with wave numbers between $k$ and $k + \dd k$:
 $$
-\frac{1}{2} \overline{| \vb{v} |^2} = \int_0^{\infty} E (k) \dd k .
+\frac{1}{2} \overline{| \vb{v} |^2} = \int_0^{\infty} E (k)\, \dd k .
 $$ {#eq-turb-20}
 Eddies of size $\ell$ have wave numbers $k \sim 1 / \ell$. The kinetic energy per unit mass in eddies of size $\sim \ell$ is the energy in a range of wave numbers of width $\sim k$ around $k$, so
 $$
@@ -230,7 +230,7 @@ The simplest model, which is also the most commonly used for astrophysical appli
 $$
 \vb{R}= \frac{1}{3} (\mathrm{tr} \vb{R}) \vb{I} - \nu_T  (\nabla \bar{\vb{v}}+ \nabla^T \bar{\vb{v}}) .
 $$ {#eq-turb-29}
-The first term is needed because $\mathrm{tr} \vb{R} = \overline{|\vb{v}|^2} - |\bar{\vb{v}}|^2$ is positive: it is equal to $\overline{|\delta\vb{v}|^2}$ in RANS and to $\int K (\vb{x} - \vb{x}') \, |\vb{v} (\vb{x}') - \bar{\vb{v}} (\vb{x})|^2 \dd^3 x'$ in LES, while the trace of the second term vanishes for an incompressible flow. The first term is isotropic, so it acts like an additional pressure, the *turbulent pressure* $\rho \mathrm{tr} \vb{R} / 3$, which we include in $\bar{p}$. We will meet the turbulent pressure again in the in-class worksheet. With this choice, using $\nabla \cdot \bar{\vb{v}} = 0$ and taking $\nu_T$ constant, @eq-turb-momentum-averaged becomes
+The first term is needed because $\mathrm{tr} \vb{R} = \overline{|\vb{v}|^2} - |\bar{\vb{v}}|^2$ is positive: it is equal to $\overline{|\delta\vb{v}|^2}$ in RANS and to $\int K (\vb{x} - \vb{x}')\, |\vb{v} (\vb{x}') - \bar{\vb{v}} (\vb{x})|^2\, \dd^3 x'$ in LES, while the trace of the second term vanishes for an incompressible flow. The first term is isotropic, so it acts like an additional pressure, the *turbulent pressure* $\rho \mathrm{tr} \vb{R} / 3$, which we include in $\bar{p}$. We will meet the turbulent pressure again in the in-class worksheet. With this choice, using $\nabla \cdot \bar{\vb{v}} = 0$ and taking $\nu_T$ constant, @eq-turb-momentum-averaged becomes
 $$
 \partial_t  \bar{\vb{v}} + \nabla \cdot \left(\bar{\vb{v}}
 \otimes \bar{\vb{v}} + \frac{\bar{p}}{\rho} \vb{I} \right) = \bar{\vb{g}} + (\nu
@@ -275,7 +275,7 @@ Another popular approach is the Implicit Large-Eddy Simulations (ILES) method, i
 
 3.  Consider angular averages of the flow, e.g.,
     $$
-    \langle \vb{v} \rangle = \frac{1}{4 \pi} \oint \vb{v} \dd
+    \langle \vb{v} \rangle = \frac{1}{4 \pi} \oint \vb{v}\, \dd
     \Omega .
     $$ {#eq-turb-ws2}
     Decompose the velocity downstream of the shock as the sum of an average (laminar) component $\langle \vb{v} \rangle$ and a turbulent fluctuating component $\delta \vb{v}$, $\vb{v}= \langle \vb{v} \rangle + \delta \vb{v}$. Assume that $\rho$ depends only on radius, so that $\langle \rho \vb{v} \rangle = \rho \langle \vb{v} \rangle$. Define the Reynolds stress as
@@ -334,7 +334,7 @@ Show that $D_N \sim N^{\gamma}$ and estimate $\gamma$ in the two cases. Compare 
 ::: {.solution}
 See [`random-walks.py`](https://github.com/dradice/astrofluids/blob/main/solutions/code/turbulence/random-walks.py) for the implementation. The median of $D_N$ scales as $N^{1/2}$ for the Brownian random walk and as $N^{3/2}$ for the Lévy random walk with $\beta = 2/3$, which matches Richardson's law, since $N \propto t$.
 
-For the Lévy random walk, the distance traveled after $N$ steps is dominated by the longest step. The probability that a single step is longer than $R$ is $\int_R^\infty p (R') \dd R' \propto R^{-\beta}$. Among $N$ steps, we expect about one to be longer than $R$ if $N R^{-\beta} \sim 1$, so the longest step has $R \sim N^{1/\beta}$, and $D_N \sim N^{1/\beta}$.
+For the Lévy random walk, the distance traveled after $N$ steps is dominated by the longest step. The probability that a single step is longer than $R$ is $\int_R^\infty p (R')\, \dd R' \propto R^{-\beta}$. Among $N$ steps, we expect about one to be longer than $R$ if $N R^{-\beta} \sim 1$, so the longest step has $R \sim N^{1/\beta}$, and $D_N \sim N^{1/\beta}$.
 :::
 :::
 

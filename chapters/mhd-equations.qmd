@@ -262,12 +262,12 @@ This equation highlights the fact that magnetic and fluid energies are not separ
 
 1.  Starting from the equations of ideal MHD, show that the angular momentum of the plasma,
     $$
-    \vb{J} = \int_V \vb{r} \times \rho \vb{v} \dd V,
+    \vb{J} = \int_V \vb{r} \times \rho\, \vb{v}\, \dd V,
     $$ {#eq-mhd-angular-momentum}
     subject to an external force per unit volume $\vb{f}$, satisfies
     $$
     \begin{aligned}
-    \frac{\dd \vb{J}}{\dd t} &= \int_V \vb{r} \times \vb{f} \dd V \\
+    \frac{\dd \vb{J}}{\dd t} &= \int_V \vb{r} \times \vb{f}\, \dd V \\
     &\quad {} - \oint_S \biggl[ (\vb{v} \cdot \dd \vb{S}) (\vb{r} \times
     \rho \vb{v}) \\
     &\qquad\quad {} + (p + B^2 / 2 \mu_0) \vb{r}
@@ -287,7 +287,7 @@ This equation highlights the fact that magnetic and fluid energies are not separ
 3.  Let $\dot{J}$ be the $z$-component of the torque across a cylinder of radius $R$ and height $2 R$. Assume that $\dot{J}$ does not depend on $R$, and neglect the flux of angular momentum through the top and bottom of the cylinder. Show that $\dot{J}$ can be written as
     $$
     - \dot{J} = 2 \pi \int_{- R}^R \left( R \rho v_R v_{\phi} - R
-    \frac{B_{\phi} B_R}{\mu_0} \right) R \dd z.
+    \frac{B_{\phi} B_R}{\mu_0} \right)\, R\, \dd z.
     $$ {#eq-mhd-torque}
     Assume that the expression in parentheses is independent of $z$, and that $4 \pi \rho R^2 v_R$, the mass flux of the solar wind through the cylinder, is a constant. Show that
     $$
@@ -336,7 +336,7 @@ This equation highlights the fact that magnetic and fluid energies are not separ
     $$
     Integrating this equation over a control volume $V$ and using Gauss theorem gives
     $$
-    \frac{\dd \vb{J}}{\dd t} = \int_V \vb{r} \times \vb{f} \dd V
+    \frac{\dd \vb{J}}{\dd t} = \int_V \vb{r} \times \vb{f}\, \dd V
     - \oint_S \left[ (\vb{v} \cdot \dd \vb{S})  (\vb{r} \times
     \rho \vb{v}) + \left( p + \tfrac{B^2}{2 \mu_0} \right) \vb{r}
     \times \dd \vb{S}- \tfrac{1}{\mu_0}  (\vb{r} \times
@@ -369,7 +369,7 @@ This equation highlights the fact that magnetic and fluid energies are not separ
     $$
     Note that $\vb{R} \times \dd \vb{S}= 0$. Assuming azimuthal symmetry, $\dot{J}$ can be simplified as
     $$
-    - \dot{J} = 2 \pi \int_{- R}^R R \dd z \left( R \rho v_R v_{\phi} -
+    - \dot{J} = 2 \pi \int_{- R}^R R\, \dd z\, \left( R \rho v_R v_{\phi} -
     \tfrac{1}{\mu_0} RB_{\phi} B_R \right) .
     $$
     Assuming that the quantities in parentheses do not depend on $z$, we find
@@ -390,7 +390,7 @@ This equation highlights the fact that magnetic and fluid energies are not separ
 
 4.  The mass outflow rate from the cylinder is
     $$
-    \dot{M} = 2 \pi \int_{- R}^R \rho v_R R \dd z = 4 \pi \rho v_R R^2 =
+    \dot{M} = 2 \pi \int_{- R}^R \rho\, v_R\, R\, \dd z = 4 \pi \rho v_R R^2 =
     \mathrm{const},
     $$
     so the LHS of the equation for $\dot{J}$ does not depend on the radius. The RHS must also be independent of $R$. We can evaluate it at the Alfvén radius at which:

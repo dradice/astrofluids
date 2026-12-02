@@ -97,14 +97,14 @@ Solar prominences are plasma arches which rise above the solar photosphere and a
 To understand how prominences are supported against gravity, let us consider the balance of forces on the region in the volume $V$ with boundary surface $S$:
 $$
 \begin{aligned}
-0 &= \frac{\dd}{\dd t} \int_V \rho \vb{v} \dd V \\
+0 &= \frac{\dd}{\dd t} \int_V \rho\, \vb{v}\, \dd V \\
 &= - \int_V \nabla \cdot [\rho \vb{v} \otimes
-\vb{v}-\vb{T}-\vb{T}_{\mathrm{EM}}] \dd V \\
-& \quad + \int_V \rho \vb{g} \dd V \\
+\vb{v}-\vb{T}-\vb{T}_{\mathrm{EM}}]\, \dd V \\
+& \quad + \int_V \rho\, \vb{g}\, \dd V \\
 &= - \int_S \rho \vb{v}\vb{v} \cdot \dd \vb{S} \\
-& \quad - \int_S \left( p + \frac{B^2}{2 \mu_0} \right) \dd \vb{S} \\
+& \quad - \int_S \left( p + \frac{B^2}{2 \mu_0} \right)\, \dd \vb{S} \\
 & \quad + \int_S \frac{\vb{B}}{\mu_0} \vb{B} \cdot \dd \vb{S}+ \int_V \rho
-\vb{g} \dd V.
+\vb{g}\, \dd V.
 \end{aligned}
 $$ {#eq-tension-12}
 For a prominence at rest, $\vb{v} = 0$ and the first term vanishes. Note that the field lines enter $V$ going down on the left and leave it going up on the right. In other words, the prominence sits in a dip of the field lines, like a weight on a hammock. The main force balancing gravity is the magnetic tension, arising from the $\vb{B}\vb{B} \cdot \dd \vb{S}$ term. On the left, $\vb{B}$ points into $V$, so $\vb{B} \cdot \dd \vb{S} < 0$ and the force is opposite to $\vb{B}$. Since $\vb{B}$ points down, the force points up. On the right, $\vb{B}$ points out of $V$, so $\vb{B} \cdot \dd \vb{S} > 0$ and the force is along $\vb{B}$, which also points up. The horizontal components cancel. The magnetic pressure, arising from the squeezing of the field lines below the prominence, also contributes, but is subdominant. We work out a simple model of this configuration in @exr-tension-prominence.
@@ -265,7 +265,7 @@ where $B_x$ is a constant, and all quantities depend only on $x$.
 
 4.  Show that the mass per unit area of the sheet is
     $$
-    \Sigma = \int_{- \infty}^{\infty} \rho \, \dd x = \frac{2 B_x B_{\infty}}{\mu_0 g} .
+    \Sigma = \int_{- \infty}^{\infty} \rho\, \dd x = \frac{2 B_x B_{\infty}}{\mu_0 g} .
     $$ {#eq-tension-ks-mass}
     Evaluate $w$, the central number density $n (0)$ and $\Sigma$ for $B_x = 1\,\mathrm{mT}$ ($10\,\mathrm{G}$), $B_{\infty} = 0.2\,\mathrm{mT}$ ($2\,\mathrm{G}$), $T = 7000\,\mathrm{K}$, mean molecular weight $\mu = 0.6$, and $g = 270\,\mathrm{m\,s^{-2}}$. Compare with observed prominences, which have widths of a few thousand km and densities $n \sim 10^{10}$–$10^{11}\,\mathrm{cm^{-3}}$.
 :::

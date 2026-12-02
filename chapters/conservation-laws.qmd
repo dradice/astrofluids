@@ -58,15 +58,15 @@ $$
 $$ {#eq-conserv-ch6-eq-momentum}
 The meaning of this equation is more clear if we integrate over some fixed region $\Omega$ (not moving with the flow):
 $$
-\frac{\dd}{\dd t} \int_{\Omega} \rho \vb{v} \dd V +
-\int_{\Omega} \nabla \cdot [\rho \vb{v} \otimes \vb{v}+ p\vb{I}]
-\dd V = \int_{\Omega} \rho \vb{g} \dd V.
+\frac{\dd}{\dd t} \int_{\Omega} \rho\, \vb{v}\, \dd V +
+\int_{\Omega} \nabla \cdot [\rho \vb{v} \otimes \vb{v}+ p\vb{I}]\,
+\dd V = \int_{\Omega} \rho\, \vb{g}\, \dd V.
 $$ {#eq-conserv-8}
 Moving the second term to the RHS and using the divergence theorem, we find
 $$
-\frac{\dd}{\dd t} \int_{\Omega} \rho \vb{v} \dd V = -
+\frac{\dd}{\dd t} \int_{\Omega} \rho\, \vb{v}\, \dd V = -
 \int_{\partial \Omega} [\rho (\vb{v} \cdot \vb{n}) \vb{v}+
-p\vb{n}] \dd A + \int_{\Omega} \rho \vb{g} \dd V,
+p\vb{n}]\, \dd A + \int_{\Omega} \rho\, \vb{g}\, \dd V,
 $$ {#eq-conserv-ch6-eq-momentum-integral}
 where $\partial \Omega$ is the surface bounding $\Omega$ and $\vb{n}$ its outward directed normal.
 
@@ -79,7 +79,7 @@ $$
 v_x\\
 v_y\\
 v_z
-\end{array}\right) \dd x \dd y \dd z \\
+\end{array}\right)\, \dd x\, \dd y\, \dd z \\
 & \quad = \int_{x = 0} \biggl[ \rho v_x
 \left(\begin{array}{c}
 v_x\\
@@ -89,7 +89,7 @@ v_z
 1\\
 0\\
 0
-\end{array}\right) \biggr] \dd y \dd z.
+\end{array}\right) \biggr]\, \dd y\, \dd z.
 \end{aligned}
 $$ {#eq-conserv-10}
 Note that the pressure across the $x = 0$ surface only influences the $x$-component of the momentum.
@@ -119,13 +119,13 @@ $$
 $$ {#eq-conserv-ch6-eq-balance}
 where $U$, $\vb{F}$, and $S$ are called the conserved quantities, the fluxes, and the sources of the balance law, respectively. If $S = 0$, then @eq-conserv-ch6-eq-balance is said to be a **conservation law**. The name balance law is more clear if we convert the equation to integral form by integrating it over a fixed volume $\Omega$:
 $$
-\frac{\dd}{\dd t} \int_{\Omega} U \dd V + \int_{\Omega} \nabla
-\cdot \vb{F} \dd V = \int_{\Omega} S \dd V.
+\frac{\dd}{\dd t} \int_{\Omega} U\, \dd V + \int_{\Omega} \nabla
+\cdot \vb{F}\, \dd V = \int_{\Omega} S\, \dd V.
 $$ {#eq-conserv-15}
 Using the divergence theorem, we obtain
 $$
-\frac{\dd}{\dd t} \int_{\Omega} U \dd V = \int_{\Omega} S \dd V
-- \int_{\partial \Omega} \vb{F} \cdot \vb{n} \dd A.
+\frac{\dd}{\dd t} \int_{\Omega} U\, \dd V = \int_{\Omega} S\, \dd V
+- \int_{\partial \Omega} \vb{F} \cdot \vb{n}\, \dd A.
 $$ {#eq-conserv-16}
 This equation signifies that the total amount of a quantity $U$ in the volume $\Omega$ changes by the amount of $U$ that flows in/out through the boundary $\partial \Omega$, plus the amount of $U$ created/destroyed by the source/sink term $S$ (see @fig-conserv-balance-law). Equations in the form of @eq-conserv-ch6-eq-balance are also said to be in **conservation form**.
 
@@ -280,7 +280,7 @@ Close to the surface of stars $H \lesssim \lambda / 3$ and @eq-conserv-ch6-eq-fi
     1.  Use the momentum equation and the divergence theorem to show that the total force acting on the body is
         $$
         \vb{F}= - \oint_{\partial \Omega} [\rho (\vb{v} \cdot \vb{n})
-        \vb{v}+ p\vb{n}] \dd A.
+        \vb{v}+ p\vb{n}]\, \dd A.
         $$ {#eq-conserv-momentum}
 
     2.  Assume that $p \approx \mathrm{const}$ and that the flow in the wake of the body is slower than on the front. What kind of force does the body experience?
@@ -314,7 +314,7 @@ $$ {#eq-conserv-angular-density}
 
 3.  Consider a fluid that is subject to an external force per unit volume $\vb{f}$. How does
     $$
-    \vb{J}= \int \vb{j} \dd V
+    \vb{J}= \int \vb{j}\, \dd V
     $$ {#eq-conserv-angular-total}
     evolve with time?
 
@@ -406,9 +406,9 @@ $$ {#eq-conserv-angular-density}
     $$
     We can integrate this equation over the volume of the fluid to obtain
     $$
-    \frac{\dd \vb{J}}{\dd t} = \int \vb{r} \times \vb{f}
-    \dd V - \oint [(\vb{v} \cdot \vb{n}) \vb{j}+
-    p\vb{r} \times \vb{n}] \dd A ,
+    \frac{\dd \vb{J}}{\dd t} = \int \vb{r} \times \vb{f}\,
+\dd V - \oint [(\vb{v} \cdot \vb{n}) \vb{j}+
+    p\vb{r} \times \vb{n}]\, \dd A ,
     $$
     where we used $\vb{R} \vb{n} = \vb{r} \times \vb{n}$. The first term in the RHS represents the torque of the external force. The surface integrals represent the flux of angular momentum advected through the outer boundary, $(\vb{v} \cdot \vb{n}) \vb{j}$, and the torque exerted by the container of the fluid, $p \vb{r} \times \vb{n}$.
 

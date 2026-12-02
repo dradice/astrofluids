@@ -233,7 +233,7 @@ The coordinates $x$ and $y$ denote the displacement of one of the two masses fro
     \qquad
     \ddot{y} + 2 \Omega \dot{x} = 0 .
     $$
-    The spring adds a restoring force per unit mass $-K (x, y)$ towards the centre of mass. Adding it gives the equations in the statement, with $R \, \dd \Omega^2 / \dd R = \dd \Omega^2 / \dd \ln R$.
+    The spring adds a restoring force per unit mass $-K (x, y)$ towards the centre of mass. Adding it gives the equations in the statement, with $R\, \dd \Omega^2 / \dd R = \dd \Omega^2 / \dd \ln R$.
 
 2.  Let $D = \dd \Omega^2 / \dd \ln R$. Substituting $x = x_0 \ee^{\lambda t}$, $y = y_0 \ee^{\lambda t}$ gives the linear system
     $$

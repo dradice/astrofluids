@@ -9,40 +9,40 @@ $$
 $$ {#eq-hydro-1}
 where $\Psi$ is the gravitational potential. We consider the scalar moment of inertia
 $$
-I = \frac{1}{2} \int_V \rho (\vb{r}) r^2 \dd V,
+I = \frac{1}{2} \int_V \rho (\vb{r})\, r^2\, \dd V,
 $$ {#eq-hydro-2}
 where $V$ is a volume that encloses the whole gas cloud. The time derivative of $I$ is (using the continuity equation)
 $$
 \begin{alignedat}{2}
 \frac{\dd I}{\dd t} &{}={} && \frac{1}{2}  \int_V \frac{\partial
-\rho}{\partial t} r^2 \dd V \\
+\rho}{\partial t}\, r^2\, \dd V \\
 &{}={} && - \frac{1}{2} \int_V \nabla \cdot (\rho
-\vb{v}) r^2 \dd V \\
-&{}={} && - \frac{1}{2} \int_V \nabla \cdot (\rho \vb{v}r^2) \dd V \\
-&&& + \frac{1}{2}  \int_V \rho \vb{v} \cdot \nabla r^2 \dd V.
+\vb{v})\, r^2\, \dd V \\
+&{}={} && - \frac{1}{2} \int_V \nabla \cdot (\rho \vb{v}r^2)\, \dd V \\
+&&& + \frac{1}{2}  \int_V \rho\, \vb{v} \cdot \nabla r^2\, \dd V.
 \end{alignedat}
 $$ {#eq-hydro-3}
 The total divergence term is equal to a boundary integral
 $$
-\int_V \nabla \cdot (\rho \vb{v}r^2) \dd V = \int_{\partial V} \rho
-\vb{v}r^2 \cdot \vb{n} \dd A,
+\int_V \nabla \cdot (\rho \vb{v}r^2)\, \dd V = \int_{\partial V} \rho
+\vb{v}r^2 \cdot \vb{n}\, \dd A,
 $$ {#eq-hydro-4}
 but the latter vanishes since, by assumption, $\rho \rightarrow 0$ at the boundary of $V$. So we find
 $$
 \frac{\dd I}{\dd t} = \frac{1}{2}  \int_V \rho \vb{v} \cdot \nabla
-r^2 \dd V = \int_V \rho \vb{v} \cdot \vb{r} \dd V.
+r^2\, \dd V = \int_V \rho\, \vb{v} \cdot \vb{r}\, \dd V.
 $$ {#eq-hydro-5}
 Here, we have used the fact that $\nabla r =\vb{r}/ r$.
 
 The second time derivative of $I$ is
 $$
 \begin{aligned}
-\frac{\dd^2 I}{\dd t^2} &= \int_V \frac{\partial (\rho \vb{v})}{\partial t} \cdot \vb{r} \dd V \\
-&= - \int_V \rho \nabla \Psi \cdot \vb{r} \dd V \\
-&\qquad - \int_V \nabla \cdot [\rho \vb{v} \otimes \vb{v}+ p\vb{I}] \cdot \vb{r} \dd V \\
-&= - \int_V \rho \nabla \Psi \cdot \vb{r} \dd V \\
-&\qquad - \int_V \nabla \cdot [\rho (\vb{v} \cdot \vb{r}) \vb{v}+ p\vb{r}] \dd V \\
-&\qquad + \int_V [\rho \vb{v} \otimes \vb{v}+ p\vb{I}] : \nabla \vb{r} \dd V,
+\frac{\dd^2 I}{\dd t^2} &= \int_V \frac{\partial (\rho \vb{v})}{\partial t} \cdot \vb{r}\, \dd V \\
+&= - \int_V \rho\, \nabla \Psi \cdot \vb{r}\, \dd V \\
+&\qquad - \int_V \nabla \cdot [\rho \vb{v} \otimes \vb{v}+ p\vb{I}] \cdot \vb{r}\, \dd V \\
+&= - \int_V \rho\, \nabla \Psi \cdot \vb{r}\, \dd V \\
+&\qquad - \int_V \nabla \cdot [\rho (\vb{v} \cdot \vb{r}) \vb{v}+ p\vb{r}]\, \dd V \\
+&\qquad + \int_V [\rho \vb{v} \otimes \vb{v}+ p\vb{I}] : \nabla \vb{r}\, \dd V,
 \end{aligned}
 $$ {#eq-hydro-6}
 where the notation $\vb{A}: \vb{B}$ denotes the inner product between two tensors:
@@ -64,8 +64,8 @@ $$ {#eq-hydro-7}
 Once again, we can drop the total divergence terms, since, by the divergence theorem, they are equal to boundary integrals that vanish because $\rho$ and $p$ vanish at the boundary of $V$. We find
 $$
 \frac{\dd^2 I}{\dd t^2} = - \int_V \rho \nabla \Psi \cdot
-\vb{r} \dd V + \int_V [\rho \vb{v} \otimes \vb{v}+
-p\vb{I}] : \nabla \vb{r} \dd V.
+\vb{r}\, \dd V + \int_V [\rho \vb{v} \otimes \vb{v}+
+p\vb{I}] : \nabla \vb{r}\, \dd V.
 $$ {#eq-hydro-virial-base}
 The second term in the RHS is simpler than it looks, because
 $$
@@ -82,8 +82,8 @@ $$ {#eq-hydro-9}
 So everything simplifies to
 $$
 \begin{aligned}
-& \int_V [\rho \vb{v} \otimes \vb{v}+ p\vb{I}] : \nabla \vb{r} \dd V \\
-& \quad = \int_V \rho v^2 \dd V + 3 \int_V p \dd V =: 2 K + 3 \Pi,
+& \int_V [\rho \vb{v} \otimes \vb{v}+ p\vb{I}] : \nabla \vb{r}\, \dd V \\
+& \quad = \int_V \rho\, v^2\, \dd V + 3 \int_V p\, \dd V =: 2 K + 3 \Pi,
 \end{aligned}
 $$ {#eq-hydro-10}
 where $K$ is the kinetic energy of the gas and $\Pi$ is the integrated pressure.
@@ -96,11 +96,11 @@ $$ {#eq-hydro-11}
 This can be generalized to the case of a mass density distribution by converting the sum into an integral
 $$
 \Psi (\vb{r}) = - \int_V \frac{G \rho (\vb{r}')}{ |
-\vb{r}-\vb{r}' |} \dd^3 r' .
+\vb{r}-\vb{r}' |}\, \dd^3 r' .
 $$ {#eq-hydro-12}
 Inserting this into the first term in the RHS of @eq-hydro-virial-base yields
 $$
-\int_V \rho \nabla \Psi \cdot \vb{r} \dd^3 r = - \int_V
+\int_V \rho\, \nabla \Psi \cdot \vb{r}\, \dd^3 r = - \int_V
 \dd^3 r \rho (\vb{r}) \nabla_{\vb{r}} \int_V \dd^3
 r'  \frac{G \rho (\vb{r}')}{ | \vb{r}-\vb{r}' |} \cdot
 \vb{r},
@@ -122,14 +122,14 @@ $$ {#eq-hydro-diff-one-over-r}
 Inserting the last expression into @eq-hydro-derivative-of-potential, we obtain
 $$
 \begin{aligned}
-& \int_V \rho \nabla \Psi \cdot \vb{r} \dd^3 r \\
+& \int_V \rho\, \nabla \Psi \cdot \vb{r}\, \dd^3 r \\
 & \quad = \int_V \dd^3 r \int_V \dd^3 r' \frac{G \rho (\vb{r}') \rho (\vb{r}) }{ | \vb{r}-\vb{r}' |^3} (\vb{r}-\vb{r}') \cdot \vb{r} \\
 & \quad = \int_V \dd^3 r \int_V \dd^3 r' \frac{G \rho (\vb{r}') \rho (\vb{r}) }{ | \vb{r}-\vb{r}' |^3} | \vb{r}-\vb{r}' |^2 \\
 & \qquad + \int_V \dd^3 r \int_V \dd^3 r' \frac{G \rho (\vb{r}') \rho (\vb{r}) }{ | \vb{r}-\vb{r}' |^3} (\vb{r}-\vb{r}') \cdot \vb{r}' \\
 & \quad = \int_V \dd^3 r \int_V \dd^3 r' \frac{G \rho (\vb{r}') \rho (\vb{r}) }{| \vb{r}-\vb{r}' |} \\
 & \qquad + \int_V \dd^3 r' \rho (\vb{r}') \vb{r}' \cdot \int_V \dd^3 r \frac{G \rho (\vb{r}) (\vb{r}-\vb{r}') }{ | \vb{r}-\vb{r}' |^3} \\
 & \quad = - \int_V \dd^3 r \Psi (\vb{r}) \rho (\vb{r}) \\
-& \qquad - \int_V \rho (\vb{r}') \nabla_{\vb{r}'} \Psi (\vb{r}') \cdot \vb{r}' \dd^3 r' .
+& \qquad - \int_V \rho (\vb{r}')\, \nabla_{\vb{r}'} \Psi (\vb{r}') \cdot \vb{r}'\, \dd^3 r' .
 \end{aligned}
 $$ {#eq-hydro-expansion-of-grad-potential}
 We have used the fact that (note the difference in sign compared to @eq-hydro-diff-one-over-r)
@@ -139,7 +139,7 @@ $$
 $$ {#eq-hydro-16}
 The last term on the RHS of @eq-hydro-expansion-of-grad-potential is identical to the LHS, so we find
 $$
-- \int_V \rho \nabla \Psi \cdot \vb{r} \dd^3 r= \frac{1}{2}
+- \int_V \rho\, \nabla \Psi \cdot \vb{r}\, \dd^3 r= \frac{1}{2}
 \int_V \dd^3 r \Psi (\vb{r}) \rho (\vb{r}) = W,
 $$ {#eq-hydro-17}
 $W$ being the gravitational potential energy.
@@ -150,7 +150,7 @@ $$
 $$ {#eq-hydro-virial-theorem}
 For an ideal gas $p = (\Gamma - 1) \rho \varepsilon$ (@eq-thermo-gamma-law), so
 $$
-\Pi = \int_V p \dd V = (\Gamma - 1) \int_V \rho \varepsilon \dd V =
+\Pi = \int_V p\, \dd V = (\Gamma - 1) \int_V \rho\, \varepsilon\, \dd V =
 (\Gamma - 1) U,
 $$ {#eq-hydro-19}
 where $U$ is the total internal energy. In this case, the virial theorem reads
@@ -211,11 +211,11 @@ or $T \sim 6 \times 10^7\,\mathrm{K}$, where we have taken $\mu \approx 0.6$ for
 
 Consider a spherical cloud of radius $R$. For simplicity, we take its density $\bar{\rho}$ to be uniform. Then the gravitational potential energy is
 $$
-- W = G \int_0^R 4 \pi r \rho (r) M (r) \dd r = \frac{16 \pi^2}{15} G \bar{\rho}^2 R^5 = \frac{3}{5} \frac{G M^2}{R},
+- W = G \int_0^R 4 \pi r\, \rho (r)\, M (r)\, \dd r = \frac{16 \pi^2}{15} G \bar{\rho}^2 R^5 = \frac{3}{5} \frac{G M^2}{R},
 $$ {#eq-hydro-28}
 where $M = \frac{4 \pi}{3} \bar{\rho} R^3$ is the mass of the cloud and
 $$
-M (r) = \int_0^r 4 \pi r'^2 \rho (r') \dd r'
+M (r) = \int_0^r 4 \pi r'^2\, \rho (r')\, \dd r'
 $$ {#eq-hydro-29}
 is the mass enclosed within the radius $r$. For an ideal gas, the pressure is given by
 $$
@@ -223,7 +223,7 @@ p = \frac{k_B T}{\mu m_u} \rho,
 $$ {#eq-hydro-30}
 where $\mu$ is the mean molecular weight (@eq-continua-mu), $m_u$ is the atomic mass unit, $k_B$ is the Boltzmann constant and $T$ is the temperature. We can assume $T$ to be constant. This is a good approximation for optically thin clouds which can efficiently cool by emitting radiation. With this approximation
 $$
-\Pi = \int_0^R 4 \pi r^2 p (r) \dd r = \frac{4}{3} \pi c_s^2
+\Pi = \int_0^R 4 \pi r^2\, p (r)\, \dd r = \frac{4}{3} \pi c_s^2
 \bar{\rho} R^3,
 $$ {#eq-hydro-31}
 where
@@ -297,7 +297,7 @@ W + 2 K + 3 \Pi +\mathfrak{M}= 0,
 $$ {#eq-hydro-ws1}
 where the new term is the magnetic energy of the star, which is
 $$
-\mathfrak{M}= \frac{1}{2 \mu_0} \int B^2 \dd V .
+\mathfrak{M}= \frac{1}{2 \mu_0} \int B^2\, \dd V .
 $$ {#eq-hydro-ws2}
 
 1.  Find the condition for stability of a nonrotating star in terms of $\Gamma$ and $\mathfrak{M}$.
@@ -328,7 +328,7 @@ Adapted from @clarke2007, Problem 8.
     $$
     By symmetry, we can assume $\partial_z \Psi (0) = 0$. We can then integrate the Poisson equation to find
     $$
-    \partial_z \Psi (z) = 4 \pi G \int_0^z \rho (z') \dd z' = 4 \pi G \rho_0
+    \partial_z \Psi (z) = 4 \pi G \int_0^z \rho (z')\, \dd z' = 4 \pi G \rho_0
     \left\{\begin{array}{ll}
     z, & z < a,\\
     a, & z \geq a.
@@ -417,8 +417,8 @@ nk_B T = \frac{2}{5} n \mu m_u \varepsilon \Longrightarrow \varepsilon =
 $$
 The energy content of the cloud is given by
 $$
-U = \int u \dd V = \int \rho \varepsilon \dd V = \frac{5}{2}  \frac{k_B T}{\mu m_u}
-\int \rho \dd V = \frac{5}{2}  \frac{k_B T}{\mu m_u} M.
+U = \int u\, \dd V = \int \rho\, \varepsilon\, \dd V = \frac{5}{2}  \frac{k_B T}{\mu m_u}
+\int \rho\, \dd V = \frac{5}{2}  \frac{k_B T}{\mu m_u} M.
 $$
 So we have ($\Gamma = 7 / 5$, $\mu = 2$)
 $$
@@ -444,7 +444,7 @@ $$
 $$
 We fix $\rho_0$ by asking that
 $$
-M_{\odot} = 4 \pi \int_0^{R_{\odot}} \rho (r) r^2 \dd r = \frac{\pi}{3}
+M_{\odot} = 4 \pi \int_0^{R_{\odot}} \rho (r)\, r^2\, \dd r = \frac{\pi}{3}
 R_{\odot}^3 \rho_0 \Longrightarrow \rho_0 = \frac{3 M_{\odot}}{\pi
 R_{\odot}^3} \approx \frac{M_{\odot}}{R_{\odot}^3} \approx 6 \times 10^3\,\mathrm{kg\,m^{-3}} .
 $$

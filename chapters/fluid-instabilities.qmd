@@ -26,7 +26,7 @@ On the other hand, the density of the background at the new location is
 $$
 \rho (z + \delta z) = \rho + \frac{\dd \rho}{\dd z} \delta z .
 $$ {#eq-inst-background-density}
-The fluid is stable if $\rho^* \geq \rho (z + \delta z)$ for $\delta z > 0$, that is if $(\rho / \Gamma p) \, \dd p / \dd z \geq \dd \rho / \dd z$. Since both the pressure and the density decrease with height, the condition for stability is
+The fluid is stable if $\rho^* \geq \rho (z + \delta z)$ for $\delta z > 0$, that is if $(\rho / \Gamma p)\, \dd p / \dd z \geq \dd \rho / \dd z$. Since both the pressure and the density decrease with height, the condition for stability is
 $$
 \boxed{\frac{\rho}{\Gamma p} \left| \frac{\dd p}{\dd z} \right| \leq \left| \frac{\dd \rho}{\dd z} \right| .}
 $$ {#eq-inst-stability}
@@ -37,8 +37,8 @@ Note that $\rho / \Gamma p = c_s^{- 2}$. In words, the density of the background
 For an ideal gas with uniform composition (constant $\mu$), $p = \rho k_B T / (\mu m_u)$, so
 $$
 \begin{aligned}
-\rho = \frac{\mu m_u p}{k_B T} \Longrightarrow \dd \rho &= \frac{\mu m_u}{k_B T} \dd p - \frac{\mu m_u p}{k_B T^2} \dd T \\
-&= \frac{\rho}{p} \dd p - \frac{\rho}{T} \dd T .
+\rho = \frac{\mu m_u p}{k_B T} \Longrightarrow \dd \rho &= \frac{\mu m_u}{k_B T}\, \dd p - \frac{\mu m_u p}{k_B T^2}\, \dd T \\
+&= \frac{\rho}{p}\, \dd p - \frac{\rho}{T}\, \dd T .
 \end{aligned}
 $$ {#eq-inst-ideal-gas}
 Combining @eq-inst-element-density, @eq-inst-background-density, and @eq-inst-ideal-gas, we find
@@ -52,11 +52,11 @@ So the condition for instability is that
 $$
 \frac{\dd T}{\dd z} < \left( 1 - \frac{1}{\Gamma} \right) \frac{T}{p} \frac{\dd p}{\dd z} .
 $$ {#eq-inst-instability-T}
-What is the meaning of the right-hand side? Suppose that the background is isentropic, $p = p_0 (\rho / \rho_0)^{\Gamma}$. Then $\dd \rho = \rho \, \dd p / (\Gamma p)$ and
+What is the meaning of the right-hand side? Suppose that the background is isentropic, $p = p_0 (\rho / \rho_0)^{\Gamma}$. Then $\dd \rho = \rho\, \dd p / (\Gamma p)$ and
 $$
 \begin{aligned}
-\dd p &= \frac{k_B T}{\mu m_u} \dd \rho + \frac{\rho k_B}{\mu m_u} \dd T = \frac{1}{\Gamma} \dd p + \frac{p}{T} \dd T \\
-\Longrightarrow \dd T &= \left( 1 - \frac{1}{\Gamma} \right) \frac{T}{p} \dd p .
+\dd p &= \frac{k_B T}{\mu m_u}\, \dd \rho + \frac{\rho k_B}{\mu m_u}\, \dd T = \frac{1}{\Gamma}\, \dd p + \frac{p}{T}\, \dd T \\
+\Longrightarrow \dd T &= \left( 1 - \frac{1}{\Gamma} \right)\, \frac{T}{p}\, \dd p .
 \end{aligned}
 $$ {#eq-inst-adiabatic-gradient}
 So the right-hand side of @eq-inst-instability-T is the **adiabatic temperature gradient**, $(\dd T / \dd z)_{\mathrm{ad}}$, that is the temperature gradient that the fluid would have if it were isentropic, with the same pressure gradient. Since the temperature decreases with height, the condition for instability is
@@ -229,9 +229,9 @@ so that
 $$
 \begin{aligned}
 0 &= \int_{- \epsilon}^{\epsilon} \biggl[ (c - V) \left( \frac{\dd^2 \Psi}{\dd x^2} - k^2 \Psi \right) \\
-&\qquad {} + \frac{\dd^2 V}{\dd x^2} \Psi \biggr] \dd x \\
+&\qquad {} + \frac{\dd^2 V}{\dd x^2} \Psi \biggr]\, \dd x \\
 &= \left[ (c - V) \frac{\dd \Psi}{\dd x} + \frac{\dd V}{\dd x} \Psi \right]_{- \epsilon}^{\epsilon} \\
-&\qquad {} - k^2 \int_{- \epsilon}^{\epsilon} (c - V) \Psi \, \dd x \\
+&\qquad {} - k^2 \int_{- \epsilon}^{\epsilon} (c - V)\, \Psi\, \dd x \\
 &\xrightarrow{\epsilon \to 0} - k X \left[ (c - V_1)^2 + (c - V_2)^2 \right] ,
 \end{aligned}
 $$ {#eq-inst-sheet-jump}
@@ -340,11 +340,11 @@ $$
 $$ {#eq-inst-thrm-cooling}
 where $A$ and $\alpha$ are constants. For instance, the thermal bremsstrahlung emissivity per unit volume is proportional to $\rho^2 T^{1/2}$, so $\alpha = 1/2$. Note that we take the heating rate to be constant *per unit mass*, as is the case for cosmic-ray heating. The treatment that follows is, however, fully general.
 
-Before we examine the effect of perturbations, we rewrite @eq-inst-thrm-energy in a more convenient form. The second term on the LHS is just $p \, \dd v / \dd t$, where $v = 1/\rho$ is the specific volume. For an ideal gas
+Before we examine the effect of perturbations, we rewrite @eq-inst-thrm-energy in a more convenient form. The second term on the LHS is just $p\, \dd v / \dd t$, where $v = 1/\rho$ is the specific volume. For an ideal gas
 $$
-    p v = \frac{k_B}{\mu m_u} T \Longrightarrow v \, \dd p + p \, \dd v = \frac{k_B}{\mu m_u} \dd T .
+    p v = \frac{k_B}{\mu m_u} T \Longrightarrow v\, \dd p + p\, \dd v = \frac{k_B}{\mu m_u}\, \dd T .
 $$ {#eq-inst-thrm-dpv}
-Since the specific internal energy of an ideal gas depends only on the temperature, $\dd \varepsilon = c_v \dd T$, and, using @eq-thermo-mayer, we can write @eq-inst-thrm-energy in two equivalent forms:
+Since the specific internal energy of an ideal gas depends only on the temperature, $\dd \varepsilon = c_v\, \dd T$, and, using @eq-thermo-mayer, we can write @eq-inst-thrm-energy in two equivalent forms:
 $$
     c_v \frac{\dd T}{\dd t} - \frac{p}{\rho^2} \frac{\dd \rho}{\dd t} =
     c_p \frac{\dd T}{\dd t} - \frac{1}{\rho} \frac{\dd p}{\dd t} = - \mathcal{L} .
@@ -506,8 +506,8 @@ Adapted from @clarke2007, Problem 41.
 
 2.  Before the instability sets in, the gravitational potential energy per unit length of the fluid in the pipe is
     $$
-    E_{\mathrm{before}} = a \int_{- a / 2}^0 \rho_0 gz \dd z + a \int_0^{a /
-    2} \rho_1 gz \dd z = \frac{a^3}{8}  (\rho_1 - \rho_0) g.
+    E_{\mathrm{before}} = a \int_{- a / 2}^0 \rho_0\, g\, z\, \dd z + a \int_0^{a /
+    2} \rho_1\, g\, z\, \dd z = \frac{a^3}{8}  (\rho_1 - \rho_0) g.
     $$
     The instability will exchange the heavy and light fluids, so the potential energy per unit length of the fluid once the flow has settled is
     $$

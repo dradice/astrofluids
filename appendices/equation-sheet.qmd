@@ -68,22 +68,22 @@ $$ {#eq-eqs-position}
 Integral theorems. For a region $\Omega$ with boundary $\partial \Omega$ and outward normal $\vb{n}$, and for a surface $A$ bounded by the curve $\partial A$:
 $$
 \begin{aligned}
-\int_{\Omega} \nabla \cdot \vb{F} \dd V &= \oint_{\partial \Omega} \vb{F} \cdot \vb{n} \dd A, \\
-\int_{\Omega} \nabla f \dd V &= \oint_{\partial \Omega} f \vb{n} \dd A, \\
-\int_{\Omega} \nabla \cdot \vb{T} \dd V &= \oint_{\partial \Omega} \vb{T} \cdot \vb{n} \dd A, \\
+\int_{\Omega} \nabla \cdot \vb{F}\, \dd V &= \oint_{\partial \Omega} \vb{F} \cdot \vb{n}\, \dd A, \\
+\int_{\Omega} \nabla f\, \dd V &= \oint_{\partial \Omega} f\, \vb{n}\, \dd A, \\
+\int_{\Omega} \nabla \cdot \vb{T}\, \dd V &= \oint_{\partial \Omega} \vb{T} \cdot \vb{n}\, \dd A, \\
 \int_A (\nabla \times \vb{F}) \cdot \dd \vb{A} &= \oint_{\partial A} \vb{F} \cdot \dd \vb{l}.
 \end{aligned}
 $$ {#eq-eqs-gauss-stokes}
 For a region $\Omega (t)$ moving with the fluid (Reynolds transport theorem):
 $$
-\frac{\dd}{\dd t} \int_{\Omega (t)} f \dd V = \int_{\Omega (t)} \frac{\partial f}{\partial t} \dd V + \oint_{\partial \Omega (t)} f \vb{v} \cdot \vb{n} \dd A.
+\frac{\dd}{\dd t} \int_{\Omega (t)} f\, \dd V = \int_{\Omega (t)} \frac{\partial f}{\partial t}\, \dd V + \oint_{\partial \Omega (t)} f\, \vb{v} \cdot \vb{n}\, \dd A.
 $$ {#eq-eqs-reynolds}
 
 ## Curvilinear Coordinates
 
 ### Cylindrical coordinates $(R, \phi, z)$
 
-$x = R \cos \phi$, $y = R \sin \phi$, $\dd V = R \dd R \dd \phi \dd z$, $\partial_{\phi} \hat{\vb{R}} = \hat{\vb{\phi}}$, $\partial_{\phi} \hat{\vb{\phi}} = - \hat{\vb{R}}$.
+$x = R \cos \phi$, $y = R \sin \phi$, $\dd V = R\, \dd R\, \dd \phi\, \dd z$, $\partial_{\phi} \hat{\vb{R}} = \hat{\vb{\phi}}$, $\partial_{\phi} \hat{\vb{\phi}} = - \hat{\vb{R}}$.
 $$
 \begin{aligned}
 \nabla f &= \partial_R f \, \hat{\vb{R}} + \frac{1}{R} \partial_{\phi} f \, \hat{\vb{\phi}} + \partial_z f \, \hat{\vb{z}}, \\
@@ -116,7 +116,7 @@ $$ {#eq-eqs-cyl-vector-laplacian}
 
 ### Spherical coordinates $(r, \theta, \phi)$
 
-$x = r \sin \theta \cos \phi$, $y = r \sin \theta \sin \phi$, $z = r \cos \theta$, $\dd V = r^2 \sin \theta \dd r \dd \theta \dd \phi$, $\hat{\vb{z}} = \cos \theta \, \hat{\vb{r}} - \sin \theta \, \hat{\vb{\theta}}$.
+$x = r \sin \theta \cos \phi$, $y = r \sin \theta \sin \phi$, $z = r \cos \theta$, $\dd V = r^2 \sin \theta\, \dd r\, \dd \theta\, \dd \phi$, $\hat{\vb{z}} = \cos \theta \, \hat{\vb{r}} - \sin \theta \, \hat{\vb{\theta}}$.
 $$
 \begin{aligned}
 \nabla f &= \partial_r f \, \hat{\vb{r}} + \frac{1}{r} \partial_{\theta} f \, \hat{\vb{\theta}} + \frac{1}{r \sin \theta} \partial_{\phi} f \, \hat{\vb{\phi}}, \\
@@ -153,9 +153,9 @@ $$ {#eq-eqs-composition}
 First law, also per unit mass with $v = 1/\rho$, and the specific enthalpy $h$:
 $$
 \begin{aligned}
-\dd E &= T \dd S - p \dd V, \\
-\dd \varepsilon &= T \dd s - p \dd v = T \dd s + \frac{p}{\rho^2} \dd \rho, \\
-h &= \varepsilon + \frac{p}{\rho}, \qquad \dd h = T \dd s + \frac{\dd p}{\rho}.
+\dd E &= T\, \dd S - p\, \dd V, \\
+\dd \varepsilon &= T\, \dd s - p\, \dd v = T\, \dd s + \frac{p}{\rho^2}\, \dd \rho, \\
+h &= \varepsilon + \frac{p}{\rho}, \qquad \dd h = T\, \dd s + \frac{\dd p}{\rho}.
 \end{aligned}
 $$ {#eq-eqs-first-law}
 Ideal gas and $\Gamma$-law equation of state, with $u = \rho \varepsilon$ the internal energy density ($\Gamma = 5/3$ for a monatomic gas, $7/5$ for a diatomic gas, $4/3$ for radiation):
@@ -210,13 +210,13 @@ Gravity: potential, Poisson equation, and gravitational energy:
 $$
 \begin{aligned}
 \vb{g} &= - \nabla \Psi, \qquad \nabla^2 \Psi = 4 \pi G \rho, \\
-\Psi (\vb{r}) &= - G \int \frac{\rho (\vb{r}')}{|\vb{r} - \vb{r}'|} \dd^3 r', \\
-W &= \frac{1}{2} \int \rho \Psi \dd V.
+\Psi (\vb{r}) &= - G \int \frac{\rho (\vb{r}')}{|\vb{r} - \vb{r}'|}\, \dd^3 r', \\
+W &= \frac{1}{2} \int \rho\, \Psi\, \dd V.
 \end{aligned}
 $$ {#eq-eqs-gravity}
 Hydrostatic equilibrium, and the virial theorem for a system in equilibrium, with $K$ the kinetic energy:
 $$
-\nabla p = - \rho \nabla \Psi, \qquad 2 K + W + 3 \int p \dd V = 0.
+\nabla p = - \rho \nabla \Psi, \qquad 2 K + W + 3 \int p\, \dd V = 0.
 $$ {#eq-eqs-hydrostatic-virial}
 Vorticity equation and Bernoulli's constant, with $\mathcal{H} = \int \dd p / \rho$ for a barotropic gas:
 $$
@@ -269,7 +269,7 @@ $$ {#eq-eqs-reynolds-number}
 Thin disks: surface density, Keplerian angular velocity, scale height, and $\alpha$ viscosity:
 $$
 \begin{aligned}
-& \Sigma = \int \rho \dd z, \qquad \Omega = \left( \frac{G M}{R^3} \right)^{1 / 2}, \\
+& \Sigma = \int \rho\, \dd z, \qquad \Omega = \left( \frac{G M}{R^3} \right)^{1 / 2}, \\
 & H = \frac{c_s}{\Omega}, \qquad \nu = \alpha c_s H.
 \end{aligned}
 $$ {#eq-eqs-disks}
@@ -347,8 +347,8 @@ $$ {#eq-eqs-quadratic}
 Some integrals:
 $$
 \begin{aligned}
-& \int_{- \infty}^{\infty} \ee^{- x^2} \dd x = \sqrt{\pi}, \qquad \int \frac{\dd x}{\cosh^2 x} = \tanh x, \\
-& \int_0^{\pi} \sin \theta \cos^2 \theta \dd \theta = \frac{2}{3}.
+& \int_{- \infty}^{\infty} \ee^{- x^2}\, \dd x = \sqrt{\pi}, \qquad \int \frac{\dd x}{\cosh^2 x} = \tanh x, \\
+& \int_0^{\pi} \sin \theta \cos^2 \theta\, \dd \theta = \frac{2}{3}.
 \end{aligned}
 $$ {#eq-eqs-integrals}
 

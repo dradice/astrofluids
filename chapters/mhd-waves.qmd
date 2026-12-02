@@ -434,7 +434,7 @@ Adapted from @kulsrud2005, Problem 3.4.
 
     We can check this result by computing the torque on the disk. Above the disk, $B_{\phi} = - B_0 \Omega R / v_A$. So the magnetic stress transports angular momentum away from the disk, with a flux of $\phi$-momentum along $z$ equal to $- B_z B_{\phi} / \mu_0 = B_0^2 \Omega R / \mu_0 v_A = \rho v_A \Omega R$. The same happens below the disk. The total torque is then
     $$
-    \tau = 2 \int_0^a R \, \rho v_A \Omega R \, 2 \pi R \dd R = \pi \rho v_A \Omega a^4,
+    \tau = 2 \int_0^a R\, \rho\, v_A\, \Omega\, R\, 2 \pi R\, \dd R = \pi \rho v_A \Omega a^4,
     $$
     and the disk slows down on a time scale $I_{\mathrm{disk}} \Omega / \tau = \Sigma / 2 \rho v_A$, as before. This is the mechanism of magnetic braking: the field lines that thread a rotating proto-stellar core carry its angular momentum away, through torsional Alfvén waves. See also @exr-mhd-solar-wind.
 :::

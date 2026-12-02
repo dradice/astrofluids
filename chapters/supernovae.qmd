@@ -291,7 +291,7 @@ $$
 $$ {#eq-sn-45}
 This shows that the luminosity at peak equals the heating rate. This is a key result in supernova theory called "Arnett's rule"[^sn-1]. Since the energy released by each nuclear decay is known from laboratory experiments, Arnett's rule provides a way to estimate the amount of radioactive material produced by the supernova. Type Ia supernovae (@fig-sn-type-ia), which are the result of the thermonuclear explosion of white dwarfs, are an example of supernovae in which radioactivity plays the dominant role in the light curve over all times and for which Arnett's rule can be applied.
 
-The effect of radioactive heating is illustrated in @fig-sn-one-zone, which shows the solution of the one-zone model, @eq-sn-arnett-model-radioactive with $L = E / \tau_d$, for the explosion of a red and of a blue supergiant. The explosion of the compact blue supergiant would be very faint without radioactive heating, because most of its thermal energy is lost to $p \dd V$ work. With radioactive heating, the light curve has a broad peak after about four months, which is qualitatively similar to the one of SN 1987A (@fig-sn-sn1987a). Note that the peak is reached when the luminosity equals the heating rate, as predicted by Arnett's rule.
+The effect of radioactive heating is illustrated in @fig-sn-one-zone, which shows the solution of the one-zone model, @eq-sn-arnett-model-radioactive with $L = E / \tau_d$, for the explosion of a red and of a blue supergiant. The explosion of the compact blue supergiant would be very faint without radioactive heating, because most of its thermal energy is lost to $p\, \dd V$ work. With radioactive heating, the light curve has a broad peak after about four months, which is qualitatively similar to the one of SN 1987A (@fig-sn-sn1987a). Note that the peak is reached when the luminosity equals the heating rate, as predicted by Arnett's rule.
 
 ![Light curves from the one-zone model for the explosion of a red supergiant ($R_0 = 10^{12}\,\mathrm{m}$) and of a compact blue supergiant ($R_0 = 3 \times 10^{10}\,\mathrm{m}$), with $M = 10\,M_\odot$, $v = 3000\,\mathrm{km\,s^{-1}}$, and an initial thermal energy of $5 \times 10^{50}\,\mathrm{erg}$. The dashed line includes the heating by the decay of $0.07\,M_\odot$ of $^{56}$Ni, whose rate is shown by the dotted line. The model is not accurate at early times, before the peak (see text).](../figures/supernovae/one-zone-light-curve.svg){#fig-sn-one-zone fig-alt="Plot of log luminosity in erg per second, from 39.5 to 42.9, against time since explosion, from 0 to 250 days. The red-supergiant curve without heating starts at about 42.4, stays nearly flat for about 50 days and then declines, faster and faster, to 40.8 at day 250. The blue-supergiant curve without heating is about thirty times fainter, starting at 40.9 and falling below 39.5 near day 235. The blue-supergiant curve with nickel heating rises from 40.9 to a broad peak at about 41.5 near day 125, where it crosses the dotted curve of the radioactive heating rate, and then stays slightly above it, declining slowly to 41.2 at day 250."}
 
@@ -358,7 +358,7 @@ Consider a homologously expanding radioactive cloud of debris, with radius $R \a
 
 2.  Show that the following exact relation holds *under suitable assumptions*:
     $$
-    \int_0^t L (t') t' \dd t' = \int_0^t \dot{Q} (t') t' \dd t' .
+    \int_0^t L (t')\, t'\, \dd t' = \int_0^t \dot{Q} (t')\, t'\, \dd t' .
     $$ {#eq-sn-katz-integral}
     The quantity on the LHS is called the Katz integral and can be determined observationally. Discuss the validity of the approximations made to derive this result.
 
@@ -391,29 +391,29 @@ Consider a homologously expanding radioactive cloud of debris, with radius $R \a
 
 2.  We multiply the last equation by $t$ and integrate in time
     $$
-    \int_0^t \frac{\dd E (t')}{\dd t'} t' \dd t' = - \int_0^t L (t') t'
-    \dd t' + \int_0^t \dot{Q} (t') t' \dd t' - 3 (\Gamma - 1)  \int_0^t
-    E (t') \dd t' .
+    \int_0^t \frac{\dd E (t')}{\dd t'}\, t'\, \dd t' = - \int_0^t L (t')\, t'\,
+\dd t' + \int_0^t \dot{Q} (t')\, t'\, \dd t' - 3 (\Gamma - 1)  \int_0^t
+    E (t')\, \dd t' .
     $$
     The term on the LHS can be integrated by parts to give
     $$
-    \int_0^t L (t') t' \dd t' = \int_0^t \dot{Q} (t') t' \dd t' + (4 -
-    3 \Gamma)  \int_0^t E (t') \dd t' - E (t) t.
+    \int_0^t L (t')\, t'\, \dd t' = \int_0^t \dot{Q} (t')\, t'\, \dd t' + (4 -
+    3 \Gamma)  \int_0^t E (t')\, \dd t' - E (t) t.
     $$
     Assuming $\Gamma = 4 / 3$ (radiation pressure dominated gas) and $E (t) \sim 0$ for $t \gg 0$, gives
     $$
-    \int_0^t L (t') t' \dd t' \approx \int_0^t \dot{Q} (t') t' \dd t' .
+    \int_0^t L (t')\, t'\, \dd t' \approx \int_0^t \dot{Q} (t')\, t'\, \dd t' .
     $$
     We have shown in @sec-sn that the assumption of radiation dominance is well satisfied in supernovae. The second assumption states that we are integrating the luminosity in time for sufficiently long to be able to consider the ejecta as being cold. Note also that we have assumed $R = vt$, that is, we have neglected the initial radius $R_0$. If we use $R = R_0 + vt$ instead, the boundary term at $t = 0$ does not vanish, and the Katz integral acquires an additional term of order $E_0 R_0 / v$, the initial thermal energy times the initial expansion time scale. This term is small for compact progenitors.
 
 3.  The integral of the heating rate is
     $$
-    \int_0^t \frac{qM_0}{\tau} \ee^{- t' / \tau} t' \dd t' = qM_0 \tau - M_0
+    \int_0^t \frac{q M_0}{\tau}\, \ee^{- t' / \tau}\, t'\, \dd t' = qM_0 \tau - M_0
     q (t + \tau) \ee^{- t / \tau} .
     $$
     In practice the second term can be neglected if $t$ is taken to be sufficiently large, so we can estimate $M_0$ as
     $$
-    M_0 \approx \frac{1}{q \tau}  \int_0^t L (t') t' \dd t' .
+    M_0 \approx \frac{1}{q \tau}  \int_0^t L (t')\, t'\, \dd t' .
     $$
 :::
 :::
