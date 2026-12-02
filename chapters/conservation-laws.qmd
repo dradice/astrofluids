@@ -166,13 +166,11 @@ This is the wanted equation for the kinetic energy. We notice two things. First,
 Adding @eq-conserv-ch6-eq-kinene-eulerian to @eq-conserv-ch6-eq-energy-eulerian gives the equation describing conservation of the total energy (internal + kinetic):
 $$
 \boxed{
-\begin{aligned}
-&\frac{\partial \left[ \rho \left( \frac{1}{2} v^2 + \varepsilon
+\frac{\partial \left[ \rho \left( \frac{1}{2} v^2 + \varepsilon
 \right) \right]}{\partial t} + \nabla \cdot \left[ \left(
 \tfrac{1}{2} \rho v^2 + \rho \varepsilon + p \right) \vb{v}
-\right] \\
-&\qquad = \rho \dot{q} +\vb{f} \cdot \vb{v}.
-\end{aligned}}
+\right] = \rho \dot{q} +\vb{f} \cdot \vb{v}.
+}
 $$ {#eq-conserv-ch6-eq-energy-total}
 This shows that the total energy in the fluid is conserved in absence of external forces and heating/cooling. If $\vb{f}$ is a conservative force, it is possible to rewrite the energy equation in a way that is manifestly conservative by including the potential inside the time derivative. For example, consider gravity, $\vb{f} = - \rho \nabla \Psi$, and assume that the potential $\Psi$ does not depend on time, as is the case for an external, static potential. Then, using the continuity equation,
 $$
