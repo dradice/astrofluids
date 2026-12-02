@@ -381,7 +381,7 @@ $$ {#eq-conserv-angular-density}
     \partial_x  [p (- y)] + \partial_y  [px] + \partial_z  [0]
     \end{array}\right) .
     $$
-    Remembering the definition of the divergence of a tensor (@eq-euler-14), we recognize that
+    Remembering the definition of the divergence of a tensor (@eq-euler-21), we recognize that
     $$
     \vb{r} \times \nabla p = \nabla \cdot [p\vb{R}],
     $$

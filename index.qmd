@@ -25,6 +25,7 @@ The notes are also available as a single [PDF file](Astrophysical-Fluid-Dynamics
 
 The optional boxes, by chapter:
 
+- @sec-euler: [Cauchy's tetrahedron](chapters/euler-equation.qmd#gf-euler-cauchy)
 - @sec-sound: [Normal Modes](chapters/sound-waves.qmd#gf-sound-normal-modes); [Work Integral](chapters/sound-waves.qmd#gf-sound-work-integral)
 - @sec-shock: [Shocks with energy losses](chapters/shock-waves.qmd#gf-shock-losses)
 - @sec-blast: [Strömgren spheres and ionization fronts](chapters/blast-waves.qmd#gf-blast-stromgren)

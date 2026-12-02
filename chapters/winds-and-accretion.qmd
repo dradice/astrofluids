@@ -39,7 +39,7 @@ Taking the curl of this equation, and remembering that $\nabla \times \nabla f =
 $$
 \frac{\partial \vb{\omega}}{\partial t} + \nabla \times (\vb{\omega} \times \vb{v}) = \frac{1}{\rho^2} \nabla \rho \times \nabla p .
 $$ {#eq-wind-vorticity}
-For a barotropic fluid, $p = p (\rho)$ (@eq-euler-20), $\nabla p$ is parallel to $\nabla \rho$, so
+For a barotropic fluid, $p = p (\rho)$ (@eq-euler-27), $\nabla p$ is parallel to $\nabla \rho$, so
 $$
 \boxed{\frac{\partial \vb{\omega}}{\partial t} + \nabla \times (\vb{\omega} \times \vb{v}) = 0 .}
 $$ {#eq-wind-vorticity-barotropic}

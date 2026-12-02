@@ -30,7 +30,7 @@ We consider an infinitesimal fluid element $\mathcal{V}$ in a fluid at rest, as 
 
 The fluid element is subject to forces applied by the rest of the fluid to its six square faces and to the force of gravity, which we can take to be applied to its center of mass, as shown in @fig-euler-pressure-gradient. Our goal is to determine these forces. What distinguishes a fluid from a solid is that a fluid at rest cannot sustain shear stresses: if we try to shear it, it flows. So, for a fluid at rest, the surface forces must be perpendicular to each face. In a moving fluid, instead, these surface forces can in principle have many possible magnitudes and directions, and we cannot make much progress without knowing more about the nature of the fluid.
 
-However, there is a class of fluids, known as **perfect fluids**, for which the internal forces are particularly simple. In a perfect fluid the surface forces are assumed to be always directed along the perpendicular to each face, also when the fluid is in motion (as is the case in @fig-euler-pressure-gradient). The problem of finding the internal forces thus reduces to that of finding a scalar quantity, called the **pressure**, that gives the magnitude of the force per unit area across each face of the fluid element. One can show, by considering the forces acting on a small wedge of fluid, that this magnitude does not depend on the orientation of the face[^euler-2]:
+However, there is a class of fluids, known as **perfect fluids**, for which the internal forces are particularly simple. In a perfect fluid the surface forces are assumed to be always directed along the perpendicular to each face, also when the fluid is in motion (as is the case in @fig-euler-pressure-gradient). The problem of finding the internal forces thus reduces to that of finding a scalar quantity, called the **pressure**, that gives the magnitude of the force per unit area across each face of the fluid element. One can show that this magnitude does not depend on the orientation of the face (see [Cauchy's tetrahedron](#gf-euler-cauchy) below):
 $$
 p = \text{``force per unit area''} \qquad [\mathrm{Pa} = \mathrm{N} \, \mathrm{m}^{- 2}] .
 $$ {#eq-euler-5}
@@ -40,7 +40,7 @@ $$
 $$ {#eq-euler-6}
 In most cases the pressure is positive $p > 0$, so a fluid element, or equivalently an object immersed in a fluid, is subject to compression.
 
-The concept of perfect fluid is an idealization of reality, but, in practice, liquids and gases can be considered as perfect fluids to very good approximation in most situations. More generally, because the force needs to transform under basis change in the same way as a vector, it can be shown that internal forces can be written as
+The concept of perfect fluid is an idealization of reality, but, in practice, liquids and gases can be considered as perfect fluids to very good approximation in most situations. More generally, the same argument shows that the internal forces of any fluid can be written as
 $$
 \dd \vb{F}=\vb{T}\, \dd \vb{A},
 $$ {#eq-euler-7}
@@ -50,6 +50,59 @@ $$
 $$ {#eq-euler-8}
 where $\vb{I}$ is the identity matrix. We will encounter examples of non-perfect fluids later in the course (@sec-turb and @sec-visc).
 
+::: {.callout-note}
+## []{#gf-euler-cauchy}Going further: Cauchy's tetrahedron
+
+In this box we show where the stress tensor (@eq-euler-7) comes from and why, in a perfect fluid, the pressure is the same on faces of every orientation. The argument is known as Cauchy's tetrahedron.
+
+Consider a small flat surface inside the fluid, with unit normal $\hat{\vb{n}}$. The fluid on the side towards which $\hat{\vb{n}}$ points pushes on the fluid on the other side. This push is an internal force of the fluid, and we denote its force per unit area by $\vb{t}(\hat{\vb{n}})$. It also depends on position and time, but we do not write this explicitly. In general, $\vb{t}(\hat{\vb{n}})$ is not parallel to $\hat{\vb{n}}$. If $\hat{\vb{n}}$ is the outward normal of a piece of the surface of a fluid element, with area $\dd A$, then $\vb{t}(\hat{\vb{n}})\, \dd A$ is the force that the surrounding fluid exerts on the element through that piece. By Newton's third law, the fluid on the two sides of a surface exerts equal and opposite forces on each other:
+$$
+\vb{t}(- \hat{\vb{n}}) = - \vb{t}(\hat{\vb{n}}) .
+$$ {#eq-euler-cauchy-third-law}
+
+Our goal is to find how $\vb{t}(\hat{\vb{n}})$ depends on $\hat{\vb{n}}$. To do so, we consider the small tetrahedron shown in @fig-euler-cauchy-tetrahedron. One of its vertices is at the origin $O$, and three of its faces lie in the coordinate planes. The fourth face is perpendicular to $\hat{\vb{n}} = (n_x, n_y, n_z)$, which, for now, we take to have positive components. This face has area $A$ and lies at a distance $h$ from $O$. The other three faces have outward normals $- \hat{\vb{x}}$, $- \hat{\vb{y}}$, and $- \hat{\vb{z}}$. Let $A_x$ be the area of the face perpendicular to the $x$ axis, and $A_y$ and $A_z$ those of the other two.
+
+![Cauchy's tetrahedron. The three back faces lie in the coordinate planes and have outward normals $- \hat{\vb{x}}$, $- \hat{\vb{y}}$, and $- \hat{\vb{z}}$. The front face has area $A$ and outward normal $\hat{\vb{n}}$. The force per unit area exerted on this face by the surrounding fluid, $\vb{t}(\hat{\vb{n}})$, need not be parallel to $\hat{\vb{n}}$.](../figures/euler-equation/cauchy-tetrahedron.svg){#fig-euler-cauchy-tetrahedron fig-alt="A small tetrahedron with one vertex at the origin O and three edges along the x, y, and z axes. Its three back faces lie in the coordinate planes, with outward normals minus x-hat, minus y-hat, and minus z-hat. The fourth, slanted face is shaded and faces the viewer; it has area A and outward unit normal n-hat. The force per unit area on the slanted face, t of n-hat, is drawn in blue and points in a different direction from n-hat."}
+
+The face perpendicular to the $x$ axis is the projection of the slanted face onto the $y$-$z$ plane, as you can see by looking at @fig-euler-cauchy-tetrahedron along the $x$ axis. When a flat surface is projected onto a plane, its area is multiplied by the cosine of the angle between the two normals, which is $\hat{\vb{n}} \cdot \hat{\vb{x}} = n_x$ in this case. The same holds for the other two faces, so
+$$
+A_x = n_x A, \qquad A_y = n_y A, \qquad A_z = n_z A .
+$$ {#eq-euler-cauchy-areas}
+
+The mass of the tetrahedron is $\mathcal{M} = \rho V$, where $V = A h / 3$ is its volume. The forces acting on it are the body force $\vb{f}\, V$ and the forces exerted by the surrounding fluid on its four faces. Newton's law (@eq-euler-newton-law) gives
+$$
+\begin{aligned}
+\rho \frac{A h}{3} \frac{\dd \vb{v}}{\dd t} = {} & \vb{t}(\hat{\vb{n}}) A + \vb{t}(- \hat{\vb{x}}) A_x + \vb{t}(- \hat{\vb{y}}) A_y \\
+& {} + \vb{t}(- \hat{\vb{z}}) A_z + \vb{f} \frac{A h}{3} .
+\end{aligned}
+$$ {#eq-euler-cauchy-newton}
+Here we evaluated all internal forces per unit area at $O$. This introduces errors that are of order $h$ in each term, from Taylor expanding $\vb{t}$ to zeroth order. We now use @eq-euler-cauchy-third-law and @eq-euler-cauchy-areas and divide by $A$:
+$$
+\begin{aligned}
+& \vb{t}(\hat{\vb{n}}) - n_x \vb{t}(\hat{\vb{x}}) - n_y \vb{t}(\hat{\vb{y}}) - n_z \vb{t}(\hat{\vb{z}}) \\
+& \qquad = \frac{h}{3} \left( \rho \frac{\dd \vb{v}}{\dd t} - \vb{f} \right) .
+\end{aligned}
+$$ {#eq-euler-cauchy-balance}
+
+We now imagine what happens as we take the limit of $h \to 0$, keeping the shape of the tetrahedron and $\hat{\vb{n}}$ fixed. The fluid acceleration and the body force stay finite, so the right-hand side of @eq-euler-cauchy-balance goes to zero, as do the errors made by evaluating $\vb{t}$ at $O$. Physically, the surface forces are proportional to the areas of the faces, which scale as $h^2$, while the inertia and the body forces are proportional to the volume, which scales as $h^3$. In a very small fluid element, the surface forces must therefore balance each other on their own, whatever the acceleration of the fluid. We find
+$$
+\boxed{\vb{t}(\hat{\vb{n}}) = n_x \vb{t}(\hat{\vb{x}}) + n_y \vb{t}(\hat{\vb{y}}) + n_z \vb{t}(\hat{\vb{z}}) .}
+$$ {#eq-euler-cauchy}
+In words: the force per unit area on a surface of any orientation is fixed by the forces per unit area on just three surfaces, those perpendicular to the coordinate axes. If some components of $\hat{\vb{n}}$ are negative, we can repeat the argument with the tetrahedron in the corresponding octant and, using @eq-euler-cauchy-third-law, we find @eq-euler-cauchy again. So @eq-euler-cauchy holds for every $\hat{\vb{n}}$.
+
+@eq-euler-cauchy says that $\vb{t}(\hat{\vb{n}})$ is a linear function of $\hat{\vb{n}}$, so it can be written as a matrix times $\hat{\vb{n}}$. We define the matrix $\vb{T}$ as the one whose columns are $\vb{t}(\hat{\vb{x}})$, $\vb{t}(\hat{\vb{y}})$, and $\vb{t}(\hat{\vb{z}})$. For example, $T_{x y}$ is the $x$-component of the force per unit area across a surface perpendicular to the $y$ axis. Then $\vb{t}(\hat{\vb{n}}) = \vb{T} \hat{\vb{n}}$, and the force across a surface with area element $\dd \vb{A} = \hat{\vb{n}}\, \dd A$ is
+$$
+\dd \vb{F} = \vb{t}(\hat{\vb{n}})\, \dd A = \vb{T} \hat{\vb{n}}\, \dd A = \vb{T}\, \dd \vb{A} ,
+$$ {#eq-euler-cauchy-stress}
+which is @eq-euler-7. The diagonal components of $\vb{T}$ give the forces perpendicular to a surface, and the off-diagonal components give the shear forces, parallel to it. By considering the torques acting on a small cube, one can also show that $\vb{T}$ is symmetric, $T_{x y} = T_{y x}$ and so on.
+
+In a perfect fluid, the internal forces are perpendicular to the surfaces, so we can write $\vb{t}(\hat{\vb{x}}) = - p_x \hat{\vb{x}}$, $\vb{t}(\hat{\vb{y}}) = - p_y \hat{\vb{y}}$, $\vb{t}(\hat{\vb{z}}) = - p_z \hat{\vb{z}}$, and $\vb{t}(\hat{\vb{n}}) = - p_n \hat{\vb{n}}$. A priori, the four magnitudes $p_x$, $p_y$, $p_z$, and $p_n$ could all be different. Inserting these expressions into @eq-euler-cauchy, we find
+$$
+p_n \begin{pmatrix} n_x \\ n_y \\ n_z \end{pmatrix} = \begin{pmatrix} p_x n_x \\ p_y n_y \\ p_z n_z \end{pmatrix} .
+$$ {#eq-euler-cauchy-perfect}
+If all the components of $\hat{\vb{n}}$ are nonzero, this is only possible if $p_x = p_y = p_z = p_n$. Since $\hat{\vb{n}}$ is arbitrary, the force per unit area is the same on all surfaces through a given point, so $\vb{T} = - p \vb{I}$ (@eq-euler-8). This result is known as Pascal's law. Note that we never assumed that the fluid is at rest: Pascal's law holds in a perfect fluid even when it is accelerating, because the inertia of a small fluid element is negligible compared to the surface forces on it.
+:::
+
 ## Euler's equation
 
 We can now consider the net acceleration of the fluid element in the vertical direction. There are three forces to consider: the force of gravity, and the forces at the bottom and at the top of $\mathcal{V}$. The forces from the side do not contribute, since they are orthogonal to the $z$-direction. Putting everything together we find:
@@ -57,7 +110,7 @@ $$
 \mathcal{M} \frac{\dd v_z}{\dd t} = - \left[ p \left( z =
 \tfrac{\dd z}{2} \right) - p \left( z = - \tfrac{\dd z}{2} \right)
 \right]\, \dd A +\mathcal{M}g_z,
-$$ {#eq-euler-9}
+$$ {#eq-euler-16}
 where $\dd A = \dd x\, \dd y$, and $\mathcal{M}= \rho V = \rho\, \dd x\, \dd y\, \dd z$. Dividing both terms by $V$ gives
 $$
 \rho \frac{\dd v_z}{\dd t} = - \frac{1}{\dd z}  \left[ p \left( z =
@@ -67,7 +120,7 @@ $$ {#eq-euler-acceleration-balance-vertical}
 A similar derivation can be done for the momentum balance in the $x$- and $y$-directions to find
 $$
 \rho \frac{\dd \vb{v}}{\dd t} = - \nabla p + \rho \vb{g}.
-$$ {#eq-euler-11}
+$$ {#eq-euler-18}
 In the more general case, in which we consider an arbitrary volume force applied onto the fluid, we obtain the so-called Euler, or momentum equation for a perfect fluid:
 $$
 \boxed{\rho \frac{\dd \vb{v}}{\dd t} = - \nabla p
@@ -87,7 +140,7 @@ $$
 \partial_x T_{y x} + \partial_y T_{y y} + \partial_z T_{y z}\\
 \partial_x T_{z x} + \partial_y T_{z y} + \partial_z T_{z z}
 \end{array}\right) .
-$$ {#eq-euler-14}
+$$ {#eq-euler-21}
 The momentum equation, @eq-euler-general, holds even for solids, which can rarely be described as perfect fluids, but for which the stress tensor can also be defined.
 
 ::: {.callout-tip icon=false}
@@ -98,11 +151,11 @@ Consider a liquid at rest ($\vb{v}= 0$) in a tank and subject to gravity. The ta
 We can take $z$ to be the vertical coordinate, pointing upwards, with $z = 0$ being the bottom of the tank and $z = d > 0$ being the surface of the liquid. The force balance in the $z$-direction is
 $$
 \partial_z p = - \rho g,
-$$ {#eq-euler-15}
+$$ {#eq-euler-22}
 where $g > 0$ is the gravitational acceleration. Integrating this equation from the surface, we find
 $$
 p (z) = p_0 + \int_z^d \rho\, g\, \dd z' = p_0 + \rho g (d - z).
-$$ {#eq-euler-16}
+$$ {#eq-euler-23}
 The pressure at the bottom of the tank is $p_0 + \rho gd$. For water, $\rho \approx 1\,\mathrm{g\,cm^{-3}} = 10^3\,\mathrm{kg\,m^{-3}}$, so for $d = 10\,\mathrm{m}$ we find $\rho g d \approx 10^5\,\mathrm{Pa}$, which is about one atmosphere. In other words, every $10\,\mathrm{m}$ of water adds about one atmosphere of pressure.
 :::
 
@@ -111,13 +164,13 @@ The pressure at the bottom of the tank is $p_0 + \rho gd$. For water, $\rho \app
 
 Consider a body of volume $V$ fully immersed in a fluid at rest. What is the net force exerted by the fluid on the body?
 
-The force is obtained by integrating @eq-euler-6 over the surface $\partial V$ of the body. Using a variant of the divergence theorem, $\oint_{\partial V} p\, \dd \vb{A} = \int_V \nabla p\, \dd V$, we find
+The force is obtained by integrating @eq-euler-6 over the surface $\partial V$ of the body:
 $$
-\vb{F}_b = - \oint_{\partial V} p\, \dd \vb{A} = - \int_V \nabla p\, \dd V .
+\vb{F}_b = - \oint_{\partial V} p\, \dd \vb{A} .
 $$ {#eq-euler-archimedes-1}
-The pressure in the fluid does not know about the body: it is the same pressure that would be there if the body were replaced by fluid. So, from @eq-euler-11 with $\vb{v} = 0$, $\nabla p = \rho_f \vb{g}$, where $\rho_f$ is the density of the fluid. If $\rho_f$ is constant, we find
+To evaluate this integral we need the pressure on $\partial V$. The body does act on the surrounding fluid: by Newton's third law, it pushes back on it with a force $+ p\, \dd \vb{A}$ across each element of $\partial V$. However, this is exactly the force that would be exerted by fluid filling $V$, if the body were replaced by fluid at rest (the *displaced fluid*). So the fluid outside $V$ cannot tell the difference. In both cases, it is at rest, so $\nabla p = \rho_f \vb{g}$ (@eq-euler-18 with $\vb{v} = 0$), where $\rho_f$ is the density of the fluid, and its pressure is $p_0$ at the free surface. Because the fluid around the body is connected to the surface, these two conditions fix the pressure everywhere in it. If $\rho_f$ is constant, this is the pressure of the previous example, $p = p_0 + \rho_f g (d - z)$ (@eq-euler-23). This expression also gives the pressure of the displaced fluid inside $V$. So we can use a variant of the divergence theorem, $\oint_{\partial V} p\, \dd \vb{A} = \int_V \nabla p\, \dd V$, to find
 $$
-\vb{F}_b = - \rho_f V \vb{g} = \rho_f V g \hat{\vb{z}} .
+\vb{F}_b = - \int_V \nabla p\, \dd V = - \rho_f V \vb{g} = \rho_f V g \hat{\vb{z}} .
 $$ {#eq-euler-archimedes-2}
 The body is pushed upwards with a force equal to the weight of the fluid it displaces. This is Archimedes' principle. Note that only the gradient of $p$ enters in this result. For example, increasing the atmospheric pressure $p_0$ at the surface of the fluid does not change the force on the body.
 :::
@@ -125,11 +178,11 @@ The body is pushed upwards with a force equal to the weight of the fluid it disp
 Let's recap our situation. We have started with the continuity equation (@eq-continua-15), which describes the evolution of the density $\rho$ given the velocity $\vb{v}$. To find the velocity we have now derived an equation of motion for it, Euler's equation, which however involves the pressure. As we have seen in @sec-thermo, the pressure is given by the **equation of state** of the fluid, which depends on its density, temperature or entropy, and composition
 $$
 p = p (\rho, T, \{ Y_i \}) .
-$$ {#eq-euler-19}
-This should not be surprising, because water and interstellar gas behave very differently, even though they satisfy the same equations. Their different dynamics is the result of the fact that they have different equations of state. To close the system, we also need an equation for the temperature, or the internal energy: this is the energy equation (@eq-thermo-energy-lagrangian). There are some special cases, however, in which the pressure can be taken to be a function of only the density:
+$$ {#eq-euler-26}
+This should not be surprising, because water and interstellar gas behave very differently, even though they both satisfy @eq-continua-15 and @eq-euler. Their different dynamics is the result of the fact that they have different equations of state. To close the system, we also need an equation for the temperature, or the internal energy: this is the energy equation (@eq-thermo-energy-lagrangian). There are some special cases, however, in which the pressure can be taken to be a function of only the density:
 $$
 p = p (\rho) .
-$$ {#eq-euler-20}
+$$ {#eq-euler-27}
 In this case we say that the equation of state is **barotropic**, and the continuity and Euler equations form a closed system, without the need for an energy equation. Some important cases that we will encounter in our course are
 
 - pressureless fluids, in which $p = 0$;
@@ -153,5 +206,3 @@ The pressureless approximation can sometimes be employed for highly supersonic f
 ## Further reading {#sec-euler-reading}
 
 - @clarke2007, Chapter 2 (the fluid equations, including the equation of motion).
-
-[^euler-2]: Consider a small wedge-shaped fluid element of size $\ell$. The surface forces acting on its faces are proportional to their areas, so they scale as $\ell^2$, while body forces, such as gravity, and the inertia of the element are proportional to its volume, so they scale as $\ell^3$. As $\ell \to 0$, the surface forces must balance each other on their own. Because the areas of the faces of the wedge are related by geometry, this is only possible if the force per unit area is the same on all faces.
