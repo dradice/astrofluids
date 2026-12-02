@@ -39,6 +39,10 @@ This can be solved with initial conditions $\rho (0) = \rho_0$ to yield
 $$
 \rho (t) = \frac{2 r_0^{3 / 2} \rho_0}{2 r_0^{3 / 2} - 3 \sqrt{2 GM} t} .
 $$ {#eq-lagrange-ff-rhot}
+The density grows without bound as $t$ approaches the free-fall time $t_{\mathrm{ff}} = 2 r_0^{3/2} / (3 \sqrt{2 GM})$, when the fluid element reaches the center (@fig-lagrange-ff-density).
+
+![Density of a fluid element in free fall (@eq-lagrange-ff-rhot) as a function of time, in units of the free-fall time $t_{\mathrm{ff}}$. The top axis shows the radius of the fluid element at the same times (@eq-lagrange-ff-radius).](../figures/eulerian-lagrangian/free-fall-density.svg){#fig-lagrange-ff-density fig-alt="Plot of density over initial density against time over free-fall time. The curve starts at 1 and rises slowly at first, reaching 2 at half the free-fall time, then steeply, passing 10 at 0.9 free-fall times. A dashed vertical line at one free-fall time marks when the fluid element reaches r equals 0, where the density diverges. A top axis gives the radius over the initial radius at the same times, falling from 1 to 0."}
+
 After all of this work, we still do not have $\rho$ as a function of radius: for that we need to solve $t$ from @eq-lagrange-ff-radius and plug the result back into @eq-lagrange-ff-rhot. Note, however, that the denominator in @eq-lagrange-ff-rhot is just $2 r^{3 / 2}$, so $\rho = \rho_0 (r_0 / r)^{3 / 2}$ along each fluid element. Since the flow is steady, every fluid element has density $\rho_0$ when it crosses $r_0$, so this is also $\rho (r)$. We got there, but only after solving for the trajectory of each fluid element. We also still need to relate $\rho_0$ to $\dot{M}$… Wouldn't our lives have been much simpler if we could have solved directly for $\rho (t, r)$? As we will see shortly, the Eulerian formulation of fluid mechanics gives us $\rho (r)$ directly, without ever computing a trajectory.
 
 ## Advective derivative
@@ -58,11 +62,10 @@ We can differentiate both sides with respect to $t$ to find
 $$
 \begin{aligned}
 & \frac{\dd A (t ; \mathcal{V})}{\dd t} =  \frac{\dd A (t,
-\vb{x} (t))}{\dd t}  \\
+\vb{x} (t))}{\dd t} \\
 & \quad = \frac{\partial A (t, \vb{x} (t))}{\partial t} + \biggl(
 \frac{\dd x}{\dd t} \partial_x + \frac{\dd y}{\dd t}
-\partial_y \\
-& \qquad\qquad + \frac{\dd z}{\dd t} \partial_z \biggr) A (t, \vb{x}
+\partial_y + \frac{\dd z}{\dd t} \partial_z \biggr) A (t, \vb{x}
 (t))  \\
 & \quad = \frac{\partial A (t, \vb{x} (t))}{\partial t} + \left(
 \frac{\dd \vb{x}}{\dd t} \cdot \nabla \right) A (t, \vb{x}
@@ -101,11 +104,11 @@ $$ {#eq-lagrange-example-temperature}
 The Eulerian equations can be obtained from the Lagrangian equations by replacing all advective derivatives:
 $$
 \begin{aligned}
-\frac{\dd \rho}{\dd t} & \rightarrow \frac{\partial \rho}{\partial t} +
+\frac{\dd \rho}{\dd t} & \rightarrow \frac{\partial \rho}{\partial t}
 (\vb{v} \cdot \nabla) \rho, \\
 \frac{\dd \vb{v}}{\dd t} & \rightarrow \frac{\partial \vb{v}}{\partial t} + (\vb{v} \cdot
 \nabla) \vb{v}, \\
-\frac{\dd \varepsilon}{\dd t} & \rightarrow \frac{\partial \varepsilon}{\partial t} +
+\frac{\dd \varepsilon}{\dd t} & \rightarrow \frac{\partial \varepsilon}{\partial t}
 (\vb{v} \cdot \nabla) \varepsilon .
 \end{aligned}
 $$ {#eq-lagrange-14}
