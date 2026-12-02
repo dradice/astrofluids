@@ -1,4 +1,4 @@
-# Hydrostatic Equilibrium and the Virial Theorem {#sec-hydro}
+# Self-Gravity and the Virial Theorem {#sec-hydro}
 
 ## The virial theorem
 
@@ -158,7 +158,7 @@ $$
 \boxed{W + 2 K + 3 (\Gamma - 1) U = 0.}
 $$ {#eq-hydro-virial-ideal-gas}
 
-## Hydrostatic equilibria
+## Stability of self-gravitating equilibria
 
 A fluid is in hydrostatic equilibrium when $\vb{v} = 0$, so that Euler's equation reduces to $\nabla p = - \rho \nabla \Psi$. For a spherical star, this reads $\dd p / \dd r = - G M (r) \rho / r^2$, where $M (r)$ is the mass enclosed within the radius $r$ (see also @eq-euler-hydrostatic-equilibrium).
 
@@ -208,33 +208,94 @@ $$ {#eq-hydro-cluster-temperature}
 or $T \sim 6 \times 10^7\,\mathrm{K}$, where we have taken $\mu \approx 0.6$ for fully ionized gas. This is why galaxy clusters are bright X-ray sources, as in the case of the Bullet cluster (@fig-continua-bullet-cluster).
 :::
 
+::: {.callout-note}
+## []{#gf-hydro-energy}Going further: Energy conservation with self-gravity
+
+In @sec-conserv, we wrote the conservation of the total energy in conservation form for a fluid in an external, static potential (@eq-conserv-energy-gravity). We could not do the same for a self-gravitating fluid, because then $\Psi$ changes in time together with $\rho$. Here we show that a conservation law exists in this case as well, following @jiang2013. The derivation uses the same tools as the virial theorem: the Poisson equation, the continuity equation, and the divergence theorem.
+
+Let $e = \rho \left( \frac{1}{2} v^2 + \varepsilon \right)$ be the density of kinetic and internal energy. Without heating and cooling, @eq-conserv-ch6-eq-energy-total with $\vb{f} = - \rho \nabla \Psi$ reads
+$$
+\frac{\partial e}{\partial t} + \nabla \cdot [(e + p) \vb{v}] = - \rho\, \vb{v} \cdot \nabla \Psi .
+$$ {#eq-hydro-energy-source}
+We look for an energy flux $\vb{F}_g$ due to gravity such that
+$$
+\frac{\partial}{\partial t} \left( e + \frac{1}{2} \rho \Psi \right) + \nabla \cdot [(e + p) \vb{v} + \vb{F}_g] = 0 .
+$$ {#eq-hydro-energy-conservative}
+We have included $\frac{1}{2} \rho \Psi$, and not $\rho \Psi$ as in @eq-conserv-energy-gravity, in the energy density, so that its integral over all space is the gravitational energy $W$ (@eq-hydro-17). Subtracting @eq-hydro-energy-source from @eq-hydro-energy-conservative, we see that $\vb{F}_g$ must satisfy
+$$
+\nabla \cdot \vb{F}_g = \rho\, \vb{v} \cdot \nabla \Psi - \frac{1}{2} \frac{\partial (\rho \Psi)}{\partial t} .
+$$ {#eq-hydro-flux-condition}
+Using the continuity equation, $\rho\, \vb{v} \cdot \nabla \Psi = \nabla \cdot (\rho \Psi \vb{v}) - \Psi \nabla \cdot (\rho \vb{v}) = \nabla \cdot (\rho \Psi \vb{v}) + \Psi\, \partial_t \rho$, so
+$$
+\nabla \cdot \vb{F}_g = \nabla \cdot (\rho \Psi \vb{v}) + \frac{1}{2} \left( \Psi \frac{\partial \rho}{\partial t} - \rho \frac{\partial \Psi}{\partial t} \right) .
+$$ {#eq-hydro-flux-condition-2}
+For an external potential, the term in parentheses would not be a divergence. For a self-gravitating fluid, instead, we can use the Poisson equation to eliminate $\rho$. Let $\dot{\Psi} = \partial \Psi / \partial t$. Taking the time derivative of @eq-grav-poisson and using the continuity equation, we find
+$$
+\nabla^2 \dot{\Psi} = 4 \pi G \frac{\partial \rho}{\partial t} = - 4 \pi G \nabla \cdot (\rho \vb{v}) .
+$$ {#eq-hydro-poisson-dot}
+So
+$$
+\begin{aligned}
+\Psi \frac{\partial \rho}{\partial t} - \rho \dot{\Psi} &= \frac{1}{4 \pi G} \left( \Psi \nabla^2 \dot{\Psi} - \dot{\Psi} \nabla^2 \Psi \right) \\
+&= \frac{1}{4 \pi G} \nabla \cdot \left( \Psi \nabla \dot{\Psi} - \dot{\Psi} \nabla \Psi \right),
+\end{aligned}
+$$ {#eq-hydro-green-identity}
+because the terms $\nabla \Psi \cdot \nabla \dot{\Psi}$ cancel. The energy flux is then
+$$
+\boxed{\vb{F}_g = \rho \Psi \vb{v} + \frac{1}{8 \pi G} \left( \Psi \nabla \dot{\Psi} - \dot{\Psi} \nabla \Psi \right) .}
+$$ {#eq-hydro-energy-flux}
+The first term describes the gravitational energy carried by the fluid. The second term describes energy carried by the gravitational field itself, much like the Poynting flux in electrodynamics. It does not vanish in vacuum, and it is nonlocal: by @eq-hydro-poisson-dot, $\dot{\Psi}$ at a point depends on the mass flux everywhere. This is how, in Newtonian gravity, energy can be exchanged instantaneously between distant parts of a system.
+
+Integrating @eq-hydro-energy-conservative over a large sphere of radius $r$ and using the divergence theorem, we find that the total energy $K + U + W$ is conserved, provided that the flux through the sphere vanishes as $r \to \infty$. This is the case: since the total mass is conserved, $\Psi = - G M / r + O (r^{- 2})$ with constant $M$, so $\dot{\Psi} = O (r^{- 2})$ and $\vb{F}_g = O (r^{- 4})$ outside the fluid.
+
+The gravitational energy density and flux are not unique. For any vector field $\vb{b}$, the replacements $\frac{1}{2} \rho \Psi \to \frac{1}{2} \rho \Psi - \nabla \cdot \vb{b}$ and $\vb{F}_g \to \vb{F}_g + \partial_t \vb{b}$ leave @eq-hydro-energy-conservative unchanged. For example, with $\vb{b} = \Psi \nabla \Psi / (8 \pi G)$ and the Poisson equation, we obtain
+$$
+\begin{aligned}
+& \frac{1}{2} \rho \Psi \to - \frac{| \nabla \Psi |^2}{8 \pi G} = - \frac{g^2}{8 \pi G}, \\
+& \vb{F}_g \to \rho \Psi \vb{v} + \frac{1}{4 \pi G} \Psi \nabla \dot{\Psi} .
+\end{aligned}
+$$ {#eq-hydro-field-energy}
+In this form, the gravitational energy is stored in the field, with density $- g^2 / (8 \pi G)$. This is the analogue of the energy density of the electric field, $\epsilon_0 E^2 / 2$, but with the opposite sign, because masses attract each other. The two forms differ by a divergence, so they give the same $W$ when integrated over all space. However, they distribute the energy differently: $- g^2 / (8 \pi G)$ is nonzero also in vacuum, while $\frac{1}{2} \rho \Psi$ vanishes wherever $\rho = 0$.
+
+The momentum equation can be put in conservation form in a similar way. Using the Poisson equation, one can show that $\rho \nabla \Psi = \nabla \cdot \vb{T}_g$, where
+$$
+\vb{T}_g = \frac{1}{4 \pi G} \left( \nabla \Psi \otimes \nabla \Psi - \frac{1}{2} | \nabla \Psi |^2 \vb{I} \right)
+$$ {#eq-hydro-stress-tensor}
+is the gravitational stress tensor, so that
+$$
+\frac{\partial (\rho \vb{v})}{\partial t} + \nabla \cdot (\rho \vb{v} \otimes \vb{v} + p \vb{I} + \vb{T}_g) = 0 .
+$$ {#eq-hydro-momentum-conservative}
+
+These forms are not just a mathematical curiosity. Numerical codes that solve the equations in conservation form conserve momentum and energy to round-off error (@sec-conserv). This matters for systems with $\Gamma \approx 4 / 3$, whose total energy $E = W + U$ is a small difference between two large numbers (@eq-hydro-internal-energy-from-virial). A small error in the gravitational energy can then make a bound system unbound, or vice versa. @jiang2013 showed that using @eq-hydro-energy-flux removes this problem.
+:::
+
 ## Application to star formation {#sec-hydro-jeans}
 
 Consider a spherical cloud of radius $R$. For simplicity, we take its density $\bar{\rho}$ to be uniform. Then the gravitational potential energy is
 $$
 - W = G \int_0^R 4 \pi r\, \rho (r)\, M (r)\, \dd r = \frac{16 \pi^2}{15} G \bar{\rho}^2 R^5 = \frac{3}{5} \frac{G M^2}{R},
-$$ {#eq-hydro-28}
+$$ {#eq-hydro-38}
 where $M = \frac{4 \pi}{3} \bar{\rho} R^3$ is the mass of the cloud and
 $$
 M (r) = \int_0^r 4 \pi r'^2\, \rho (r')\, \dd r'
-$$ {#eq-hydro-29}
+$$ {#eq-hydro-39}
 is the mass enclosed within the radius $r$. For an ideal gas, the pressure is given by
 $$
 p = \frac{k_B T}{\mu m_u} \rho,
-$$ {#eq-hydro-30}
+$$ {#eq-hydro-40}
 where $\mu$ is the mean molecular weight (@eq-continua-mu), $m_u$ is the atomic mass unit, $k_B$ is the Boltzmann constant and $T$ is the temperature. We can assume $T$ to be constant. This is a good approximation for optically thin clouds which can efficiently cool by emitting radiation. With this approximation
 $$
 \Pi = \int_0^R 4 \pi r^2\, p (r)\, \dd r = \frac{4}{3} \pi c_s^2
 \bar{\rho} R^3,
-$$ {#eq-hydro-31}
+$$ {#eq-hydro-41}
 where
 $$
 c_s^2 = \frac{k_B T}{\mu m_u}
-$$ {#eq-hydro-32}
+$$ {#eq-hydro-42}
 is a constant. As we will see later, $c_s$ turns out to be the sound speed of the gas (@sec-sound). The condition for collapse of the cloud is that $3 \Pi < | W |$, which implies that collapse will occur for a cloud with
 $$
 R > R_J, \qquad R_J^2 = \frac{15 c_s^2}{4 \pi G \bar{\rho}} .
-$$ {#eq-hydro-33}
+$$ {#eq-hydro-43}
 $R_J$ is called the *Jeans length*. Typical molecular clouds have $R \gg R_J$, so instead of collapsing to an object with mass equal to the mass of the cloud, they fragment into smaller pieces. The mass of these fragments can be estimated as the mass contained within one Jeans length, the so-called *Jeans mass*[^hydro-2]:
 $$
 \begin{aligned}
@@ -243,7 +304,7 @@ M_J &= \frac{4 \pi}{3}  \bar{\rho} R_J^3 = \frac{15^{3 / 2} c_s^3}{3 (4 \pi
 &= \frac{15^{3 / 2} k_B^{3 / 2}}{3 (4 \pi)^{1 / 2} m_u^2
 G^{3 / 2}}  \frac{T^{3 / 2}}{\mu^2 n^{1 / 2}} .
 \end{aligned}
-$$ {#eq-hydro-34}
+$$ {#eq-hydro-44}
 Inserting the values of the constants, we find
 $$
 M_J \approx 94\,M_{\odot}  \left( \frac{T}{\mathrm{K}} \right)^{3 / 2}

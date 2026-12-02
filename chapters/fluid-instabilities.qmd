@@ -326,7 +326,7 @@ that is, with wavelength larger than
 $$
     R_J = \frac{2 \pi}{k_J} = c_s \sqrt{\frac{\pi}{G \rho_0}},
 $$ {#eq-inst-jeans-jeans}
-have $\omega^2 < 0$, so they are unstable and grow exponentially. For $k \ll k_J$, the growth rate is $\lambda = - \ii \omega \simeq \sqrt{4 \pi G \rho_0}$, which is of the order of the inverse of the free-fall time of the gas. Apart from factors of order unity, this is the same Jeans length we found in @eq-hydro-33.
+have $\omega^2 < 0$, so they are unstable and grow exponentially. For $k \ll k_J$, the growth rate is $\lambda = - \ii \omega \simeq \sqrt{4 \pi G \rho_0}$, which is of the order of the inverse of the free-fall time of the gas. Apart from factors of order unity, this is the same Jeans length we found in @eq-hydro-43.
 
 ## Thermal instability {#sec-inst-thermal}
 
