@@ -15,26 +15,27 @@ is the average velocity and $\vb{w}_i$ is the peculiar velocity of each particle
 
 ![Decomposition of the velocity of particles in a fluid element.](../figures/thermodynamics/particle-velocities.svg){#fig-thermo-particle-velocities fig-alt="A cube representing a fluid element, filled with dots for the particles. One particle carries an arrow labelled v plus w, the sum of the mean velocity and its peculiar velocity. An arrow labelled x-hat points right, normal to the shaded right face of the cube, which is labelled dA."}
 
-Because the random component of the velocity averages to zero, it does not impact the continuity equation. To see this, consider the net mass crossing the grayed surface in @fig-thermo-particle-velocities. Over any given $\dd t$, only the particles in the region with volume $\langle u_x \rangle\, \dd t\, \dd A$ cross the surface, so the mass crossing the surface is
+Because the random component of the velocity averages to zero, it does not impact the continuity equation. To see this, consider the net mass crossing the grayed surface in @fig-thermo-particle-velocities. Let us group the particles according to their velocity. Over a time $\dd t$, the particles with velocity $u_x$ that cross $\dd A$ are those within a slab of thickness $|u_x|\, \dd t$ next to the surface. Particles with $u_x > 0$ cross from left to right, while those with $u_x < 0$ cross from right to left. If we count the leftward crossings as negative, each particle effectively contributes $m\, u_x\, \dd t\, \dd A$ per unit volume. Summing over all particles, the net mass crossing the surface is
 $$
 n\, m\, \langle u_x  \rangle\, \dd t\, \dd A = \rho\, v_x\, \dd t\, \dd A .
 $$ {#eq-thermo-3}
-However, the random motion of particles contributes to a net *momentum* flux. This is because each particle contributes a momentum $m\, u_x$, so the momentum flux is
+The random velocities drop out because the mass transported is *linear* in $u_x$: for every particle drifting to the right with a peculiar velocity $w_x$, there is another one drifting to the left.
+
+The situation is different for momentum. Each particle carries a momentum $m\, u_x$ and crosses the surface at a rate proportional to $u_x$, so its contribution is proportional to $u_x^2$, which is positive irrespective of the direction of motion. A particle moving to the left removes negative momentum from the right side, which is the same as adding positive momentum to it. Accordingly, the momentum flux, that is, the momentum crossing the surface per unit area and per unit time, is
 $$
-F\, \dd t = n\, m\, \langle u_x^2 \rangle\, \dd t\, \dd A = \rho\, v_x^2\, \dd
-t\, \dd A + \rho\, \langle w_x^2 \rangle\, \dd t\, \dd A.
+\Pi_{xx} = n\, m\, \langle u_x^2 \rangle = \rho\, v_x^2 + \rho\, \langle w_x^2 \rangle,
 $$ {#eq-thermo-4}
-Note that the momentum flux per unit time has units of
+where the cross term $2 \rho\, v_x \langle w_x \rangle$ vanishes because $\langle \vb{w} \rangle = 0$. The momentum flux has units of
 $$
-[F] = [\rho\, v_x^2\, \dd A] = \mathrm{kg} \, \mathrm{m} \, \mathrm{s}^{- 2} = \mathrm{N},
+[\Pi_{xx}] = [\rho\, v_x^2] = \mathrm{kg} \, \mathrm{m}^{- 1} \, \mathrm{s}^{- 2} = \mathrm{N} \, \mathrm{m}^{- 2},
 $$ {#eq-thermo-5}
 where $\mathrm{N}$ (newton) is the SI unit of force, so the quantity $\rho \langle w_x^2 \rangle$ is a force per unit area. Pressure is measured in pascal, $1\,\mathrm{Pa} = 1\,\mathrm{N\,m^{-2}}$. If the random motions are isotropic, that is, if they have no preferred direction, then $\langle w_x^2 \rangle = \langle w_y^2 \rangle = \langle w_z^2 \rangle = \frac{1}{3} \langle | \vb{w} |^2 \rangle$. Accordingly, we define as *gas pressure* the quantity
 $$
 p = \frac{1}{3} \rho \langle | \vb{w} |^2 \rangle .
 $$ {#eq-thermo-meaning-pressure}
-The factor $1 / 3$ can be understood to come from the fact that pressure forces are the result of random motion in three directions. In analogy, the quantity $\rho v_x^2$ is called the ram pressure. If you are swimming in a river the ram pressure is the force that tries to drag you along with the flow, while the pressure is responsible for the buoyancy you experience.
+The factor $1 / 3$ can be understood to come from the fact that pressure forces are the result of random motion in three directions. In analogy, the quantity $\rho v_x^2$ is called the ram pressure. If you stand in a river, the ram pressure of the water flowing past you is what pushes you downstream. For a current of $1\,\mathrm{m\,s^{-1}}$ it is about $10^3\,\mathrm{Pa}$. The pressure of the water is much larger, about $10^5\,\mathrm{Pa}$ near the surface, but it pushes on you equally from all sides, so you do not feel it as a net force. Only *differences* in pressure produce a net force. For example, the buoyancy you experience arises because the pressure of the water increases with depth, so it pushes on you more from below than from above.
 
-For a monoatomic gas with particles of mass $m$, the rms velocity can be computed using the equipartition theorem[^thermo-1]:
+For an ideal gas with particles of mass $m$, the mean square of the peculiar velocity can be computed using the equipartition theorem[^thermo-1]:
 $$
 m \langle | \vb{w} |^2 \rangle = 3 k_B T,
 $$ {#eq-thermo-7}
@@ -46,11 +47,12 @@ Combining this with @eq-thermo-meaning-pressure we find the equation of state fo
 $$
 \boxed{p = nk_B T.}
 $$ {#eq-thermo-ideal-gas}
+Only the translational motion of the particles enters the pressure, so this result also holds for gases of molecules, which can additionally rotate and vibrate.
 Often, the equation of state for ideal gases is written in terms of the ideal gas constant $\mathcal{R}$ as
 $$
 p = \frac{\mathcal{R}}{N_A m} \rho T,
 $$ {#eq-thermo-ideal-gas-2}
-where $N_A$ is Avogadro's number. Since $n = \frac{\rho}{m}$, we see that $\mathcal{R}$ is just an alias for $N_A k_B$. For mixtures of monoatomic gases, @eq-thermo-ideal-gas remains unchanged, with $n$ now being the number density of particles of any species, while @eq-thermo-ideal-gas-2 becomes
+where $N_A$ is Avogadro's number. Since $n = \frac{\rho}{m}$, we see that $\mathcal{R}$ is just an alias for $N_A k_B$. For mixtures of ideal gases, @eq-thermo-ideal-gas remains unchanged, with $n$ now being the number density of particles of any species, while @eq-thermo-ideal-gas-2 becomes
 $$
 p = \frac{\mathcal{R}}{N_A \mu m_u} \rho T = \frac{\rho k_B T}{\mu m_u},
 $$ {#eq-thermo-11}
@@ -58,7 +60,7 @@ where $m_u$ is the atomic mass unit and $\mu$ is the mean molecular weight (@eq-
 $$
 \mu = \frac{\rho}{n m_u} .
 $$ {#eq-thermo-12}
-Thermal motion is not only a source of pressure, but also a reservoir of energy for the gas. In other words, because of their motion, the particles in the gas have average kinetic energy per unit mass
+Thermal motion is not only a source of pressure, but also a reservoir of energy for the gas. For a monoatomic gas, whose particles have no internal degrees of freedom such as rotations or vibrations, this kinetic energy is the entire internal energy of the gas, so the internal energy per unit mass is
 $$
 \varepsilon = \frac{1}{2} \langle | \vb{w} |^2 \rangle = \frac{3}{2 m}
 k_B T \Longrightarrow k_B T = \frac{2}{3} m \varepsilon .
@@ -111,8 +113,8 @@ $$
 $$ {#eq-thermo-first-law2}
 The **specific heats** at constant volume and at constant pressure are the amounts of heat per unit mass needed to raise the temperature by one kelvin, while holding the volume or the pressure fixed:
 $$
-c_v = \left( \frac{\delta q}{\delta T} \right)_v = \left( \frac{\partial \varepsilon}{\partial T} \right)_v , \qquad
-c_p = \left( \frac{\delta q}{\delta T} \right)_p .
+c_v = \left( \frac{\delta q}{\dd T} \right)_v = \left( \frac{\partial \varepsilon}{\partial T} \right)_v , \qquad
+c_p = \left( \frac{\delta q}{\dd T} \right)_p .
 $$ {#eq-thermo-specific-heats}
 For an ideal gas with a $\Gamma$-law equation of state, $\varepsilon = k_B T / [(\Gamma - 1) \mu m_u]$ depends only on the temperature, so $\dd \varepsilon = c_v\, \dd T$ with $c_v = k_B / [(\Gamma - 1) \mu m_u]$. Using $p v = k_B T / (\mu m_u)$, we can write $p\, \dd v = \frac{k_B}{\mu m_u}\, \dd T - v\, \dd p$, so @eq-thermo-first-law2 gives $\delta q = \big( c_v + \frac{k_B}{\mu m_u} \big)\, \dd T - v\, \dd p$, and
 $$
@@ -138,7 +140,11 @@ where $K$ is an integration constant. @eq-thermo-poly represents a so-called **p
 $$
 K = (\Gamma - 1) \rho^{1 - \Gamma} \varepsilon .
 $$ {#eq-thermo-25}
-For an ideal gas, $K$ is a function of the specific entropy only, so we can think of $K$ as a measure of the entropy of a fluid element.
+For an ideal gas, $K$ is a function of the specific entropy only. To see this, take the logarithmic differential of the previous equation, $\dd K / K = \dd \varepsilon / \varepsilon - (\Gamma - 1)\, \dd \rho / \rho$. Since $p / \rho^2 = (\Gamma - 1) \varepsilon / \rho$, @eq-thermo-first-law2 gives
+$$
+T\, \dd s = \dd \varepsilon - (\Gamma - 1)\, \varepsilon\, \frac{\dd \rho}{\rho} = \varepsilon\, \frac{\dd K}{K} \Longrightarrow s = c_v \ln K + \mathrm{const},
+$$ {#eq-thermo-entropy-K}
+where we have used $\varepsilon = c_v T$. So we can think of $K$ as a measure of the entropy of a fluid element.
 
 ::: {.callout-tip icon=false}
 ## Example
@@ -146,21 +152,22 @@ For an ideal gas, $K$ is a function of the specific entropy only, so we can thin
 Consider a fluid element of monoatomic ideal gas ($\Gamma = 5/3$) that is compressed adiabatically, so that its density doubles. Since $K$ is constant, the pressure increases by a factor $2^{5/3} \approx 3.2$. From the ideal-gas law, $T \propto p / \rho \propto \rho^{\Gamma - 1}$, so the temperature increases by a factor $2^{2/3} \approx 1.6$.
 :::
 
-Note that, if $K$ is the same for all fluid elements, @eq-thermo-poly is barotropic, that is, the pressure depends only on the density. In this case, this equation of state, together with the continuity equation and the equation for the velocity (Euler's equation, @sec-euler), form a closed system of equations, using which it is, in principle, possible to compute all quantities in the flow. If $K$ differs between fluid elements, the system is still closed, since $K$ is constant along each fluid element ($\dd K / \dd t = 0$). However, the polytropic equation of state cannot be applied if $\delta q \neq 0$, due to the presence of heating or cooling of the gas. Even if the flow is adiabatic ($\delta q = 0$), there are irreversible thermodynamic processes that operate in shocks. When this happens, the steps we took to get  @eq-thermo-poly from @eq-thermo-first-law2 are no longer valid, because in irreversible processes the entropy of a fluid element increases even if no heat is exchanged, $T\, \dd s > \delta q$. In all these situations, it is necessary to derive a new equation, in addition to the equation of state and the velocity and continuity equations, to close the system. In the presence of heating and cooling, this is the energy equation discussed below. Shocks require a different treatment, which we will discuss in @sec-conserv and @sec-shock.
+Note that, if $K$ is the same for all fluid elements, @eq-thermo-poly is barotropic, that is, the pressure depends only on the density. In this case, this equation of state, together with the continuity equation and the equation for the velocity (Euler's equation, @sec-euler), form a closed system of equations, using which it is, in principle, possible to compute all quantities in the flow. If $K$ differs between fluid elements, the system is still closed, since $K$ is constant along each fluid element ($\dd K / \dd t = 0$).
+
+However, the polytropic equation of state cannot be applied if $\delta q \neq 0$, due to the presence of heating or cooling of the gas. Even if the flow is adiabatic ($\delta q = 0$), there are irreversible thermodynamic processes that operate in shocks. When this happens, the steps we took to get  @eq-thermo-poly from @eq-thermo-first-law2 are no longer valid, because in irreversible processes the entropy of a fluid element increases even if no heat is exchanged, $T\, \dd s > \delta q$. In all these situations, it is necessary to derive a new equation, in addition to the equation of state and the velocity and continuity equations, to close the system. In the presence of heating and cooling, this is the energy equation discussed below. Shocks require a different treatment, which we will discuss in @sec-conserv and @sec-shock.
 
 ## Radiation pressure
 
-Gas-pressure is not the only relevant source of pressure in astrophysical flows. Radiation pressure is another important component. While gas pressure arises due to the random (or thermal) component of the velocity of particles, radiation pressure arises as a result of momentum deposition by photons in optically thick conditions, in which radiation can be considered to be isotropic and in thermal equilibrium with the gas. We can derive the radiation pressure using a similar method as for the gas pressure, if we assume that photons carry momentum. However, to relate the radiation pressure to the temperature we need to use thermodynamics, and the value of the constant of proportionality can only be derived using quantum mechanics.
+Gas pressure is not the only relevant source of pressure in astrophysical flows. Radiation pressure is another important component. While gas pressure arises due to the random (or thermal) component of the velocity of particles, radiation pressure arises because photons carry momentum. Here we consider optically thick conditions, in which radiation can be considered to be isotropic and in thermal equilibrium with the gas, so that it acts as an additional contribution to the pressure. We can derive the radiation pressure using a similar method as for the gas pressure, if we assume that photons carry momentum. However, to relate the radiation pressure to the temperature we need to use thermodynamics, and the value of the constant of proportionality can only be derived using quantum mechanics.
 
-Consider a region filled with radiation and let $u$ be the energy density in radiation. We assume that the radiation field is isotropic, meaning that there is an equal probability to find a photon traveling in each direction. In other words, the energy density of photons per unit solid angle of direction is $J = \frac{u}{4 \pi}$. Let's compute the flux of momentum crossing an area $\dd A$ with normal $\hat{\vb{n}}$ (shown in @fig-thermo-radiation-area).
+Consider a region filled with radiation and let $u$ be the energy density in radiation. We assume that the radiation field is isotropic, meaning that there is an equal probability to find a photon traveling in each direction. In other words, the energy density of photons per unit solid angle of direction is $u_\Omega = \frac{u}{4 \pi}$. Let's compute the flux of momentum crossing an area $\dd A$ with normal $\hat{\vb{n}}$ (shown in @fig-thermo-radiation-area).
 
 ![Area element for the calculation of the radiation pressure.](../figures/thermodynamics/radiation-area.svg){#fig-thermo-radiation-area fig-alt="A shaded parallelogram, the area element dA, with its unit normal n-hat pointing up from its centre. A second arrow, the photon direction Omega-hat, makes an angle theta with the normal and ends in a small circle that represents the solid angle dOmega."}
 
-Each photon with energy $\varepsilon_{\mathrm{ph}}$ carries a momentum $\varepsilon_{\mathrm{ph}} / c$. Over the time interval $\dd t$ photons in the volume $\dd V = c\, \dd t\, \dd A \cos \theta$ will cross $\dd A$, each carrying a normal component of the momentum equal to $(\varepsilon_{\mathrm{ph}} / c) \cos \theta$, so the overall flux of momentum is
+Each photon with energy $\varepsilon_{\mathrm{ph}}$ carries a momentum $\varepsilon_{\mathrm{ph}} / c$. Over the time interval $\dd t$, the photons traveling within the solid angle $\dd \Omega$ around a direction at an angle $\theta$ with $\hat{\vb{n}}$ that cross $\dd A$ are those in a slab of volume $c\, \dd t\, \dd A\, |\cos \theta|$, and each carries a normal component of the momentum equal to $(\varepsilon_{\mathrm{ph}} / c) \cos \theta$. As for the gas, photons with $\cos \theta < 0$ cross in the opposite direction, but they also carry negative normal momentum, so their contribution is positive. The momentum crossing $\dd A$ is then $u_\Omega \cos^2 \theta\, \dd \Omega\, \dd t\, \dd A$, and the momentum flux, that is, the momentum per unit area and per unit time, is
 $$
-\int J\, (\cos \theta)^2\, \dd t\, \dd A\, \dd \Omega = \frac{u\, \dd t\,
-\dd A}{4 \pi} \int_0^{2 \pi} \dd \phi \int_0^{\pi} \dd \theta\, \sin \theta\,
-(\cos \theta)^2 = \frac{1}{3}\, u\, \dd t\, \dd A \Longrightarrow
+\int u_\Omega\, \cos^2 \theta\, \dd \Omega = \frac{u}{4 \pi} \int_0^{2 \pi} \dd \phi \int_0^{\pi} \dd \theta\, \sin \theta\,
+\cos^2 \theta = \frac{1}{3}\, u \Longrightarrow
 \boxed{p = \frac{1}{3} u.}
 $$ {#eq-thermo-radiation-pressure}
 So we have found that the radiation pressure can be described with a $\Gamma$-law equation of state with $\Gamma = 4 / 3$. However, to be able to actually compute the pressure, we need to find a relation between $u$, $p$, and the temperature $T$. Consider the following thought experiment (@fig-thermo-blackbody-enclosure):
@@ -174,7 +181,7 @@ $$ {#eq-thermo-first-and-second-law}
 The energy can be written in terms of the energy density as $E = uV$, so
 $$
 \dd E = V\, \dd u + u\, \dd V = V\, \frac{\dd u}{\dd T}\, \dd T + u\,
-\dd V
+\dd V .
 $$ {#eq-thermo-28}
 Solving @eq-thermo-first-and-second-law for $\dd S$ and using @eq-thermo-radiation-pressure to eliminate $p$, we find
 $$
@@ -235,12 +242,12 @@ The first law of thermodynamics can be used to derive the energy equation for a 
 $$
 \dd \varepsilon = \delta q + \frac{p}{\rho}  \frac{\dd \rho}{\rho} .
 $$ {#eq-thermo-38}
-Dividing both terms by $\dd t$, multiplying by $\rho$, and using the continuity equation (@eq-continua-15) gives
+Dividing both sides by $\dd t$, multiplying by $\rho$, and using the continuity equation (@eq-continua-15) gives
 $$
 \boxed{\rho \frac{\dd \varepsilon}{\dd t} = \rho \dot{q} - p
 \nabla \cdot \vb{v}.}
 $$ {#eq-thermo-energy-lagrangian}
-The first term on the RHS contains the net heating rate per unit mass, $\dot{q} = \dot{q}_{\mathrm{heat}} - \dot{q}_{\mathrm{cool}}$. For example,  $\dot{q}_{\mathrm{heat}}$ might represent the energy generation due to nuclear burning in the gas, while $\dot{q}_{\mathrm{cool}}$ might be the energy lost by emitting radiation. The second term is the so-called pdV term. It represents the energy spent by doing work on the environment, or on other fluid elements. A list of common heating and cooling processes in astrophysics is given in @clarke2007, Section 4.5.
+The first term on the RHS contains the net heating rate per unit mass, $\dot{q} = \dot{q}_{\mathrm{heat}} - \dot{q}_{\mathrm{cool}}$. For example,  $\dot{q}_{\mathrm{heat}}$ might represent the energy generation due to nuclear burning in the gas, while $\dot{q}_{\mathrm{cool}}$ might be the energy lost by emitting radiation. The second term is the so-called $p\, \dd V$ term. It represents the energy spent by doing work on the environment, or on other fluid elements. A list of common heating and cooling processes in astrophysics is given in @clarke2007, Section 4.5.
 
 
 ## In-class worksheet {#sec-thermo-worksheet}
@@ -258,7 +265,7 @@ $$ {#eq-thermo-ws2}
 
 1.  Find an expression for $\dd \varepsilon$ in terms of $T, s, p, \rho$.
 
-2.  Consider an ideal-gas with $p = (\Gamma - 1) \rho \varepsilon$ undergoing an adiabatic process ($\delta q = 0$).
+2.  Consider an ideal gas with $p = (\Gamma - 1) \rho \varepsilon$ undergoing an adiabatic process ($\delta q = 0$).
 
     1.  Show that
         $$
@@ -267,7 +274,7 @@ $$ {#eq-thermo-ws2}
 
     2.  What is the relation between $K$ and $\varepsilon$?
 
-3.  Consider an adiabatically expanding radiation-pressure dominated gas sphere. Let $T$ and $V$ be the temperature and volume of the gas at a given time $t.$
+3.  Consider an adiabatically expanding radiation-pressure-dominated gas sphere. Let $T$ and $V$ be the temperature and volume of the gas at a given time $t$.
 
     1.  Find an expression for the entropy of the gas $S$.
 
@@ -282,7 +289,7 @@ Consider a mixture of ionized hydrogen and helium with $X_{\mathrm{H}} = 70\%$ a
 $$
 p = p_{\mathrm{ions}} + p_e + p_{\mathrm{rad}},
 $$ {#eq-thermo-stellar-pressure}
-where $p_{\mathrm{ions}}$ is the partial pressure of the ions, $p_e$ is the partial pressure of the electrons, and $p_{\mathrm{rad}}$ is the radiation pressure. Treat ions and electrons as ideal monoatomic gasses (with the appropriate mean molecular weights), and assume that the radiation is in thermal equilibrium with the gas.
+where $p_{\mathrm{ions}}$ is the partial pressure of the ions, $p_e$ is the partial pressure of the electrons, and $p_{\mathrm{rad}}$ is the radiation pressure. Treat ions and electrons as ideal monoatomic gases (with the appropriate mean molecular weights), and assume that the radiation is in thermal equilibrium with the gas.
 
 1.  Write a code to compute $p_{\mathrm{ions}}$, $p_e$, and $p_{\mathrm{rad}}$ for any given density $\rho$ and temperature $T$.
 
