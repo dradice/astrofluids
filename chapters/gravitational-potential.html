@@ -55,7 +55,7 @@ div.csl-indent {
 <script src="../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
-<link href="../chapters/hydrostatic-equilibrium.html" rel="next">
+<link href="../chapters/self-gravity.html" rel="next">
 <link href="../chapters/conservation-laws.html" rel="prev">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
@@ -417,7 +417,7 @@ window.Quarto = {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../chapters/hydrostatic-equilibrium.html" class="sidebar-item-text sidebar-link">
+  <a href="../chapters/self-gravity.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Self-Gravity and the Virial Theorem</span></span></a>
   </div>
 </li>
@@ -658,7 +658,7 @@ W_{\mathrm{ext}} &amp;= - m \int_{\mathbf{r}}^{\infty} \mathbf{g} \cdot \mathrm{
 \boxed{\nabla^2 \Psi = 4 \pi G \rho .}
 \tag{7.7}\]</span></span> See <span class="citation" data-cites="clarke2007">Clarke and Carswell (<a href="#ref-clarke2007" role="doc-biblioref">2007</a>)</span> for a derivation, or <span class="citation" data-cites="griffiths2023">Griffiths (<a href="#ref-griffiths2023" role="doc-biblioref">2023, secs. 2.2–2.3</a>)</span> for the derivation of the analogous equation for the electrostatic potential.</p>
 <p>Mass is the source of the gravitational potential. <a href="#eq-grav-poisson" class="quarto-xref">Equation&nbsp;<span>7.7</span></a> has to be solved together with a boundary condition, typically <span class="math inline">\(\Psi (\infty) = 0\)</span>. Note the difference in sign compared to the equation for the electrostatic potential, <span class="math inline">\(\nabla^2 \Phi = - q / \epsilon_0\)</span>, where <span class="math inline">\(q\)</span> is the charge density. This makes sense, because charges with the same sign repel each other, while masses attract each other.</p>
-<p>This difference in sign has very important consequences. Since <span class="math inline">\(\rho \geq 0\)</span>, <a href="#eq-grav-poisson" class="quarto-xref">Equation&nbsp;<span>7.7</span></a> implies that <span class="math inline">\(\nabla^2 \Psi \geq 0\)</span>, so <span class="math inline">\(\Psi\)</span> can have a minimum wherever there is mass. For example, the center of a uniform sphere is a minimum of the potential (<a href="#fig-grav-uniform-sphere" class="quarto-xref">Figure&nbsp;<span>7.1</span></a>). In other words, matter is attracted towards regions where there is more matter, and <em>a self-gravitating fluid can hold itself together</em>. If gravity is balanced by pressure, the fluid can be in equilibrium, as is the case for stars, and we will see in <a href="hydrostatic-equilibrium.html" class="quarto-xref"><span>Chapter 8</span></a> that this equilibrium is stable if <span class="math inline">\(\Gamma &gt; 4 / 3\)</span>. The situation is very different in electrostatics. In a region filled with positive charge, <span class="math inline">\(q &gt; 0\)</span>, the potential satisfies <span class="math inline">\(\nabla^2 \Phi &lt; 0\)</span>, so <span class="math inline">\(\Phi\)</span> can have a maximum, but not a minimum. A positive charge is pushed away from regions with more positive charge, and a cloud of charges with the same sign cannot hold itself together: it disperses, unless it is confined by some other force. Note that in empty space <span class="math inline">\(\nabla^2 \Psi = 0\)</span>, so <span class="math inline">\(\Psi\)</span> cannot have a minimum there either. A test mass cannot be in stable equilibrium in vacuum, which is the gravitational analogue of Earnshaw’s theorem in electrostatics.</p>
+<p>This difference in sign has very important consequences. Since <span class="math inline">\(\rho \geq 0\)</span>, <a href="#eq-grav-poisson" class="quarto-xref">Equation&nbsp;<span>7.7</span></a> implies that <span class="math inline">\(\nabla^2 \Psi \geq 0\)</span>, so <span class="math inline">\(\Psi\)</span> can have a minimum wherever there is mass. For example, the center of a uniform sphere is a minimum of the potential (<a href="#fig-grav-uniform-sphere" class="quarto-xref">Figure&nbsp;<span>7.1</span></a>). In other words, matter is attracted towards regions where there is more matter, and <em>a self-gravitating fluid can hold itself together</em>. If gravity is balanced by pressure, the fluid can be in equilibrium, as is the case for stars, and we will see in <a href="self-gravity.html" class="quarto-xref"><span>Chapter 8</span></a> that this equilibrium is stable if <span class="math inline">\(\Gamma &gt; 4 / 3\)</span>. The situation is very different in electrostatics. In a region filled with positive charge, <span class="math inline">\(q &gt; 0\)</span>, the potential satisfies <span class="math inline">\(\nabla^2 \Phi &lt; 0\)</span>, so <span class="math inline">\(\Phi\)</span> can have a maximum, but not a minimum. A positive charge is pushed away from regions with more positive charge, and a cloud of charges with the same sign cannot hold itself together: it disperses, unless it is confined by some other force. Note that in empty space <span class="math inline">\(\nabla^2 \Psi = 0\)</span>, so <span class="math inline">\(\Psi\)</span> cannot have a minimum there either. A test mass cannot be in stable equilibrium in vacuum, which is the gravitational analogue of Earnshaw’s theorem in electrostatics.</p>
 <section id="gauss-theorem" class="level3" data-number="7.2.1">
 <h3 data-number="7.2.1" class="anchored" data-anchor-id="gauss-theorem"><span class="header-section-number">7.2.1</span> Gauss theorem</h3>
 <p>Consider a region <span class="math inline">\(\Omega\)</span> with boundary <span class="math inline">\(\partial \Omega\)</span>. Integrating <a href="#eq-grav-poisson" class="quarto-xref">Equation&nbsp;<span>7.7</span></a> over <span class="math inline">\(\Omega\)</span> we find <span id="eq-grav-gauss-1"><span class="math display">\[
@@ -749,7 +749,7 @@ W = - \frac{1}{2} \sum_{i \neq j} \frac{G m_i m_j}{| \mathbf{r}_i - \mathbf{r}_j
 = - \frac{1}{2} \sum_{i \neq j} \underbrace{\rho_i\, \mathrm{d} V_i}_{\rho\, \mathrm{d} V} \underbrace{\frac{G m_j}{| \mathbf{r}_i - \mathbf{r}_j |}}_{- \Psi} .
 \tag{7.21}\]</span></span> In the continuum limit, the masses <span class="math inline">\(m_j\)</span> are replaced by a mass density <span class="math inline">\(\rho\)</span> and the summation becomes an integral: <span id="eq-grav-binding-energy"><span class="math display">\[
 \boxed{W = \frac{1}{2} \int_V \rho (\mathbf{r})\, \Psi (\mathbf{r})\, \mathrm{d} V .}
-\tag{7.22}\]</span></span> The quantity <span class="math inline">\(- W &gt; 0\)</span> is called the gravitational binding energy, because it is the energy that has to be supplied to the system to disperse all of its mass to infinity. We will encounter <span class="math inline">\(W\)</span> again in <a href="hydrostatic-equilibrium.html" class="quarto-xref"><span>Chapter 8</span></a>, when we discuss the virial theorem.</p>
+\tag{7.22}\]</span></span> The quantity <span class="math inline">\(- W &gt; 0\)</span> is called the gravitational binding energy, because it is the energy that has to be supplied to the system to disperse all of its mass to infinity. We will encounter <span class="math inline">\(W\)</span> again in <a href="self-gravity.html" class="quarto-xref"><span>Chapter 8</span></a>, when we discuss the virial theorem.</p>
 <div class="callout callout-style-default callout-tip no-icon callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -1421,7 +1421,7 @@ Griffiths, David J. 2023. <em>Introduction to Electrodynamics</em>. 5th ed. Camb
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="../chapters/hydrostatic-equilibrium.html" class="pagination-link" aria-label="Self-Gravity and the Virial Theorem">
+      <a href="../chapters/self-gravity.html" class="pagination-link" aria-label="Self-Gravity and the Virial Theorem">
         <span class="nav-page-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Self-Gravity and the Virial Theorem</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>

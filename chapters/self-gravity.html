@@ -331,7 +331,7 @@ window.Quarto = {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/fluids-as-continua.html">Foundations</a></li><li class="breadcrumb-item"><a href="../chapters/hydrostatic-equilibrium.html"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Self-Gravity and the Virial Theorem</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/fluids-as-continua.html">Foundations</a></li><li class="breadcrumb-item"><a href="../chapters/self-gravity.html"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Self-Gravity and the Virial Theorem</span></a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -417,7 +417,7 @@ window.Quarto = {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../chapters/hydrostatic-equilibrium.html" class="sidebar-item-text sidebar-link active">
+  <a href="../chapters/self-gravity.html" class="sidebar-item-text sidebar-link active">
  <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Self-Gravity and the Virial Theorem</span></span></a>
   </div>
 </li>
@@ -581,7 +581,7 @@ window.Quarto = {
 <main class="content" id="quarto-document-content" tabindex="-1">
 
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/fluids-as-continua.html">Foundations</a></li><li class="breadcrumb-item"><a href="../chapters/hydrostatic-equilibrium.html"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Self-Gravity and the Virial Theorem</span></a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/fluids-as-continua.html">Foundations</a></li><li class="breadcrumb-item"><a href="../chapters/self-gravity.html"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Self-Gravity and the Virial Theorem</span></a></li></ol></nav>
 <div class="quarto-title">
 <h1 class="title"><span id="sec-hydro" class="quarto-section-identifier"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Self-Gravity and the Virial Theorem</span></span></h1>
 </div>
@@ -803,7 +803,6 @@ k_B T \sim \frac{G M \mu m_u}{5 R} \approx 5\,\mathrm{keV},
 \tag{8.36}\]</span></span> is the gravitational stress tensor, so that <span id="eq-hydro-momentum-conservative"><span class="math display">\[
 \frac{\partial (\rho \mathbf{v})}{\partial t} + \nabla \cdot (\rho \mathbf{v} \otimes \mathbf{v} + p \mathbf{I} + \mathbf{T}_g) = 0 .
 \tag{8.37}\]</span></span></p>
-<p>These forms are not just a mathematical curiosity. Numerical codes that solve the equations in conservation form conserve momentum and energy to round-off error (<a href="conservation-laws.html" class="quarto-xref"><span>Chapter 6</span></a>). This matters for systems with <span class="math inline">\(\Gamma \approx 4 / 3\)</span>, whose total energy <span class="math inline">\(E = W + U\)</span> is a small difference between two large numbers (<a href="#eq-hydro-internal-energy-from-virial" class="quarto-xref">Equation&nbsp;<span>8.25</span></a>). A small error in the gravitational energy can then make a bound system unbound, or vice versa. <span class="citation" data-cites="jiang2013">Jiang et al. (<a href="#ref-jiang2013" role="doc-biblioref">2013</a>)</span> showed that using <a href="#eq-hydro-energy-flux" class="quarto-xref">Equation&nbsp;<span>8.34</span></a> removes this problem.</p>
 </div>
 </div>
 </section>
@@ -848,7 +847,7 @@ M_J \approx 94\,M_{\odot}  \left( \frac{T}{\mathrm{K}} \right)^{3 / 2}
 <div id="fig-hydro-tde" class="quarto-float quarto-figure quarto-figure-center anchored" alt="A black hole of mass M_BH on the left and a star of mass M_* and radius R_* at a distance r on the right. On the side of the star facing the black hole, the black hole pulls with acceleration G M_BH over (r minus R_*) squared, towards the black hole, while the self-gravity of the star pulls with G M_* over R_* squared, towards the center of the star. On the opposite side, both accelerations point towards the black hole: G M_BH over (r plus R_*) squared and G M_* over R_* squared.">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-hydro-tde-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="../figures/hydrostatic-equilibrium/tidal-disruption.svg" class="img-fluid figure-img" alt="A black hole of mass M_BH on the left and a star of mass M_* and radius R_* at a distance r on the right. On the side of the star facing the black hole, the black hole pulls with acceleration G M_BH over (r minus R_*) squared, towards the black hole, while the self-gravity of the star pulls with G M_* over R_* squared, towards the center of the star. On the opposite side, both accelerations point towards the black hole: G M_BH over (r plus R_*) squared and G M_* over R_* squared.">
+<img src="../figures/self-gravity/tidal-disruption.svg" class="img-fluid figure-img" alt="A black hole of mass M_BH on the left and a star of mass M_* and radius R_* at a distance r on the right. On the side of the star facing the black hole, the black hole pulls with acceleration G M_BH over (r minus R_*) squared, towards the black hole, while the self-gravity of the star pulls with G M_* over R_* squared, towards the center of the star. On the opposite side, both accelerations point towards the black hole: G M_BH over (r plus R_*) squared and G M_* over R_* squared.">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-hydro-tde-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;8.1: Accelerations due to the BH (blue) and to the self-gravity of the star (green) on the near and far sides of the star.

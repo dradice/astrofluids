@@ -56,7 +56,7 @@ div.csl-indent {
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
 <link href="../chapters/stratified-atmospheres.html" rel="next">
-<link href="../chapters/hydrostatic-equilibrium.html" rel="prev">
+<link href="../chapters/self-gravity.html" rel="prev">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
@@ -417,7 +417,7 @@ window.Quarto = {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../chapters/hydrostatic-equilibrium.html" class="sidebar-item-text sidebar-link">
+  <a href="../chapters/self-gravity.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Self-Gravity and the Virial Theorem</span></span></a>
   </div>
 </li>
@@ -670,7 +670,7 @@ p = (\Gamma - 1) \rho \varepsilon \longrightarrow p = K \rho^{\Gamma} ,
 \tag{9.10}\]</span></span> with <span class="math inline">\(K = (\Gamma - 1) \rho^{1 - \Gamma} \varepsilon\)</span>.</p>
 <p>Why should sound waves be adiabatic? A sound wave compresses some regions of the fluid and expands others, so the compressed regions become hotter. Heat flows from the hot to the cold regions, but this takes time. Heat needs to diffuse over a distance comparable to the wavelength <span class="math inline">\(\lambda_w\)</span> of the wave, which takes a time <span class="math inline">\(t_{\mathrm{diff}} \sim \lambda_w^2 / D\)</span>, where <span class="math inline">\(D \sim \lambda v_{\mathrm{th}}\)</span> and <span class="math inline">\(\lambda\)</span> is the mean free path (<a href="conservation-laws.html" class="quarto-xref"><span>Chapter 6</span></a>). The period of the wave is <span class="math inline">\(\sim \lambda_w / c_s\)</span>, where <span class="math inline">\(c_s\)</span> is the sound speed defined below, which is comparable to the thermal velocity of the particles <span class="math inline">\(v_{\mathrm{th}}\)</span>. So we have <span id="eq-sound-adiabatic"><span class="math display">\[
 \frac{t_{\mathrm{diff}}}{\lambda_w / c_s} \sim \frac{\lambda_w}{\lambda} \gg 1,
-\tag{9.11}\]</span></span> whenever the fluid description is valid. In other words, heat does not have time to leave the compressed regions during one period, and the perturbations are adiabatic. The opposite limit, isothermal perturbations, happens when the gas can cool very quickly, for example by radiation. This is the case in cold molecular clouds (<a href="hydrostatic-equilibrium.html" class="quarto-xref"><span>Chapter 8</span></a>, <a href="shock-waves.html#sec-shock-isothermal" class="quarto-xref"><span>Section 11.5.3</span></a>).</p>
+\tag{9.11}\]</span></span> whenever the fluid description is valid. In other words, heat does not have time to leave the compressed regions during one period, and the perturbations are adiabatic. The opposite limit, isothermal perturbations, happens when the gas can cool very quickly, for example by radiation. This is the case in cold molecular clouds (<a href="self-gravity.html" class="quarto-xref"><span>Chapter 8</span></a>, <a href="shock-waves.html#sec-shock-isothermal" class="quarto-xref"><span>Section 11.5.3</span></a>).</p>
 <p>In this case, we can use the chain rule to rewrite <span class="math inline">\(\nabla \delta p\)</span> in terms of <span class="math inline">\(\nabla \delta \rho\)</span>: <span id="eq-sound-12"><span class="math display">\[
 \frac{\partial^2 \boldsymbol{\xi}}{\partial t^2} = - \frac{1}{\rho_0}
 \frac{\mathrm{d} p}{\mathrm{d} \rho} \nabla \delta \rho = \frac{\mathrm{d} p}{\mathrm{d}
@@ -700,7 +700,7 @@ T}{\mu m_u} .
 </div>
 <p>If, instead, the perturbations are isothermal, we need to take the derivative of the pressure at constant temperature. For an ideal gas, this gives the <strong>isothermal sound speed</strong> <span id="eq-sound-isothermal"><span class="math display">\[
 c_{\mathrm{iso}} = \sqrt{\left( \frac{\partial p}{\partial \rho} \right)_T} = \sqrt{\frac{k_B T}{\mu m_u}} = \frac{c_s}{\sqrt{\Gamma}} .
-\tag{9.16}\]</span></span> This is the sound speed that appears in the equation of state of an isothermal gas, <span class="math inline">\(p = c_{\mathrm{iso}}^2 \rho\)</span> (<a href="euler-equation.html" class="quarto-xref"><span>Chapter 4</span></a>, <a href="hydrostatic-equilibrium.html" class="quarto-xref"><span>Chapter 8</span></a>).</p>
+\tag{9.16}\]</span></span> This is the sound speed that appears in the equation of state of an isothermal gas, <span class="math inline">\(p = c_{\mathrm{iso}}^2 \rho\)</span> (<a href="euler-equation.html" class="quarto-xref"><span>Chapter 4</span></a>, <a href="self-gravity.html" class="quarto-xref"><span>Chapter 8</span></a>).</p>
 <div class="callout callout-style-default callout-tip no-icon callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -1528,7 +1528,7 @@ Kulsrud, Russell M. 2005. <em>Plasma Physics for Astrophysics</em>. Princeton Un
   </script>
 <nav class="page-navigation" aria-label="Page">
   <div class="nav-page nav-page-previous">
-      <a href="../chapters/hydrostatic-equilibrium.html" class="pagination-link" aria-label="Self-Gravity and the Virial Theorem">
+      <a href="../chapters/self-gravity.html" class="pagination-link" aria-label="Self-Gravity and the Virial Theorem">
         <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Self-Gravity and the Virial Theorem</span></span>
       </a>          
   </div>
