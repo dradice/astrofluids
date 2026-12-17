@@ -89,4 +89,4 @@ deploys:
 
 # Remove build outputs and Quarto caches
 clean:
-    rm -rf _book _book-solutions .quarto
+    rm -rf _book _book-solutions _worksheets .quarto

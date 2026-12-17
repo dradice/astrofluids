@@ -6,7 +6,7 @@
 - The chapter list, with each chapter's **label key**, lives in `tools/chapters.py`. Every label in a chapter starts with that key.
 - Each chapter starts with `# Title {#sec-<key>}`. Structure:
   1. Body sections. Optional material goes in `::: {.callout-note}` boxes titled `## []{#gf-<key>-<name>}Going further: ...`, and add a link to each new box to the list in `index.qmd` (`just lint` checks both). Do not use `collapse="true"`: Quarto's collapsible callouts cannot be opened with the keyboard and fail axe.
-  2. `## In-class worksheet {#sec-<key>-worksheet}`. `just worksheets` prints it as a standalone handout, so it must not refer to equations, figures, or sections outside the worksheet.
+  2. `## In-class worksheet {#sec-<key>-worksheet}`. `just worksheets` prints it as a standalone handout, so it must not refer to equations, figures, or sections outside the worksheet. The handout has four name lines (students work in groups of 2–4) and 5 cm of answer space after each question without sub-questions (and after each worksheet subsection without a list); to set the space by hand, put `<!-- answer-space: 8cm -->` where it should go (`0cm` for none).
   3. `## Exercises {#sec-<key>-exercises}`
   4. `## Further reading {#sec-<key>-reading}`: textbook sections first [@clarke2007].
 - **Exercise numbers depend on chapter order.** During the semester, chapters may only be appended, never inserted or reordered.
