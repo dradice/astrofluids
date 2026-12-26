@@ -307,9 +307,9 @@ This corresponds to about $10^9$ particles per $\mathrm{cm^3}$. Since $R \propto
 ::: {#exr-continua-differential-rotation}
 ## Differential rotation of a star
 
-A spherical star of radius $R_*$ is differentially rotating with angular velocity
+A spherical star of radius $r_*$ is differentially rotating with angular velocity
 $$
-\Omega (R) = \frac{\Omega_0}{1 + \left( \frac{R}{R_*} \right)^2},
+\Omega (R) = \frac{\Omega_0}{1 + \left( \frac{R}{r_*} \right)^2},
 $$ {#eq-continua-differential-rotation}
 where $R$ is the cylindrical radius.
 
@@ -332,15 +332,15 @@ where $R$ is the cylindrical radius.
     $$
     because $\Omega$ does not depend on $\phi$. So the flow is incompressible. Note that the differential rotation in $R$ does not matter, as in the third Example of the section on the continuity equation.
 
-2.  The cylindrical radius of a surface point with latitude $\theta$ is $R = R_* \cos \theta$, so the angular velocity at the surface is
+2.  The cylindrical radius of a surface point with latitude $\theta$ is $R = r_* \cos \theta$, so the angular velocity at the surface is
     $$
     \Omega (\theta) = \frac{\Omega_0}{1 + \cos^2 \theta} ,
     $$
     and the surface velocity is
     $$
-    v_\phi (\theta) = \Omega (\theta) R_* \cos \theta = \frac{\Omega_0 R_* \cos \theta}{1 + \cos^2 \theta} .
+    v_\phi (\theta) = \Omega (\theta) r_* \cos \theta = \frac{\Omega_0 r_* \cos \theta}{1 + \cos^2 \theta} .
     $$
-    It vanishes at the poles and is $\Omega_0 R_* / 2$ at the equator.
+    It vanishes at the poles and is $\Omega_0 r_* / 2$ at the equator.
 
 3.  At the equator $\Omega = \Omega_0 / 2 = 2 \pi / P$ with $P = 25\,\mathrm{d}$, so
     $$
