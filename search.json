@@ -119,7 +119,7 @@
     "href": "chapters/fluids-as-continua.html#sec-continua-exercises",
     "title": "1  Fluids as Continua",
     "section": "1.5 Exercises",
-    "text": "1.5 Exercises\n\nExercise 1.1 (Differential rotation of a star) A spherical star of radius \\(R_*\\) is differentially rotating with angular velocity \\[\n\\Omega (R) = \\frac{\\Omega_0}{1 + \\left( \\frac{R}{R_*} \\right)^2},\n\\tag{1.34}\\] where \\(R\\) is the cylindrical radius.\n\nIs the flow incompressible? Why?\nWhat is the velocity of the surface of the star as a function of the latitude angle \\(\\theta\\)?\nThe star has the radius of the Sun and an equatorial rotation period of 25 days. What is the rotation velocity of its surface at the equator and at a latitude of \\(45^\\circ\\)?",
+    "text": "1.5 Exercises\n\nExercise 1.1 (Differential rotation of a star) A spherical star of radius \\(r_*\\) is differentially rotating with angular velocity \\[\n\\Omega (R) = \\frac{\\Omega_0}{1 + \\left( \\frac{R}{r_*} \\right)^2},\n\\tag{1.34}\\] where \\(R\\) is the cylindrical radius.\n\nIs the flow incompressible? Why?\nWhat is the velocity of the surface of the star as a function of the latitude angle \\(\\theta\\)?\nThe star has the radius of the Sun and an equatorial rotation period of 25 days. What is the rotation velocity of its surface at the equator and at a latitude of \\(45^\\circ\\)?",
     "crumbs": [
       "Foundations",
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>Fluids as Continua</span>"
