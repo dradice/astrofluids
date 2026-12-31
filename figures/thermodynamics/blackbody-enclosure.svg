@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 280" width="520" height="280"
      role="img" aria-labelledby="title desc">
   <title id="title">Blackbody enclosure with a movable piston</title>
-  <desc id="desc">A rectangular box with a hollow wall, open on the right, enclosing radiation with energy density e,
+  <desc id="desc">A rectangular box with a hollow wall, open on the right, enclosing radiation with energy density u,
   pressure p, temperature T and volume V. A shaded piston on the right side can slide; an arrow pointing right shows it
   moving outward.</desc>
   <!-- Redrawn from the 2025 TeXmacs figure (02-thermodynamics). -->

@@ -2,7 +2,7 @@
      role="img" aria-labelledby="title desc">
   <title id="title">Area element for the radiation pressure calculation</title>
   <desc id="desc">A shaded parallelogram representing the area element dA, seen obliquely. From its centre the unit normal
-  n-hat points up and slightly left. A second arrow, the photon direction Omega-hat, points up and to the right at an
+  n-hat points up and slightly right. A second arrow, the photon direction Omega-hat, points up and to the right at an
   angle theta from the normal, with a small circle at its tip representing the solid angle d Omega.</desc>
   <!-- Redrawn from the 2025 TeXmacs figure (02-thermodynamics). -->
   <defs>
