@@ -263,12 +263,14 @@ We consider small disturbances in a plane parallel, isothermal atmosphere. We wi
     p' = c_s^2 \delta \rho + g \rho_0 \xi_z,
     $$ {#eq-strat-ws3}
     where $c_s^2 = \Gamma c_{\mathrm{iso}}^2$ is the square of the sound speed and $\xi_z$ is the $z$-component of the displacement.
+    <!-- answer-space: 4cm -->
 
 4.  Use the results from the previous two points to show that
     $$
     \rho_0  \frac{\partial^2 \vb{\xi}}{\partial t^2} = - c_s^2 \nabla
     \delta \rho - g \rho_0 \nabla \xi_z - g \delta \rho \hat{\vb{z}} .
     $$ {#eq-strat-ws4}
+    <!-- answer-space: 4cm -->
 
 5.  If time allows: consider vertical waves, $\vb{\xi} = \xi_z (t, z) \hat{\vb{z}}$, and look for solutions $\xi_z \propto \ee^{\ii (k z - \omega t)}$. Show that
     $$

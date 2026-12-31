@@ -304,8 +304,6 @@ Another popular approach is the Implicit Large-Eddy Simulations (ILES) method, i
     $$ {#eq-turb-ws6}
     What is the effective adiabatic index of turbulence $\Gamma_{\mathrm{turb}}$?
 
-5.  At early times, before the turbulence develops, the accretion shock is stalled at a radius $r_s$. What happens to the shock, once turbulence develops?
-
 ## Exercises {#sec-turb-exercises}
 
 ::: {#exr-turb-random-walks}

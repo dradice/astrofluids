@@ -428,6 +428,7 @@ where $d$ is the distance to the source and $v_g (\omega)$ is the group velocity
     t_p (\omega) \approx \frac{d}{c} + \frac{1}{2 c \omega^2}  \int_0^d
     \omega_p^2\, \dd s.
     $$ {#eq-plasma-ws3}
+    <!-- answer-space: 3cm -->
 
 2.  Show that
     $$
@@ -438,6 +439,7 @@ where $d$ is the distance to the source and $v_g (\omega)$ is the group velocity
     $$
     \mathrm{DM} = \int_0^d n\, \dd s.
     $$ {#eq-plasma-ws5}
+    <!-- answer-space: 3cm -->
 
 3.  Compute the DM for FRB 010724. In the direction of this source, the DM due to free electrons within the Milky Way is estimated to be $\mathrm{DM} = 25\,\mathrm{cm^{-3}\,pc}$. Is this source extragalactic? \[Remember that $\omega = 2 \pi f$. It is convenient to plot $t_p$ against $1 / f^2$.\]
 
