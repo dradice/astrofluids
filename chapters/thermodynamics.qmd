@@ -15,9 +15,9 @@ is the average velocity and $\vb{w}_i$ is the peculiar velocity of each particle
 
 ![Decomposition of the velocity of particles in a fluid element.](../figures/thermodynamics/particle-velocities.svg){#fig-thermo-particle-velocities fig-alt="A cube representing a fluid element, filled with dots for the particles. One particle carries an arrow labelled v plus w, the sum of the mean velocity and its peculiar velocity. An arrow labelled x-hat points right, normal to the shaded right face of the cube, which is labelled dA."}
 
-Because the random component of the velocity averages to zero, it does not impact the continuity equation. To see this, consider the net mass crossing the grayed surface in @fig-thermo-particle-velocities. Let us group the particles according to their velocity. Over a time $\dd t$, the particles with velocity $u_x$ that cross $\dd A$ are those within a slab of thickness $|u_x|\, \dd t$ next to the surface. Particles with $u_x > 0$ cross from left to right, while those with $u_x < 0$ cross from right to left. If we count the leftward crossings as negative, each particle effectively contributes $m\, u_x\, \dd t\, \dd A$ per unit volume. Summing over all particles, the net mass crossing the surface is
+Because the random component of the velocity averages to zero, it does not impact the continuity equation. To see this, consider the net mass crossing the grayed surface in @fig-thermo-particle-velocities. Let $\dd \vb{A} = \hat{\vb{x}}\, \dd A$ be the oriented area element. Particles with velocity $\vb{u}$ see only the projected area $\dd A \cos \theta$, where $\theta$ is the angle between $\vb{u}$ and $\hat{\vb{x}}$. Over a time $\dd t$ they travel a distance $|\vb{u}|\, \dd t$, so those that cross the surface fill a volume $|\vb{u}|\, \dd t\, \dd A \cos \theta = \vb{u} \cdot \dd \vb{A}\, \dd t = u_x\, \dd t\, \dd A$. This is negative for particles that cross from right to left, so it accounts for the direction of the crossing. Averaging over all particles, the net mass crossing the surface is
 $$
-n\, m\, \langle u_x  \rangle\, \dd t\, \dd A = \rho\, v_x\, \dd t\, \dd A .
+n\, m\, \langle \vb{u} \rangle \cdot \dd \vb{A}\, \dd t = \rho\, v_x\, \dd t\, \dd A .
 $$ {#eq-thermo-3}
 The random velocities drop out because the mass transported is *linear* in $u_x$: for every particle drifting to the right with a peculiar velocity $w_x$, there is another one drifting to the left.
 
@@ -48,6 +48,7 @@ $$
 \boxed{p = nk_B T.}
 $$ {#eq-thermo-ideal-gas}
 Only the translational motion of the particles enters the pressure, so this result also holds for gases of molecules, which can additionally rotate and vibrate.
+
 Often, the equation of state for ideal gases is written in terms of the ideal gas constant $\mathcal{R}$ as
 $$
 p = \frac{\mathcal{R}}{N_A m} \rho T,
@@ -60,6 +61,7 @@ where $m_u$ is the atomic mass unit and $\mu$ is the mean molecular weight (@eq-
 $$
 \mu = \frac{\rho}{n m_u} .
 $$ {#eq-thermo-12}
+
 Thermal motion is not only a source of pressure, but also a reservoir of energy for the gas. For a monoatomic gas, whose particles have no internal degrees of freedom such as rotations or vibrations, this kinetic energy is the entire internal energy of the gas, so the internal energy per unit mass is
 $$
 \varepsilon = \frac{1}{2} \langle | \vb{w} |^2 \rangle = \frac{3}{2 m}
@@ -75,7 +77,7 @@ The last equation is a particular case of a $\Gamma$-law equation of state:
 $$
 \boxed{p = (\Gamma - 1) \rho \varepsilon,}
 $$ {#eq-thermo-gamma-law}
-where $\Gamma = \frac{5}{3}$ for a monoatomic gas. The $\Gamma$-law equation of state is a good approximation also for non monoatomic gases or mixture of gases, for which @eq-thermo-monoatomic-eos does not hold. For example, air can be described with a $\Gamma$-law equation of state with $\Gamma = 1.4$. Another example is given by radiation-dominated gases, which we discuss below. Note that it is possible to rewrite @eq-thermo-gamma-law as
+where $\Gamma = \frac{5}{3}$ for a monoatomic gas. The $\Gamma$-law equation of state is a good approximation also for gases of molecules, for which @eq-thermo-monoatomic-eos does not hold. For example, air can be described with a $\Gamma$-law equation of state with $\Gamma = 1.4$. Another example is given by radiation-dominated gases, which we discuss below. Note that it is possible to rewrite @eq-thermo-gamma-law as
 $$
 p = (\Gamma - 1) u,
 $$ {#eq-thermo-16}
@@ -87,7 +89,7 @@ The first law of thermodynamics applied to a fluid element of volume $V$ and mas
 $$
 \dd E = \delta Q - \delta W.
 $$ {#eq-thermo-first-law}
-It states that the amount of energy in the fluid element increases by the amount of heat absorbed by the fluid element, $\delta Q$, and decreases by the amount of mechanical work done, $\delta W$.
+It states that the amount of energy in the fluid element increases by the amount of heat absorbed by the fluid element, $\delta Q$, and decreases by the amount of mechanical work it does on its surroundings, $\delta W$.
 
 For a perfect fluid, the mechanical work is given by
 $$
@@ -105,12 +107,13 @@ $$
 \qquad q = \frac{Q}{\mathcal{M}}, \qquad s = \frac{S}{\mathcal{M}}, \qquad v
 = \frac{V}{\mathcal{M}} = \frac{1}{\rho} .
 $$ {#eq-thermo-20}
-Note that here $v$ denotes the specific volume, that is, the volume per unit mass, and not the velocity.
+Note that here $v$ denotes the specific volume, that is, the volume per unit mass, and not the velocity. Similarly, $w$ is the work per unit mass, and not the peculiar velocity.
 In terms of the specific quantities, the first law reads
 $$
 \dd \varepsilon = \delta q - \delta w = T\, \dd s - p\, \dd v = T\,
 \dd s + \frac{p}{\rho^2}\, \dd \rho .
 $$ {#eq-thermo-first-law2}
+
 The **specific heats** at constant volume and at constant pressure are the amounts of heat per unit mass needed to raise the temperature by one kelvin, while holding the volume or the pressure fixed:
 $$
 c_v = \left( \frac{\delta q}{\dd T} \right)_v = \left( \frac{\partial \varepsilon}{\partial T} \right)_v , \qquad
@@ -122,7 +125,7 @@ c_p = c_v + \frac{k_B}{\mu m_u}, \qquad \frac{c_p}{c_v} = \Gamma .
 $$ {#eq-thermo-mayer}
 For a monoatomic gas, $c_v = \frac{3}{2} \frac{k_B}{\mu m_u}$ and $c_p = \frac{5}{2} \frac{k_B}{\mu m_u}$.
 
-In the case of adiabatic flows $\delta q = 0$, the first law simplifies to
+If the flow is adiabatic, $\delta q = 0$, and reversible, then $T\, \dd s = \delta q = 0$ and the first law simplifies to
 $$
 \dd \varepsilon = \frac{p}{\rho^2}\, \dd \rho .
 $$ {#eq-thermo-22}
@@ -152,33 +155,35 @@ where we have used $\varepsilon = c_v T$. So we can think of $K$ as a measure of
 Consider a fluid element of monoatomic ideal gas ($\Gamma = 5/3$) that is compressed adiabatically, so that its density doubles. Since $K$ is constant, the pressure increases by a factor $2^{5/3} \approx 3.2$. From the ideal-gas law, $T \propto p / \rho \propto \rho^{\Gamma - 1}$, so the temperature increases by a factor $2^{2/3} \approx 1.6$.
 :::
 
-Note that, if $K$ is the same for all fluid elements, @eq-thermo-poly is barotropic, that is, the pressure depends only on the density. In this case, this equation of state, together with the continuity equation and the equation for the velocity (Euler's equation, @sec-euler), form a closed system of equations, using which it is, in principle, possible to compute all quantities in the flow. If $K$ differs between fluid elements, the system is still closed, since $K$ is constant along each fluid element ($\dd K / \dd t = 0$).
+Note that, if $K$ is the same for all fluid elements, @eq-thermo-poly is barotropic, that is, the pressure depends only on the density. In this case, this equation of state, together with the continuity equation and the equation for the velocity (Euler's equation, @sec-euler), forms a closed system, from which it is, in principle, possible to compute all quantities in the flow. If $K$ differs between fluid elements, the system is still closed, since $K$ is constant along each fluid element ($\dd K / \dd t = 0$).
 
-However, the polytropic equation of state cannot be applied if $\delta q \neq 0$, due to the presence of heating or cooling of the gas. Even if the flow is adiabatic ($\delta q = 0$), there are irreversible thermodynamic processes that operate in shocks. When this happens, the steps we took to get  @eq-thermo-poly from @eq-thermo-first-law2 are no longer valid, because in irreversible processes the entropy of a fluid element increases even if no heat is exchanged, $T\, \dd s > \delta q$. In all these situations, it is necessary to derive a new equation, in addition to the equation of state and the velocity and continuity equations, to close the system. In the presence of heating and cooling, this is the energy equation discussed below. Shocks require a different treatment, which we will discuss in @sec-conserv and @sec-shock.
+However, the polytropic equation of state cannot be applied if $\delta q \neq 0$, due to the presence of heating or cooling of the gas. Even if the flow is adiabatic ($\delta q = 0$), there are irreversible thermodynamic processes that operate in shocks. When this happens, the steps we took to get @eq-thermo-poly from @eq-thermo-first-law2 are no longer valid, because in irreversible processes the entropy of a fluid element increases even if no heat is exchanged, $T\, \dd s > \delta q$. In all these situations, it is necessary to derive a new equation, in addition to the equation of state and the velocity and continuity equations, to close the system. In the presence of heating and cooling, this is the energy equation discussed below. Shocks require a different treatment, which we will discuss in @sec-conserv and @sec-shock.
 
 ## Radiation pressure
 
-Gas pressure is not the only relevant source of pressure in astrophysical flows. Radiation pressure is another important component. While gas pressure arises due to the random (or thermal) component of the velocity of particles, radiation pressure arises because photons carry momentum. Here we consider optically thick conditions, in which radiation can be considered to be isotropic and in thermal equilibrium with the gas, so that it acts as an additional contribution to the pressure. We can derive the radiation pressure using a similar method as for the gas pressure, if we assume that photons carry momentum. However, to relate the radiation pressure to the temperature we need to use thermodynamics, and the value of the constant of proportionality can only be derived using quantum mechanics.
+Gas pressure is not the only relevant source of pressure in astrophysical flows. Radiation pressure is another important component. Photons carry momentum, so radiation exerts a pressure for the same reason as a gas: in both cases, the pressure is the flux of momentum due to particles moving in random directions. Here we consider optically thick conditions, in which radiation can be considered to be isotropic and in thermal equilibrium with the gas, so that it acts as an additional contribution to the pressure. We can derive the radiation pressure using the same method as for the gas pressure. However, to relate the radiation pressure to the temperature we need to use thermodynamics, and the value of the constant of proportionality can only be derived using quantum mechanics.
 
-Consider a region filled with radiation and let $u$ be the energy density in radiation. We assume that the radiation field is isotropic, meaning that there is an equal probability to find a photon traveling in each direction. In other words, the energy density of photons per unit solid angle of direction is $u_\Omega = \frac{u}{4 \pi}$. Let's compute the flux of momentum crossing an area $\dd A$ with normal $\hat{\vb{n}}$ (shown in @fig-thermo-radiation-area).
+Consider a region filled with radiation and let $u$ be the energy density in radiation. We assume that the radiation field is isotropic, meaning that there is an equal probability to find a photon traveling in each direction. In other words, the energy density of photons per unit solid angle of direction is $u_\Omega = \frac{u}{4 \pi}$. Let's compute the flux of momentum crossing an area element $\dd \vb{A} = \hat{\vb{n}}\, \dd A$ (shown in @fig-thermo-radiation-area).
 
 ![Area element for the calculation of the radiation pressure.](../figures/thermodynamics/radiation-area.svg){#fig-thermo-radiation-area fig-alt="A shaded parallelogram, the area element dA, with its unit normal n-hat pointing up from its centre. A second arrow, the photon direction Omega-hat, makes an angle theta with the normal and ends in a small circle that represents the solid angle dOmega."}
 
-Each photon with energy $\varepsilon_{\mathrm{ph}}$ carries a momentum $\varepsilon_{\mathrm{ph}} / c$. Over the time interval $\dd t$, the photons traveling within the solid angle $\dd \Omega$ around a direction at an angle $\theta$ with $\hat{\vb{n}}$ that cross $\dd A$ are those in a slab of volume $c\, \dd t\, \dd A\, |\cos \theta|$, and each carries a normal component of the momentum equal to $(\varepsilon_{\mathrm{ph}} / c) \cos \theta$. As for the gas, photons with $\cos \theta < 0$ cross in the opposite direction, but they also carry negative normal momentum, so their contribution is positive. The momentum crossing $\dd A$ is then $u_\Omega \cos^2 \theta\, \dd \Omega\, \dd t\, \dd A$, and the momentum flux, that is, the momentum per unit area and per unit time, is
+Consider the photons traveling within the solid angle $\dd \Omega$ around the direction $\hat{\vb{\Omega}}$, at an angle $\theta$ with $\hat{\vb{n}}$. As for the gas, they see the projected area $\hat{\vb{\Omega}} \cdot \dd \vb{A} = \cos \theta\, \dd A$, so the energy they carry across the surface over a time $\dd t$ is $u_\Omega\, \dd \Omega\, c\, \dd t\, \cos \theta\, \dd A$, where crossings in the direction opposite to $\hat{\vb{n}}$ count as negative. A photon with energy $\varepsilon_{\mathrm{ph}}$ has momentum $\varepsilon_{\mathrm{ph}} / c$, so the corresponding momentum is $u_\Omega\, \dd \Omega\, \dd t\, \cos \theta\, \dd A$, directed along $\hat{\vb{\Omega}}$. Its component normal to the surface brings a second factor of $\cos \theta$. In other words, one factor comes from the orientation of the area and the other from the projection of the momentum. Their product is positive irrespective of the direction of crossing, so all photons contribute positively to the pressure. The normal momentum crossing $\dd A$ is then $u_\Omega \cos^2 \theta\, \dd \Omega\, \dd t\, \dd A$, and the momentum flux, that is, the momentum per unit area and per unit time, is
 $$
 \int u_\Omega\, \cos^2 \theta\, \dd \Omega = \frac{u}{4 \pi} \int_0^{2 \pi} \dd \phi \int_0^{\pi} \dd \theta\, \sin \theta\,
 \cos^2 \theta = \frac{1}{3}\, u \Longrightarrow
 \boxed{p = \frac{1}{3} u.}
 $$ {#eq-thermo-radiation-pressure}
+The factor $1 / 3$ is the average of $\cos^2 \theta$ over all directions. It has the same origin as the factor $1 / 3$ in the gas pressure (@eq-thermo-meaning-pressure), since for isotropic random motions $\langle w_x^2 \rangle = \langle | \vb{w} |^2 \rangle \langle \cos^2 \theta \rangle = \frac{1}{3} \langle | \vb{w} |^2 \rangle$.
+
 So we have found that the radiation pressure can be described with a $\Gamma$-law equation of state with $\Gamma = 4 / 3$. However, to be able to actually compute the pressure, we need to find a relation between $u$, $p$, and the temperature $T$. Consider the following thought experiment (@fig-thermo-blackbody-enclosure):
 
 ![Blackbody enclosure.](../figures/thermodynamics/blackbody-enclosure.svg){#fig-thermo-blackbody-enclosure fig-alt="A rectangular box filled with radiation of energy density u, pressure p, temperature T and volume V. A shaded piston closes the right side; an arrow pointing right shows it moving outward, so that the volume increases."}
 
-The first and second law of thermodynamics read
+The first and second laws of thermodynamics read
 $$
 \delta Q = \dd E + p\, \dd V, \quad T\, \dd S = \delta Q.
 $$ {#eq-thermo-first-and-second-law}
-The energy can be written in terms of the energy density as $E = uV$, so
+The energy can be written in terms of the energy density as $E = uV$. In thermal equilibrium, $u$ can depend only on $T$, and not on the volume or the walls of the enclosure. Otherwise, connecting two enclosures at the same temperature would make heat flow between them, in violation of the second law. Accordingly,
 $$
 \dd E = V\, \dd u + u\, \dd V = V\, \frac{\dd u}{\dd T}\, \dd T + u\,
 \dd V .
@@ -216,7 +221,7 @@ a = \frac{4 \sigma}{c},
 $$ {#eq-thermo-34}
 where $c$ is the speed of light.
 
-In general, both radiation and gas pressure can be present. For example, for ionized stellar matter the pressure and energy densities can be computed as
+In general, both radiation and gas pressure can be present. For example, for ionized stellar matter the pressure and the energy density can be computed as
 $$
 p = \frac{\rho k_B T}{\mu m_u} + \frac{1}{3} aT^4, \qquad u = \rho \varepsilon =
 \frac{3}{2}  \frac{\rho k_B T}{\mu m_u} + aT^4 .
@@ -318,7 +323,9 @@ where $p_{\mathrm{ions}}$ is the partial pressure of the ions, $p_e$ is the part
 
 2.  See [`equation-of-state.py`](https://github.com/dradice/astrofluids/blob/main/solutions/code/thermodynamics/equation-of-state.py). Overall, we find that in the Sun the radiation pressure would dominate if $T \gtrsim 2 \times 10^8\,\mathrm{K}$, while in ISM-like conditions the radiation pressure dominates if $T \gtrsim 0.4\,\mathrm{K}$.
 
-    Note that we have assumed that the radiation is in thermal equilibrium with the gas, so that $p_{\mathrm{rad}} = a T^4 / 3$, where $T$ is the temperature of the gas. This is a good approximation in stellar interiors, where the gas is hot and dense enough to be optically thick. In the ISM, instead, the radiation is not in equilibrium with the gas and the radiation pressure is different, so the result for the ISM density should be taken as a formal one. For comparison, the cosmic microwave background alone has a temperature of $2.7\,\mathrm{K}$.
+    Note that at $\rho = 150\,\mathrm{g\,cm^{-3}}$ the electrons are degenerate for temperatures well below their Fermi temperature, $T_F = \hbar^2 (3 \pi^2 n_e)^{2 / 3} / (2 m_e k_B) \approx 8 \times 10^6\,\mathrm{K}$. There, the ideal-gas formula underestimates $p_e$, so the low-temperature part of the first plot is not physical. This does not affect the temperature at which radiation becomes dominant, which is much larger than $T_F$.
+
+    We have also assumed that the radiation is in thermal equilibrium with the gas, so that $p_{\mathrm{rad}} = a T^4 / 3$, where $T$ is the temperature of the gas. This is a good approximation in stellar interiors, where the gas is hot and dense enough to be optically thick. In the ISM, instead, the radiation is not in equilibrium with the gas and the radiation pressure is different, so the result for the ISM density should be taken as a formal one. For comparison, the cosmic microwave background alone has a temperature of $2.7\,\mathrm{K}$.
 :::
 :::
 

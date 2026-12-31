@@ -18,7 +18,6 @@ class StellarMatter:
         n_H = rho * (self.X_H / self.m_H)
         n_He = rho * (self.X_He / self.m_He)
         n_e = n_H + 2 * n_He
-        print(rho, n_e)
         return n_H, n_He, n_e
 
     def get_pressures(self, rho, temp):
